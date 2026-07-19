@@ -1,0 +1,33 @@
+{
+  "job_id": "job_20260719_174908_3c7f1d7d",
+  "original_filename": "demo_dataset.csv",
+  "created_at": "2026-07-19T17:49:08.134101",
+  "status": "completed",
+  "row_count": 332,
+  "text_column": "text",
+  "column_mapping": {
+    "text_column": "text",
+    "timestamp_column": "timestamp",
+    "rating_column": "rating",
+    "location_column": "location",
+    "category_column": "category",
+    "source_column": "source",
+    "user_id_column": null
+  },
+  "demo_mode": false,
+  "stages_completed": [
+    "preprocessing",
+    "signal_extraction",
+    "embedding",
+    "clustering",
+    "anomaly_detection",
+    "trend_analysis",
+    "scoring",
+    "evidence_collection",
+    "rag_indexing",
+    "agent_evaluation",
+    "report_generation"
+  ],
+  "current_stage": "report_generation",
+  "error": null
+}

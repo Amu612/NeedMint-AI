@@ -1,0 +1,122 @@
+[
+  {
+    "signal_id": "sig_76e8824691a0",
+    "anomaly_score": 0.876,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_7d42b4e4fd5c",
+    "anomaly_score": 0.653,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_ad537bbe6d32",
+    "anomaly_score": 0.699,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_f84fd510403a",
+    "anomaly_score": 0.996,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_b2088ced7e68",
+    "anomaly_score": 0.66,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_cf8ec938a56b",
+    "anomaly_score": 0.887,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_bafd948dcf36",
+    "anomaly_score": 0.685,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_a5afa885d392",
+    "anomaly_score": 0.648,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_e1c000dce38d",
+    "anomaly_score": 0.642,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_d3c0fbbcfe6e",
+    "anomaly_score": 0.662,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_cd592444b80e",
+    "anomaly_score": 0.739,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_276fe9af5301",
+    "anomaly_score": 0.705,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_9123ef5f0014",
+    "anomaly_score": 0.814,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_69c9b94ccee7",
+    "anomaly_score": 0.669,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_addbf714e4a5",
+    "anomaly_score": 0.775,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_ebab05781d25",
+    "anomaly_score": 0.926,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_724fff484fb9",
+    "anomaly_score": 0.644,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_66d6d0df2217",
+    "anomaly_score": 0.688,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_e7180f663875",
+    "anomaly_score": 0.729,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_a417823b301e",
+    "anomaly_score": 0.777,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_defcd00dab46",
+    "anomaly_score": 1.0,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_7be43dfabbee",
+    "anomaly_score": 0.828,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_39433845b370",
+    "anomaly_score": 0.649,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_c519e06d39aa",
+    "anomaly_score": 0.712,
+    "is_anomaly": true
+  }
+]

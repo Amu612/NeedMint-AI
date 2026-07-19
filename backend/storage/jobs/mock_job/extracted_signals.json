@@ -1,0 +1,32 @@
+[
+  {
+    "signal_id": "sig_435de3c02f92",
+    "source_row_id": "row_000001",
+    "original_text": "I wish there was a short term appliance rental app, because I am moving for 3 months.",
+    "problem": "Lack of short-term appliance rental options",
+    "affected_user": "general",
+    "context": "Moving for a short period of 3 months",
+    "current_workaround": "None",
+    "pain_type": "unmet_need",
+    "urgency_score": 0.6,
+    "willingness_to_pay_signal": 0.4,
+    "solution_mentioned": false,
+    "location": "Pune",
+    "confidence": 0.9
+  },
+  {
+    "signal_id": "sig_d364d920c529",
+    "source_row_id": "row_000002",
+    "original_text": "Frustrated with the slow delivery speed! It takes forever to get answers manually.",
+    "problem": "The slow delivery speed",
+    "affected_user": "general",
+    "context": "Frustrated with the slow delivery speed! It takes forever to get answers manually.",
+    "current_workaround": "None identified",
+    "pain_type": "time_pain",
+    "urgency_score": 0.7,
+    "willingness_to_pay_signal": 0.1,
+    "solution_mentioned": false,
+    "location": "Mumbai",
+    "confidence": 0.8
+  }
+]

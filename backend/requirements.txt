@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+pandas
+numpy
+scikit-learn
+pydantic
+pydantic-settings
+httpx
+pytest
+pytest-asyncio
+scipy
+sentence-transformers
+ibm-watsonx-ai

@@ -1,0 +1,333 @@
+id,text,timestamp,location,rating,source,category
+id_0001,Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts. Please help!,2024-12-04 00:00:00,Hyderabad,3,social_media,events
+id_0002,"Looking for a monthly rental for a vacuum cleaner. I only need it for post-renovation deep cleaning, not permanently. It is driving me crazy.",2024-09-27 00:00:00,Chennai,1,survey,housing
+id_0003,"We need a roommate rent splitting app that accounts for different income dates. Standard split apps only log expenses, they don't hold funds. Looking for recommendations.",2024-10-18 00:00:00,Chennai,4,social_media,financial
+id_0004,Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. Seriously need a solution.,2025-03-23 00:00:00,Kolkata,1,forum,education
+id_0005,I need a short term washing machine rental for 3 months. Looking for recommendations.,2024-06-29 00:00:00,Pune,4,app_review,general
+id_0006,Willing to pay a premium for short-term fridge rental in Delhi. High-security deposits on standard rentals are a big barrier.,2024-01-16 00:00:00,Delhi,3,app_review,housing
+id_0007,I am looking to rent an oven for the holiday baking season (just December). Buying one makes no sense. Seriously need a solution.,2025-03-25 00:00:00,Chennai,2,survey,housing
+id_0008,Small restaurant owners have no bargaining power with national food distributors. We need a collaborative ordering network. It is driving me crazy.,2025-03-08 00:00:00,Chennai,2,support_ticket,food_service
+id_0009, freelance hair stylists and makeup artists constantly clash over wedding day prep times. Need a shared scheduling protocol. Has anyone solved this?,2025-03-06 00:00:00,Ahmedabad,2,social_media,events
+id_0010,The local library is closed on public holidays. Looking for recommendations.,2024-03-22 00:00:00,Hyderabad,4,forum,general
+id_0011,We had a major wedding delay because the hair stylist and makeup artist miscommunicated the start time. We need a unified scheduling app. Wasting so much time.,2025-05-09 00:00:00,Chennai,4,support_ticket,events
+id_0012,I am looking to rent an oven for the holiday baking season (just December). Buying one makes no sense.,2025-01-14 00:00:00,Chennai,3,app_review,housing
+id_0013,I am hosting a temporary pop-up kitchen and need to rent commercial-grade blenders and mixers for 3 weeks. Looking for recommendations.,2024-01-14 00:00:00,Noida,2,social_media,housing
+id_0014,Small restaurants need a collective buying syndicate to get wholesale rates from ingredient distributors. It is driving me crazy.,2024-10-02 00:00:00,Ahmedabad,3,forum,food_service
+id_0015,Looking for a platform to list our idle laser cutting machine capacity. It's a waste of capital to let it sit unused. Extremely frustrated.,2024-05-16 00:00:00,Noida,2,forum,manufacturing
+id_0016,"I wish there was a rent split tool that acts as a financial escrow, allowing roommates to deposit their share on different dates. Wasting so much time.",2024-03-06 00:00:00,Pune,4,support_ticket,financial
+id_0017,I need a short term washing machine rental for 3 months. It is driving me crazy.,2024-11-01 00:00:00,Noida,1,social_media,general
+id_0018,"Is there a furniture subscription service designed specifically for college students? We need flexible, monthly terms. Any advice?",2024-03-05 00:00:00,Chennai,3,support_ticket,education
+id_0019,Going to watch a movie tonight with friends. It is driving me crazy.,2024-08-25 00:00:00,Gurgaon,5,support_ticket,general
+id_0020,"We need a roommate rent splitting app that accounts for different income dates. Standard split apps only log expenses, they don't hold funds. It is driving me crazy.",2025-03-02 00:00:00,Noida,3,social_media,financial
+id_0021,"Unpredictable logistics means ingredient deliveries are often late, forcing us to buy retail at local supermarkets. It is driving me crazy.",2024-07-08 00:00:00,Noida,4,social_media,food_service
+id_0022,Discarded student furniture piles up on sidewalks every graduation. A circular rental economy for students would fix this. Has anyone solved this?,2024-12-02 00:00:00,Ahmedabad,3,survey,education
+id_0023,Fluctuating dairy prices are eating into our restaurant margins. Fixed-price supply contracts are only for major chains. This is a constant pain point.,2025-03-04 00:00:00,Gurgaon,5,support_ticket,food_service
+id_0024,Buying furniture for a 6-month exchange program is a huge headache. Rental services are targeted at corporate relocations. Please help!,2025-03-08 00:00:00,Noida,5,social_media,education
+id_0025,There's already a wedding day scheduler app where bridal vendors coordinate prepare times. Any advice?,2025-01-07 00:00:00,Kolkata,3,support_ticket,general
+id_0026,"Bridal makeup schedules keep running late, throwing off the photographer's timeline. Need an active buffer scheduler for wedding days. Extremely frustrated.",2025-01-02 00:00:00,Kolkata,4,support_ticket,events
+id_0027,Our office is moving to a new building next month. It is driving me crazy.,2024-08-24 00:00:00,Chennai,4,social_media,general
+id_0028,Our engineering firm has an idle waterjet cutter. We want to monetize its downtime but don't know where to find clients. Any advice?,2025-05-11 00:00:00,Kolkata,5,survey,manufacturing
+id_0029,"Trying to coordinate my bridal makeup artist, hair stylist, and photographer schedules for the wedding day is causing a breakdown. Seriously need a solution.",2024-06-01 00:00:00,Kolkata,4,social_media,events
+id_0030,We have underutilized woodworking machinery in our shop. Would love to lease it out to local carpenters on weekends. Looking for recommendations.,2025-05-15 00:00:00,Noida,5,forum,manufacturing
+id_0031,My roommate gets paid on the 10th but rent is due on the 1st. I have to front the money every single month and it's exhausting. Extremely frustrated.,2024-07-23 00:00:00,Hyderabad,3,survey,financial
+id_0032,Tired of arguing with my flatmate because his salary is credited late and he misses the rent split date. Wish we had a buffer system. Please help!,2025-03-22 00:00:00,Mumbai,4,app_review,financial
+id_0033,We throw away too much fresh produce because we can only buy in fixed large distributor crates. Need flexible sizing. Any advice?,2024-11-08 00:00:00,Kolkata,2,support_ticket,food_service
+id_0034,"Looking for a monthly rental for a vacuum cleaner. I only need it for post-renovation deep cleaning, not permanently. Extremely frustrated.",2024-03-19 00:00:00,Hyderabad,2,social_media,housing
+id_0035,"I subscribed to a student dorm furniture rental package, they set it up in 10 minutes. It is driving me crazy.",2024-11-19 00:00:00,Bangalore,3,survey,general
+id_0036,Bridal freelancers need a collaborative calendar. Individual booking links don't solve the wedding day timeline coordination problem. Any advice?,2024-10-30 00:00:00,Pune,1,forum,events
+id_0037,"Small food businesses need an inventory-sharing network. If I have surplus avocados and my neighbor needs them, we should swap. Any advice?",2024-03-12 00:00:00,Mumbai,1,forum,food_service
+id_0038,I want a scheduler where my wedding vendors can see each other's blocked times on the wedding day so they don't double-book slots. Any advice?,2024-08-28 00:00:00,Mumbai,5,social_media,events
+id_0039,Looking forward to the weekend trip to the beach. Has anyone solved this?,2024-10-31 00:00:00,Delhi,4,social_media,general
+id_0040,Is there a way to lease unused robotic welding capacity from nearby automotive suppliers? Their machines are often idle. Has anyone solved this?,2024-04-08 00:00:00,Pune,5,support_ticket,manufacturing
+id_0041,Looking forward to the weekend trip to the beach. This is a constant pain point.,2024-05-09 00:00:00,Gurgaon,3,forum,general
+id_0042,Need to renew my driver's license next week. Seriously need a solution.,2024-02-15 00:00:00,Kolkata,1,app_review,general
+id_0043,Are there any appliance rental websites that offer month-to-month terms? Everything requires a long lease. Extremely frustrated.,2024-02-02 00:00:00,Hyderabad,1,social_media,housing
+id_0044,Learning python is fun but requires practice. Has anyone solved this?,2024-11-04 00:00:00,Bangalore,5,survey,general
+id_0045,"We are 3 roommates with different pay cycles (weekly, bi-weekly, monthly). Splitting rent on the 1st causes constant cash flow stress.",2024-08-22 00:00:00,Gurgaon,5,survey,financial
+id_0046,Wish I could rent a high-end coffee machine for a 2-week family reunion rather than buying a cheap one that will sit in the closet. Please help!,2024-11-01 00:00:00,Delhi,4,support_ticket,housing
+id_0047,We need a platform to rent furniture from graduating seniors and return it at the end of our academic year. Has anyone solved this?,2024-07-13 00:00:00,Noida,2,social_media,education
+id_0048,Willing to pay a premium for short-term fridge rental in Delhi. High-security deposits on standard rentals are a big barrier. Looking for recommendations.,2024-07-23 00:00:00,Hyderabad,3,app_review,housing
+id_0049,"Is there an online register of machine shops with spare capacity? Currently, we have to cold-call local shops to find machine time. This is a constant pain point.",2024-10-18 00:00:00,Gurgaon,3,social_media,manufacturing
+id_0050,Small restaurants need a collective buying syndicate to get wholesale rates from ingredient distributors. Extremely frustrated.,2024-09-28 00:00:00,Kolkata,2,app_review,food_service
+id_0051,Our office is moving to a new building next month. Wasting so much time.,2025-05-03 00:00:00,Mumbai,4,social_media,general
+id_0052,Small restaurant owners have no bargaining power with national food distributors. We need a collaborative ordering network.,2024-10-16 00:00:00,Mumbai,4,forum,food_service
+id_0053,"Salary date mismatch among roommates makes paying rent a nightmare. I get paid on the 25th, they get paid on the 5th. This is a constant pain point.",2024-04-14 00:00:00,Hyderabad,3,forum,financial
+id_0054,Small restaurants need a collective buying syndicate to get wholesale rates from ingredient distributors. Extremely frustrated.,2025-03-16 00:00:00,Kolkata,3,survey,food_service
+id_0055,My roommates get paid late so fronting rent split on 1st is annoying. Please help!,2024-11-23 00:00:00,Gurgaon,4,survey,general
+id_0056,I am looking to rent an oven for the holiday baking season (just December). Buying one makes no sense. Please help!,2024-02-10 00:00:00,Noida,4,social_media,housing
+id_0057,"I want to rent a quality ergonomic desk chair for my exam preparation months, then return it. Buying one is too expensive. Seriously need a solution.",2024-02-01 00:00:00,Kolkata,3,app_review,education
+id_0058,"We need a temporary water purifier for our summer rental house, but standard rental companies only do annual subscriptions. Looking for recommendations.",2024-10-22 00:00:00,Ahmedabad,2,support_ticket,housing
+id_0059,Small-batch manufacturing is hard when you don't own the machines. Connecting with factories that have idle time would solve this.,2025-01-26 00:00:00,Chennai,5,survey,manufacturing
+id_0060,Are there any appliance rental websites that offer month-to-month terms? Everything requires a long lease. Looking for recommendations.,2025-04-29 00:00:00,Delhi,3,support_ticket,housing
+id_0061,I am planning to plant some tomatoes in my garden. Wasting so much time.,2024-01-20 00:00:00,Hyderabad,5,app_review,general
+id_0062,Wedding photographers and videographers need to coordinate sunset shoots with the makeup touch-up schedule. Currently done via chaotic calls. Seriously need a solution.,2024-11-21 00:00:00,Ahmedabad,2,support_ticket,events
+id_0063,I need to buy a new pair of running shoes soon. This is a constant pain point.,2024-01-27 00:00:00,Ahmedabad,3,social_media,general
+id_0064,Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. Any advice?,2025-02-10 00:00:00,Delhi,2,support_ticket,education
+id_0065, freelance hair stylists and makeup artists constantly clash over wedding day prep times. Need a shared scheduling protocol. Looking for recommendations.,2025-04-29 00:00:00,Mumbai,4,support_ticket,events
+id_0066,Willing to pay a premium for short-term fridge rental in Delhi. High-security deposits on standard rentals are a big barrier. Extremely frustrated.,2024-08-17 00:00:00,Gurgaon,3,survey,housing
+id_0067,"Distributors demand cash on delivery for small orders, which hurts our cash flow. We need a flexible purchasing credit system. Has anyone solved this?",2024-04-28 00:00:00,Ahmedabad,3,support_ticket,food_service
+id_0068,"Is there a collaborative bridal scheduling board where vendors can log their arrival, prep, and departure times in real time? This is a constant pain point.",2024-10-11 00:00:00,Mumbai,5,app_review,events
+id_0069,We had a major wedding delay because the hair stylist and makeup artist miscommunicated the start time. We need a unified scheduling app.,2024-05-13 00:00:00,Kolkata,3,app_review,events
+id_0070,Bridal vendor schedule conflicts are too common. We need a system that alerts vendors when their schedules overlap or conflict. Wasting so much time.,2024-10-13 00:00:00,Gurgaon,3,support_ticket,events
+id_0071,"Salary date mismatch among roommates makes paying rent a nightmare. I get paid on the 25th, they get paid on the 5th. Has anyone solved this?",2024-11-22 00:00:00,Chennai,3,support_ticket,financial
+id_0072,I am hosting a temporary pop-up kitchen and need to rent commercial-grade blenders and mixers for 3 weeks. Has anyone solved this?,2024-09-16 00:00:00,Delhi,3,social_media,housing
+id_0073,Industrial capacity sharing is fragmented. We need a secure platform to list machine availability and verify operator credentials. Wasting so much time.,2024-12-27 00:00:00,Chennai,4,support_ticket,manufacturing
+id_0074,Willing to pay for a bridal calendar app that lets independent freelancers claim and trade time slots for prep work. Looking for recommendations.,2025-03-11 00:00:00,Delhi,4,support_ticket,events
+id_0075,I need a short term washing machine rental for 3 months. This is a constant pain point.,2024-05-01 00:00:00,Chennai,1,survey,general
+id_0076,Fluctuating dairy prices are eating into our restaurant margins. Fixed-price supply contracts are only for major chains. Seriously need a solution.,2025-02-15 00:00:00,Delhi,4,survey,food_service
+id_0077,"Our landlord expects rent exactly on the 1st, but my salary date changes. Roommates get frustrated when I ask for a 2-day loan. It is driving me crazy.",2024-05-26 00:00:00,Kolkata,4,app_review,financial
+id_0078,Discarded student furniture piles up on sidewalks every graduation. A circular rental economy for students would fix this. Extremely frustrated.,2024-06-17 00:00:00,Bangalore,1,forum,education
+id_0079,Is there a marketplace for idle industrial machine capacity? We have a 3D metal printer that we only use 3 days a month. Looking for recommendations.,2024-11-18 00:00:00,Mumbai,3,app_review,manufacturing
+id_0080,I found a great service that rents washing machines monthly with no deposit! Works perfectly. Seriously need a solution.,2024-11-10 00:00:00,Kolkata,3,survey,general
+id_0081,Is there any network of machine shops that share idle capacity for prototype manufacturing? We need CNC routing time. Any advice?,2024-08-24 00:00:00,Delhi,2,support_ticket,manufacturing
+id_0082,Factories should lease out idle CNC machine spare capacity. Looking for recommendations.,2024-01-03 00:00:00,Delhi,3,forum,general
+id_0083,"Salary date mismatch among roommates makes paying rent a nightmare. I get paid on the 25th, they get paid on the 5th. Please help!",2024-11-06 00:00:00,Noida,3,support_ticket,financial
+id_0084,Short-term appliance rentals are non-existent here. Had to buy a cheap washing machine and it broke within weeks. Wish I could rent quality. Extremely frustrated.,2024-10-28 00:00:00,Pune,1,survey,housing
+id_0085,"Coordinating bridal photographer, DJ, and decorators is a mess. A single scheduling platform for all wedding day vendors is needed. Extremely frustrated.",2024-03-16 00:00:00,Mumbai,1,app_review,events
+id_0086,"Looking for a package rental (bed, desk, wardrobe, lamp) for the academic year with delivery and setup included. Seriously need a solution.",2024-03-02 00:00:00,Mumbai,4,support_ticket,education
+id_0087,Wedding photographers and videographers need to coordinate sunset shoots with the makeup touch-up schedule. Currently done via chaotic calls. Looking for recommendations.,2024-05-17 00:00:00,Hyderabad,2,survey,events
+id_0088,Struggling to split rent when we have different salary dates. A tool that handles rolling rent collection based on paydays would be great. Seriously need a solution.,2024-01-30 00:00:00,Mumbai,4,social_media,financial
+id_0089,Need a temporary induction cooktop while our gas line is being repaired. Can't find anyone renting them for under a year. Looking for recommendations.,2024-04-08 00:00:00,Delhi,1,app_review,housing
+id_0090,Looking forward to the weekend trip to the beach. Any advice?,2024-07-10 00:00:00,Pune,3,forum,general
+id_0091,Looking for temporary student furniture packages. Buying cheap IKEA furniture that breaks during moving is a waste. It is driving me crazy.,2024-02-16 00:00:00,Pune,5,social_media,education
+id_0092,Is there a marketplace for idle industrial machine capacity? We have a 3D metal printer that we only use 3 days a month.,2024-03-25 00:00:00,Chennai,5,social_media,manufacturing
+id_0093,Is there a local produce exchange where restaurants can buy surplus ingredients from local farms at short notice?,2024-05-30 00:00:00,Hyderabad,4,support_ticket,food_service
+id_0094,Learning python is fun but requires practice. Seriously need a solution.,2024-11-05 00:00:00,Ahmedabad,2,survey,general
+id_0095,Need to renew my driver's license next week. Looking for recommendations.,2024-05-25 00:00:00,Ahmedabad,2,social_media,general
+id_0096,Tired of ingredient quality inconsistency from main vendors. Need a platform that rates local wholesale distributors. This is a constant pain point.,2025-03-01 00:00:00,Bangalore,3,support_ticket,food_service
+id_0097,"The decorator and caterer setup schedules need to align. Currently, they arrive at the same time and block the venue entry. It is driving me crazy.",2024-11-16 00:00:00,Pune,3,support_ticket,events
+id_0098,Willing to pay for a bridal calendar app that lets independent freelancers claim and trade time slots for prep work. Extremely frustrated.,2024-06-30 00:00:00,Chennai,3,forum,events
+id_0099,Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts. Any advice?,2024-03-11 00:00:00,Bangalore,3,support_ticket,events
+id_0100,"We are 3 roommates with different pay cycles (weekly, bi-weekly, monthly). Splitting rent on the 1st causes constant cash flow stress. Looking for recommendations.",2024-02-04 00:00:00,Pune,4,survey,financial
+id_0101,"Is there a collaborative bridal scheduling board where vendors can log their arrival, prep, and departure times in real time? Wasting so much time.",2024-08-06 00:00:00,Noida,4,app_review,events
+id_0102,We need a platform to rent furniture from graduating seniors and return it at the end of our academic year. Has anyone solved this?,2024-10-16 00:00:00,Kolkata,1,app_review,education
+id_0103,"Coordinating bridal photographer, DJ, and decorators is a mess. A single scheduling platform for all wedding day vendors is needed. Has anyone solved this?",2024-12-01 00:00:00,Mumbai,1,support_ticket,events
+id_0104,We throw away too much fresh produce because we can only buy in fixed large distributor crates. Need flexible sizing. Extremely frustrated.,2024-03-08 00:00:00,Noida,3,social_media,food_service
+id_0105,"Looking for short-term microwave rental in Chennai. Every dealer I talked to only rents to corporate offices, not individuals. Please help!",2025-03-28 00:00:00,Ahmedabad,3,forum,housing
+id_0106,Is there a service that advances roommate rent portions to the landlord and collects from roommates on their respective paydays? Has anyone solved this?,2024-12-09 00:00:00,Chennai,4,forum,financial
+id_0107,Need to renew my driver's license next week.,2024-01-30 00:00:00,Hyderabad,3,survey,general
+id_0108,"We need a temporary water purifier for our summer rental house, but standard rental companies only do annual subscriptions. Any advice?",2024-12-12 00:00:00,Noida,1,social_media,housing
+id_0109,Moving into a dorm for 9 months. Buying furniture and discarding it at the end of the year is wasteful and expensive. Any advice?,2025-01-17 00:00:00,Noida,3,support_ticket,education
+id_0110,Bridal vendor schedule conflicts are too common. We need a system that alerts vendors when their schedules overlap or conflict. This is a constant pain point.,2025-01-27 00:00:00,Hyderabad,2,social_media,events
+id_0111,My roommates get paid late so fronting rent split on 1st is annoying. Has anyone solved this?,2024-10-07 00:00:00,Gurgaon,5,support_ticket,general
+id_0112,Is there an ingredients marketplace that specializes in odd-lot bulk purchases for boutique restaurants? This is a constant pain point.,2024-12-13 00:00:00,Bangalore,5,survey,food_service
+id_0113,Ingredient purchasing is disorganized. We spend hours calling different vendors to find the best price on chicken breast. Has anyone solved this?,2024-02-16 00:00:00,Chennai,4,support_ticket,food_service
+id_0114,Students need flexible short term study desk rentals for exams.,2024-07-01 00:00:00,Delhi,3,app_review,general
+id_0115,Monetizing idle machine capacity would help cover our shop's fixed overheads. We need a trusted industrial rental broker. It is driving me crazy.,2024-03-03 00:00:00,Mumbai,2,app_review,manufacturing
+id_0116,We get wholesale discounts from food distributors using our local restaurant purchasing co-op. Please help!,2024-03-26 00:00:00,Ahmedabad,4,support_ticket,general
+id_0117,Moving into a dorm for 9 months. Buying furniture and discarding it at the end of the year is wasteful and expensive.,2025-02-06 00:00:00,Hyderabad,3,app_review,education
+id_0118,Small restaurant owners have no bargaining power with national food distributors. We need a collaborative ordering network.,2025-04-05 00:00:00,Ahmedabad,3,social_media,food_service
+id_0119,Bridal makeup artists and wedding photographers have scheduling conflicts. It is driving me crazy.,2024-12-22 00:00:00,Bangalore,5,support_ticket,general
+id_0120,I want to rent a dishwasher for six months to see if it fits my kitchen routine before making a purchase decision. Any advice?,2024-02-17 00:00:00,Kolkata,3,forum,housing
+id_0121,"Looking for a rent payment app that accommodates different salary schedules. Half our flat gets paid weekly, the other half monthly. Has anyone solved this?",2024-07-27 00:00:00,Ahmedabad,4,app_review,financial
+id_0122,Wish there was an app that aggregates ingredient orders from multiple local restaurants to negotiate bulk discounts. Looking for recommendations.,2025-02-14 00:00:00,Hyderabad,3,app_review,food_service
+id_0123,Our textile factory has idle weaving loom capacity during off-seasons. Need a channel to connect with independent designers. Seriously need a solution.,2024-07-29 00:00:00,Ahmedabad,3,support_ticket,manufacturing
+id_0124,Our washing machine broke down and parts will take a month. Is there any short-term appliance rental service near Pune? Wasting so much time.,2025-01-27 00:00:00,Bangalore,3,support_ticket,housing
+id_0125,Connecting small hardware startups with manufacturers who have idle machinery would accelerate prototyping significantly. Looking for recommendations.,2025-01-22 00:00:00,Ahmedabad,5,support_ticket,manufacturing
+id_0126,Small restaurants need wholesale discount group buying. Wasting so much time.,2025-02-06 00:00:00,Noida,1,support_ticket,general
+id_0127,Discarded student furniture piles up on sidewalks every graduation. A circular rental economy for students would fix this. Wasting so much time.,2024-02-28 00:00:00,Hyderabad,4,survey,education
+id_0128,"Bridal vendor scheduling is a nightmare. The photographer wants one slot, the makeup artist needs another, and they don't talk to each other. This is a constant pain point.",2024-04-30 00:00:00,Chennai,3,forum,events
+id_0129,"Distributors charge high delivery fees for small orders. If local restaurants could pool their orders, we would save thousands. Any advice?",2024-02-19 00:00:00,Pune,5,app_review,food_service
+id_0130,Wish I could rent a high-end coffee machine for a 2-week family reunion rather than buying a cheap one that will sit in the closet. Please help!,2024-06-23 00:00:00,Chennai,3,app_review,housing
+id_0131,I need a short term washing machine rental for 3 months. Seriously need a solution.,2025-02-09 00:00:00,Bangalore,2,survey,general
+id_0132,I found a great service that rents washing machines monthly with no deposit! Works perfectly. Seriously need a solution.,2024-12-04 00:00:00,Chennai,3,support_ticket,general
+id_0133,Is there a way to lease unused robotic welding capacity from nearby automotive suppliers? Their machines are often idle. Seriously need a solution.,2024-06-29 00:00:00,Ahmedabad,3,forum,manufacturing
+id_0134,Our factory CNC machine sits idle for 15 hours a week. Wish we could easily lease out this spare capacity to local makers. Please help!,2024-08-18 00:00:00,Gurgaon,4,forum,manufacturing
+id_0135,Is there a service that rents out dorm-sized appliances and furniture with flexible pickup dates aligned with finals week?,2024-03-30 00:00:00,Chennai,3,app_review,education
+id_0136,Small restaurant owners have no bargaining power with national food distributors. We need a collaborative ordering network. Seriously need a solution.,2024-11-15 00:00:00,Kolkata,1,forum,food_service
+id_0137,Industrial capacity sharing is fragmented. We need a secure platform to list machine availability and verify operator credentials.,2024-12-28 00:00:00,Noida,2,forum,manufacturing
+id_0138,Fronting rent for my roommates who get paid late is ruining our friendship. There should be a system to automate rent collection buffers. This is a constant pain point.,2024-04-21 00:00:00,Mumbai,5,social_media,financial
+id_0139,"I subscribed to a student dorm furniture rental package, they set it up in 10 minutes. It is driving me crazy.",2024-01-19 00:00:00,Chennai,3,survey,general
+id_0140,Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly. This is a constant pain point.,2024-12-07 00:00:00,Kolkata,3,support_ticket,financial
+id_0141,Industrial capacity sharing is fragmented. We need a secure platform to list machine availability and verify operator credentials. Wasting so much time.,2024-01-08 00:00:00,Noida,4,survey,manufacturing
+id_0142,Looking forward to the weekend trip to the beach.,2025-05-09 00:00:00,Hyderabad,3,social_media,general
+id_0143,I want a scheduler where my wedding vendors can see each other's blocked times on the wedding day so they don't double-book slots. Please help!,2024-09-05 00:00:00,Mumbai,4,forum,events
+id_0144,Willing to pay for a bridal calendar app that lets independent freelancers claim and trade time slots for prep work. It is driving me crazy.,2024-05-12 00:00:00,Pune,5,forum,events
+id_0145,"Distributors charge high delivery fees for small orders. If local restaurants could pool their orders, we would save thousands.",2024-03-05 00:00:00,Noida,5,forum,food_service
+id_0146,Need a temporary induction cooktop while our gas line is being repaired. Can't find anyone renting them for under a year. Extremely frustrated.,2024-12-09 00:00:00,Chennai,1,social_media,housing
+id_0147,Willing to pay a premium for short-term fridge rental in Delhi. High-security deposits on standard rentals are a big barrier. Has anyone solved this?,2024-08-20 00:00:00,Mumbai,5,forum,housing
+id_0148,Is there a local produce exchange where restaurants can buy surplus ingredients from local farms at short notice? It is driving me crazy.,2024-12-27 00:00:00,Kolkata,4,app_review,food_service
+id_0149,Fronting rent for my roommates who get paid late is ruining our friendship. There should be a system to automate rent collection buffers. This is a constant pain point.,2024-09-15 00:00:00,Ahmedabad,4,survey,financial
+id_0150,"Coordinating bridal photographer, DJ, and decorators is a mess. A single scheduling platform for all wedding day vendors is needed. Extremely frustrated.",2025-03-05 00:00:00,Mumbai,2,app_review,events
+id_0151,"Is there an app that lets roommates pay their share of rent as soon as they get paid, and aggregates it for the landlord on the 1st? Please help!",2024-03-06 00:00:00,Mumbai,4,forum,financial
+id_0152,Discarded student furniture piles up on sidewalks every graduation. A circular rental economy for students would fix this. This is a constant pain point.,2025-04-29 00:00:00,Pune,3,forum,education
+id_0153,"Bridal makeup schedules keep running late, throwing off the photographer's timeline. Need an active buffer scheduler for wedding days.",2025-04-20 00:00:00,Chennai,4,support_ticket,events
+id_0154,"Is there an app that lets roommates pay their share of rent as soon as they get paid, and aggregates it for the landlord on the 1st? This is a constant pain point.",2024-02-29 00:00:00,Delhi,5,social_media,financial
+id_0155,Looking for modular furniture rentals that can easily fit in small student apartments and be swapped out if we move. This is a constant pain point.,2024-06-29 00:00:00,Delhi,5,social_media,education
+id_0156,I am hosting a temporary pop-up kitchen and need to rent commercial-grade blenders and mixers for 3 weeks.,2024-11-02 00:00:00,Hyderabad,4,survey,housing
+id_0157,We have idle PCB assembly machine capacity during mid-month slumps. Looking for small electronics batches to fill the gap. It is driving me crazy.,2024-08-13 00:00:00,Hyderabad,3,survey,manufacturing
+id_0158,"Bridal vendor scheduling is a nightmare. The photographer wants one slot, the makeup artist needs another, and they don't talk to each other. Extremely frustrated.",2025-01-03 00:00:00,Kolkata,4,social_media,events
+id_0159,"Coordinating bridal photographer, DJ, and decorators is a mess. A single scheduling platform for all wedding day vendors is needed. Has anyone solved this?",2025-02-15 00:00:00,Noida,4,survey,events
+id_0160,The coffee at this shop is way too sweet. Looking for recommendations.,2024-07-24 00:00:00,Noida,3,support_ticket,general
+id_0161,The local library is closed on public holidays. Seriously need a solution.,2024-01-10 00:00:00,Hyderabad,3,app_review,general
+id_0162,Buying furniture for a 6-month exchange program is a huge headache. Rental services are targeted at corporate relocations. Looking for recommendations.,2024-01-23 00:00:00,Noida,4,support_ticket,education
+id_0163,Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly. Wasting so much time.,2024-12-17 00:00:00,Pune,3,support_ticket,financial
+id_0164,My dog loves playing fetch in the park. Looking for recommendations.,2024-12-05 00:00:00,Bangalore,4,forum,general
+id_0165,Moving to Mumbai for a short project. Wish there was a service that lets me rent a small fridge and microwave without huge security deposits. Extremely frustrated.,2024-02-04 00:00:00,Mumbai,3,survey,housing
+id_0166,Small machine shops need an Airbnb-style platform to share unused capacity. We have lathes and mills idle during night shifts. Wasting so much time.,2024-04-25 00:00:00,Bangalore,3,app_review,manufacturing
+id_0167,"Tired of manual follow-ups for rent splits. If we get paid on different dates, the app should adjust the collection timeline automatically. Seriously need a solution.",2024-08-26 00:00:00,Ahmedabad,4,app_review,financial
+id_0168,Is there any way to set up automatic rent collection from roommates that syncs with their direct deposits? Extremely frustrated.,2024-10-23 00:00:00,Gurgaon,1,social_media,financial
+id_0169,"Is there a collaborative bridal scheduling board where vendors can log their arrival, prep, and departure times in real time? Any advice?",2025-02-02 00:00:00,Bangalore,4,survey,events
+id_0170,We need a dynamic menu pricing tool that adjusts prices in real-time based on weekly wholesale ingredient cost shifts. Wasting so much time.,2024-07-12 00:00:00,Ahmedabad,3,app_review,food_service
+id_0171,There's already a wedding day scheduler app where bridal vendors coordinate prepare times. Has anyone solved this?,2024-09-11 00:00:00,Ahmedabad,4,social_media,general
+id_0172,Bridal vendor schedule conflicts are too common. We need a system that alerts vendors when their schedules overlap or conflict. Seriously need a solution.,2024-06-21 00:00:00,Kolkata,3,support_ticket,events
+id_0173,Willing to pay a premium for short-term fridge rental in Delhi. High-security deposits on standard rentals are a big barrier. Please help!,2024-08-27 00:00:00,Mumbai,5,survey,housing
+id_0174,Moving to Mumbai for a short project. Wish there was a service that lets me rent a small fridge and microwave without huge security deposits. Extremely frustrated.,2025-02-24 00:00:00,Mumbai,3,support_ticket,housing
+id_0175,"We need a temporary water purifier for our summer rental house, but standard rental companies only do annual subscriptions. Extremely frustrated.",2025-01-16 00:00:00,Noida,3,social_media,housing
+id_0176,"Looking for a tool that lets wedding clients share a dynamic, real-time schedule with all their independent freelancers. It is driving me crazy.",2024-12-08 00:00:00,Delhi,5,app_review,events
+id_0177,"Our landlord expects rent exactly on the 1st, but my salary date changes. Roommates get frustrated when I ask for a 2-day loan. Seriously need a solution.",2024-11-24 00:00:00,Noida,4,social_media,financial
+id_0178,Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts. It is driving me crazy.,2024-07-31 00:00:00,Mumbai,3,support_ticket,events
+id_0179,We have idle PCB assembly machine capacity during mid-month slumps. Looking for small electronics batches to fill the gap. Extremely frustrated.,2024-08-21 00:00:00,Noida,2,support_ticket,manufacturing
+id_0180,Going to watch a movie tonight with friends.,2024-05-06 00:00:00,Ahmedabad,4,social_media,general
+id_0181,Is there an app that syncs bridal party makeup slots with the photographer's portrait schedule? Manual spreadsheets are failing us.,2025-03-10 00:00:00,Kolkata,4,survey,events
+id_0182,"Small food businesses need an inventory-sharing network. If I have surplus avocados and my neighbor needs them, we should swap. This is a constant pain point.",2024-01-17 00:00:00,Hyderabad,2,support_ticket,food_service
+id_0183,"Students need affordable, short-term study desk and ergonomic chair rentals. Studying on the bed is ruining my back. This is a constant pain point.",2025-04-16 00:00:00,Hyderabad,3,survey,education
+id_0184,Fronting rent for my roommates who get paid late is ruining our friendship. There should be a system to automate rent collection buffers. It is driving me crazy.,2024-06-28 00:00:00,Chennai,3,app_review,financial
+id_0185,Small machine shops need an Airbnb-style platform to share unused capacity. We have lathes and mills idle during night shifts. Extremely frustrated.,2024-05-31 00:00:00,Pune,3,app_review,manufacturing
+id_0186,Managing food costs is a nightmare with current inflation. We need price lock-in agreements for small-scale purchasing. Extremely frustrated.,2025-03-13 00:00:00,Hyderabad,1,forum,food_service
+id_0187,Factories should lease out idle CNC machine spare capacity.,2024-11-21 00:00:00,Kolkata,4,forum,general
+id_0188,My dog loves playing fetch in the park. Extremely frustrated.,2025-02-22 00:00:00,Ahmedabad,3,survey,general
+id_0189,Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. It is driving me crazy.,2024-06-23 00:00:00,Bangalore,3,forum,education
+id_0190,The local library is closed on public holidays. Any advice?,2024-09-28 00:00:00,Noida,3,forum,general
+id_0191,Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts. Looking for recommendations.,2025-04-04 00:00:00,Pune,4,app_review,events
+id_0192,The coffee at this shop is way too sweet.,2024-07-21 00:00:00,Noida,4,app_review,general
+id_0193,"We are 3 roommates with different pay cycles (weekly, bi-weekly, monthly). Splitting rent on the 1st causes constant cash flow stress. Please help!",2024-12-02 00:00:00,Gurgaon,5,social_media,financial
+id_0194,Is there a way to lease unused robotic welding capacity from nearby automotive suppliers? Their machines are often idle.,2024-08-20 00:00:00,Delhi,4,forum,manufacturing
+id_0195,"Is there an app that lets roommates pay their share of rent as soon as they get paid, and aggregates it for the landlord on the 1st? Wasting so much time.",2024-01-19 00:00:00,Hyderabad,5,social_media,financial
+id_0196,"Is there an online register of machine shops with spare capacity? Currently, we have to cold-call local shops to find machine time. Looking for recommendations.",2024-11-01 00:00:00,Gurgaon,3,social_media,manufacturing
+id_0197,Our office is moving to a new building next month. Looking for recommendations.,2024-06-14 00:00:00,Hyderabad,3,support_ticket,general
+id_0198,We need a portable air conditioner for just the two hottest months of the summer. Long-term rental contracts are too expensive. It is driving me crazy.,2024-11-21 00:00:00,Hyderabad,2,forum,housing
+id_0199,Moving into a dorm for 9 months. Buying furniture and discarding it at the end of the year is wasteful and expensive. Has anyone solved this?,2024-01-08 00:00:00,Hyderabad,3,social_media,education
+id_0200,Need a temporary induction cooktop while our gas line is being repaired. Can't find anyone renting them for under a year. Looking for recommendations.,2024-05-15 00:00:00,Mumbai,4,social_media,housing
+id_0201,Is there a marketplace to rent home appliances directly from other students who are going away for the summer? Any advice?,2025-03-13 00:00:00,Pune,3,support_ticket,housing
+id_0202,We have underutilized woodworking machinery in our shop. Would love to lease it out to local carpenters on weekends. It is driving me crazy.,2024-02-28 00:00:00,Delhi,4,support_ticket,manufacturing
+id_0203,My roommate gets paid on the 10th but rent is due on the 1st. I have to front the money every single month and it's exhausting. This is a constant pain point.,2024-05-26 00:00:00,Pune,4,social_media,financial
+id_0204,Is there any network of machine shops that share idle capacity for prototype manufacturing? We need CNC routing time. This is a constant pain point.,2025-02-07 00:00:00,Gurgaon,2,support_ticket,manufacturing
+id_0205,"Just ordered a pizza, hope it arrives hot. Seriously need a solution.",2024-09-16 00:00:00,Delhi,3,support_ticket,general
+id_0206,We have idle metal bending machines. Need a business-to-business platform to list these open slots to structural engineers.,2025-03-31 00:00:00,Kolkata,3,social_media,manufacturing
+id_0207,Is there a way to lease unused robotic welding capacity from nearby automotive suppliers? Their machines are often idle. It is driving me crazy.,2024-07-30 00:00:00,Mumbai,3,social_media,manufacturing
+id_0208,"Tired of supply chain surprises. One week tomatoes are cheap, the next week they are out of stock or double the price. Extremely frustrated.",2024-08-29 00:00:00,Mumbai,3,social_media,food_service
+id_0209,Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. Any advice?,2024-06-09 00:00:00,Kolkata,3,forum,education
+id_0210,Looking forward to the weekend trip to the beach. Seriously need a solution.,2025-02-20 00:00:00,Bangalore,1,support_ticket,general
+id_0211,Our textile factory has idle weaving loom capacity during off-seasons. Need a channel to connect with independent designers. Extremely frustrated.,2024-03-29 00:00:00,Noida,1,app_review,manufacturing
+id_0212,Wish I could rent a high-end coffee machine for a 2-week family reunion rather than buying a cheap one that will sit in the closet. This is a constant pain point.,2024-08-24 00:00:00,Pune,3,support_ticket,housing
+id_0213,Connecting small hardware startups with manufacturers who have idle machinery would accelerate prototyping significantly. Please help!,2024-06-19 00:00:00,Hyderabad,5,survey,manufacturing
+id_0214,Tired of selling furniture on Facebook Marketplace at a loss when leaving campus. A returnable furniture subscription is better. Wasting so much time.,2024-07-07 00:00:00,Delhi,4,social_media,education
+id_0215,Short-term appliance rentals are non-existent here. Had to buy a cheap washing machine and it broke within weeks. Wish I could rent quality. This is a constant pain point.,2025-01-28 00:00:00,Hyderabad,3,forum,housing
+id_0216,We have underutilized woodworking machinery in our shop. Would love to lease it out to local carpenters on weekends. Extremely frustrated.,2024-03-02 00:00:00,Pune,3,survey,manufacturing
+id_0217,Industrial capacity sharing is fragmented. We need a secure platform to list machine availability and verify operator credentials. It is driving me crazy.,2024-03-04 00:00:00,Ahmedabad,3,support_ticket,manufacturing
+id_0218,We need a student-run furniture rental co-op. Commercial options are too expensive and require credit checks. Extremely frustrated.,2024-07-30 00:00:00,Hyderabad,4,support_ticket,education
+id_0219,Students need flexible short term study desk rentals for exams. Any advice?,2025-01-30 00:00:00,Gurgaon,3,app_review,general
+id_0220,"Looking for a package rental (bed, desk, wardrobe, lamp) for the academic year with delivery and setup included. Looking for recommendations.",2024-09-06 00:00:00,Noida,5,forum,education
+id_0221,Our roommate group uses a rent manager app that coordinates salary buffers for us.,2024-06-10 00:00:00,Chennai,5,support_ticket,general
+id_0222,Is there a service that rents out dorm-sized appliances and furniture with flexible pickup dates aligned with finals week? Looking for recommendations.,2024-11-01 00:00:00,Delhi,3,app_review,education
+id_0223,"I want to rent a quality ergonomic desk chair for my exam preparation months, then return it. Buying one is too expensive. Seriously need a solution.",2024-02-06 00:00:00,Kolkata,1,support_ticket,education
+id_0224,Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly. Has anyone solved this?,2024-01-30 00:00:00,Noida,1,app_review,financial
+id_0225,Looking forward to the weekend trip to the beach. Please help!,2025-01-31 00:00:00,Hyderabad,5,social_media,general
+id_0226,I am hosting a temporary pop-up kitchen and need to rent commercial-grade blenders and mixers for 3 weeks. It is driving me crazy.,2024-02-16 00:00:00,Mumbai,1,app_review,housing
+id_0227,Small restaurants need a collective buying syndicate to get wholesale rates from ingredient distributors. Please help!,2024-12-01 00:00:00,Delhi,4,social_media,food_service
+id_0228,"Salary date mismatch among roommates makes paying rent a nightmare. I get paid on the 25th, they get paid on the 5th. Please help!",2025-02-14 00:00:00,Pune,4,app_review,financial
+id_0229,Tired of selling furniture on Facebook Marketplace at a loss when leaving campus. A returnable furniture subscription is better. Has anyone solved this?,2024-12-17 00:00:00,Ahmedabad,3,survey,education
+id_0230,We get wholesale discounts from food distributors using our local restaurant purchasing co-op. It is driving me crazy.,2024-05-09 00:00:00,Mumbai,5,app_review,general
+id_0231,"We are 3 roommates with different pay cycles (weekly, bi-weekly, monthly). Splitting rent on the 1st causes constant cash flow stress. Wasting so much time.",2024-04-19 00:00:00,Noida,4,app_review,financial
+id_0232,Wish there was an app that aggregates ingredient orders from multiple local restaurants to negotiate bulk discounts. Looking for recommendations.,2024-07-15 00:00:00,Pune,4,survey,food_service
+id_0233,"We are 3 roommates with different pay cycles (weekly, bi-weekly, monthly). Splitting rent on the 1st causes constant cash flow stress. Seriously need a solution.",2024-11-15 00:00:00,Hyderabad,1,forum,financial
+id_0234,Moving to Mumbai for a short project. Wish there was a service that lets me rent a small fridge and microwave without huge security deposits. Please help!,2025-01-07 00:00:00,Hyderabad,3,app_review,housing
+id_0235,Looking for a short-term dryer rental in Bangalore. The monsoon makes line-drying impossible. Extremely frustrated.,2024-10-01 00:00:00,Ahmedabad,2,support_ticket,housing
+id_0236,"Salary date mismatch among roommates makes paying rent a nightmare. I get paid on the 25th, they get paid on the 5th.",2024-02-29 00:00:00,Chennai,3,social_media,financial
+id_0237,There's already a wedding day scheduler app where bridal vendors coordinate prepare times. Seriously need a solution.,2025-03-17 00:00:00,Mumbai,3,forum,general
+id_0238,"Coordinating bridal photographer, DJ, and decorators is a mess. A single scheduling platform for all wedding day vendors is needed. It is driving me crazy.",2024-11-26 00:00:00,Ahmedabad,4,survey,events
+id_0239,Short-term appliance rentals are non-existent here. Had to buy a cheap washing machine and it broke within weeks. Wish I could rent quality. Has anyone solved this?,2024-05-15 00:00:00,Noida,5,support_ticket,housing
+id_0240,My dog loves playing fetch in the park. Looking for recommendations.,2024-10-31 00:00:00,Noida,4,support_ticket,general
+id_0241,I move apartments every 6 months. It's frustrating that I have to buy and resell appliances each time. Month-to-month rentals would save me. This is a constant pain point.,2025-04-18 00:00:00,Noida,3,forum,housing
+id_0242,Students are forced to buy low-quality furniture because there are no affordable short-term rental alternatives. Extremely frustrated.,2024-02-05 00:00:00,Noida,2,social_media,education
+id_0243,Looking for modular furniture rentals that can easily fit in small student apartments and be swapped out if we move. Wasting so much time.,2024-05-30 00:00:00,Ahmedabad,5,social_media,education
+id_0244, freelance hair stylists and makeup artists constantly clash over wedding day prep times. Need a shared scheduling protocol. Seriously need a solution.,2024-01-15 00:00:00,Ahmedabad,3,app_review,events
+id_0245,"Trying to coordinate my bridal makeup artist, hair stylist, and photographer schedules for the wedding day is causing a breakdown. Any advice?",2024-11-25 00:00:00,Kolkata,3,support_ticket,events
+id_0246,"My computer is installing updates, takes forever. Has anyone solved this?",2024-04-30 00:00:00,Delhi,3,forum,general
+id_0247,I found a great service that rents washing machines monthly with no deposit! Works perfectly. Has anyone solved this?,2025-03-10 00:00:00,Gurgaon,5,support_ticket,general
+id_0248,Is there a service that advances roommate rent portions to the landlord and collects from roommates on their respective paydays?,2024-03-25 00:00:00,Kolkata,3,support_ticket,financial
+id_0249,Small machine shops need an Airbnb-style platform to share unused capacity. We have lathes and mills idle during night shifts. Extremely frustrated.,2024-11-16 00:00:00,Pune,3,survey,manufacturing
+id_0250,I found a great service that rents washing machines monthly with no deposit! Works perfectly. Please help!,2024-07-05 00:00:00,Noida,5,app_review,general
+id_0251,Looking for a platform to list our idle laser cutting machine capacity. It's a waste of capital to let it sit unused.,2024-10-10 00:00:00,Chennai,5,app_review,manufacturing
+id_0252,"Distributors demand cash on delivery for small orders, which hurts our cash flow. We need a flexible purchasing credit system. This is a constant pain point.",2024-12-24 00:00:00,Chennai,1,support_ticket,food_service
+id_0253,Wish there was an app that aggregates ingredient orders from multiple local restaurants to negotiate bulk discounts. Any advice?,2024-11-21 00:00:00,Ahmedabad,5,forum,food_service
+id_0254,"Is there a furniture subscription service designed specifically for college students? We need flexible, monthly terms. Has anyone solved this?",2024-10-03 00:00:00,Chennai,2,survey,education
+id_0255,Looking for a short-term dryer rental in Bangalore. The monsoon makes line-drying impossible. Wasting so much time.,2025-01-21 00:00:00,Pune,5,forum,housing
+id_0256,Unpredictable demand means we either run out of fish or throw it away. Distributor ordering timelines are too rigid. Looking for recommendations.,2024-09-17 00:00:00,Bangalore,3,forum,food_service
+id_0257,It is frustrating to move heavy mattresses and desks every semester. Wish there was a furniture rental service with free pickup. Any advice?,2024-08-09 00:00:00,Delhi,5,forum,education
+id_0258,We get wholesale discounts from food distributors using our local restaurant purchasing co-op. Has anyone solved this?,2024-10-06 00:00:00,Chennai,4,survey,general
+id_0259,Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. Looking for recommendations.,2024-07-26 00:00:00,Kolkata,3,survey,education
+id_0260,Our textile factory has idle weaving loom capacity during off-seasons. Need a channel to connect with independent designers. It is driving me crazy.,2024-09-22 00:00:00,Ahmedabad,3,app_review,manufacturing
+id_0261,"We are 3 roommates with different pay cycles (weekly, bi-weekly, monthly). Splitting rent on the 1st causes constant cash flow stress. Please help!",2025-02-28 00:00:00,Chennai,3,survey,financial
+id_0262,The local library is closed on public holidays. Please help!,2025-05-09 00:00:00,Bangalore,3,social_media,general
+id_0263,"Unpredictable logistics means ingredient deliveries are often late, forcing us to buy retail at local supermarkets.",2024-05-15 00:00:00,Noida,3,support_ticket,food_service
+id_0264,Ingredient purchasing is disorganized. We spend hours calling different vendors to find the best price on chicken breast. This is a constant pain point.,2024-10-26 00:00:00,Kolkata,5,forum,food_service
+id_0265,"I want to rent a quality ergonomic desk chair for my exam preparation months, then return it. Buying one is too expensive.",2024-11-07 00:00:00,Chennai,3,app_review,education
+id_0266,I need a short term washing machine rental for 3 months. Seriously need a solution.,2024-10-06 00:00:00,Hyderabad,2,support_ticket,general
+id_0267,We have underutilized woodworking machinery in our shop. Would love to lease it out to local carpenters on weekends. Wasting so much time.,2024-10-03 00:00:00,Ahmedabad,4,survey,manufacturing
+id_0268,I need to buy a new pair of running shoes soon. Has anyone solved this?,2024-02-09 00:00:00,Chennai,1,social_media,general
+id_0269,Going to watch a movie tonight with friends. It is driving me crazy.,2024-01-23 00:00:00,Kolkata,4,app_review,general
+id_0270,Roommate rent split date conflicts are a monthly headache. Need a platform that holds partial payments until the total rent is gathered. Please help!,2024-10-14 00:00:00,Mumbai,1,survey,financial
+id_0271,"Is there a furniture subscription service designed specifically for college students? We need flexible, monthly terms. Wasting so much time.",2024-01-31 00:00:00,Gurgaon,3,survey,education
+id_0272,"Looking for a group purchasing platform for small restaurants. We can't buy in bulk individually, so we pay retail prices. Looking for recommendations.",2024-02-05 00:00:00,Pune,5,forum,food_service
+id_0273,"Tired of supply chain surprises. One week tomatoes are cheap, the next week they are out of stock or double the price. It is driving me crazy.",2024-02-21 00:00:00,Noida,4,survey,food_service
+id_0274,Students need flexible short term study desk rentals for exams. Any advice?,2024-09-25 00:00:00,Hyderabad,1,social_media,general
+id_0275,Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. It is driving me crazy.,2024-11-06 00:00:00,Ahmedabad,4,forum,education
+id_0276,"Is there a collaborative bridal scheduling board where vendors can log their arrival, prep, and departure times in real time? Any advice?",2025-02-11 00:00:00,Gurgaon,3,forum,events
+id_0277,"We need a roommate rent splitting app that accounts for different income dates. Standard split apps only log expenses, they don't hold funds. Has anyone solved this?",2025-03-27 00:00:00,Kolkata,1,app_review,financial
+id_0278,Going to watch a movie tonight with friends. This is a constant pain point.,2024-08-18 00:00:00,Noida,3,support_ticket,general
+id_0279,Why is traffic so bad on the highway today? Wasting so much time.,2025-03-11 00:00:00,Delhi,4,survey,general
+id_0280,I wish there was a centralized dashboard to align bridal freelance vendors on a single timeline. Currently using 5 different chat groups. Seriously need a solution.,2024-04-24 00:00:00,Delhi,1,survey,events
+id_0281,Moving into a dorm for 9 months. Buying furniture and discarding it at the end of the year is wasteful and expensive. It is driving me crazy.,2025-04-16 00:00:00,Delhi,4,social_media,education
+id_0282,I found a great service that rents washing machines monthly with no deposit! Works perfectly. Has anyone solved this?,2024-02-04 00:00:00,Pune,5,forum,general
+id_0283,Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly. Looking for recommendations.,2024-06-20 00:00:00,Delhi,2,forum,financial
+id_0284,Is there any way to set up automatic rent collection from roommates that syncs with their direct deposits? Extremely frustrated.,2024-05-10 00:00:00,Mumbai,4,survey,financial
+id_0285,Looking for a platform to list our idle laser cutting machine capacity. It's a waste of capital to let it sit unused. Extremely frustrated.,2024-05-27 00:00:00,Chennai,4,survey,manufacturing
+id_0286,We need access to a specialized industrial press for a week. Purchasing one is out of the question; leasing idle time is the key. It is driving me crazy.,2025-04-10 00:00:00,Ahmedabad,3,social_media,manufacturing
+id_0287,Need to renew my driver's license next week. Any advice?,2025-02-19 00:00:00,Hyderabad,1,social_media,general
+id_0288,"Just ordered a pizza, hope it arrives hot. Seriously need a solution.",2024-02-03 00:00:00,Hyderabad,1,social_media,general
+id_0289,I move apartments every 6 months. It's frustrating that I have to buy and resell appliances each time. Month-to-month rentals would save me. Seriously need a solution.,2024-08-12 00:00:00,Noida,4,survey,housing
+id_0290,"Small food businesses need an inventory-sharing network. If I have surplus avocados and my neighbor needs them, we should swap. Seriously need a solution.",2025-04-23 00:00:00,Noida,3,survey,food_service
+id_0291,Small-batch manufacturing is hard when you don't own the machines. Connecting with factories that have idle time would solve this. Please help!,2024-11-21 00:00:00,Ahmedabad,3,support_ticket,manufacturing
+id_0292,Short-term appliance rentals are non-existent here. Had to buy a cheap washing machine and it broke within weeks. Wish I could rent quality. Any advice?,2024-01-26 00:00:00,Noida,3,survey,housing
+id_0293,I found a great service that rents washing machines monthly with no deposit! Works perfectly. Seriously need a solution.,2024-08-11 00:00:00,Kolkata,4,support_ticket,general
+id_0294,Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly. It is driving me crazy.,2025-02-10 00:00:00,Bangalore,1,forum,financial
+id_0295,Dorm rooms are unfurnished. Renting furniture for the academic year should be as simple as ordering a pizza. It is driving me crazy.,2024-02-07 00:00:00,Delhi,4,social_media,education
+id_0296,I am hosting a temporary pop-up kitchen and need to rent commercial-grade blenders and mixers for 3 weeks. Extremely frustrated.,2024-05-22 00:00:00,Ahmedabad,2,social_media,housing
+id_0297,Struggling to split rent when we have different salary dates. A tool that handles rolling rent collection based on paydays would be great. Seriously need a solution.,2024-04-17 00:00:00,Pune,1,forum,financial
+id_0298,"Is there an app that lets roommates pay their share of rent as soon as they get paid, and aggregates it for the landlord on the 1st? This is a constant pain point.",2024-05-24 00:00:00,Gurgaon,3,forum,financial
+id_0299,"Looking for a tool that lets wedding clients share a dynamic, real-time schedule with all their independent freelancers. Extremely frustrated.",2024-02-02 00:00:00,Kolkata,4,forum,events
+id_0300,We need a platform to rent furniture from graduating seniors and return it at the end of our academic year. Looking for recommendations.,2024-01-26 00:00:00,Delhi,3,support_ticket,education
+id_0301,Small-batch manufacturing is hard when you don't own the machines. Connecting with factories that have idle time would solve this. This is a constant pain point.,2024-02-13 00:00:00,Pune,3,social_media,manufacturing
+id_0302,Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts.,2025-04-09 00:00:00,Kolkata,5,social_media,events
+id_0303,Tired of selling furniture on Facebook Marketplace at a loss when leaving campus. A returnable furniture subscription is better. Wasting so much time.,2024-10-30 00:00:00,Delhi,4,social_media,education
+id_0304,Is there a marketplace for idle industrial machine capacity? We have a 3D metal printer that we only use 3 days a month. This is a constant pain point.,2024-04-23 00:00:00,Kolkata,5,app_review,manufacturing
+id_0305,Industrial capacity sharing is fragmented. We need a secure platform to list machine availability and verify operator credentials. Looking for recommendations.,2024-07-07 00:00:00,Ahmedabad,3,support_ticket,manufacturing
+id_0306,Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly.,2024-12-07 00:00:00,Noida,3,survey,financial
+id_0307,Learning python is fun but requires practice. Seriously need a solution.,2025-04-30 00:00:00,Ahmedabad,2,app_review,general
+id_0308,"Distributors charge high delivery fees for small orders. If local restaurants could pool their orders, we would save thousands. Any advice?",2024-05-01 00:00:00,Kolkata,5,forum,food_service
+id_0309,The sunset yesterday was absolutely beautiful. Seriously need a solution.,2024-04-23 00:00:00,Hyderabad,2,survey,general
+id_0310,"I want to rent student furniture (desk, chair, bed) for just one semester, but standard rental companies have 12-month minimums. Extremely frustrated.",2024-07-21 00:00:00,Gurgaon,1,survey,education
+id_0311,Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts. Extremely frustrated.,2025-04-14 00:00:00,Delhi,4,app_review,events
+id_0312,Wish I could rent a high-end coffee machine for a 2-week family reunion rather than buying a cheap one that will sit in the closet. Wasting so much time.,2025-01-08 00:00:00,Pune,3,support_ticket,housing
+id_0313,My flatmate is a freelancer with unpredictable payment dates. I always end up paying the full rent on the 1st and waiting weeks for his share. Any advice?,2025-03-26 00:00:00,Pune,4,forum,financial
+id_0314,I want a scheduler where my wedding vendors can see each other's blocked times on the wedding day so they don't double-book slots. It is driving me crazy.,2024-05-04 00:00:00,Ahmedabad,5,social_media,events
+id_0315,We have idle PCB assembly machine capacity during mid-month slumps. Looking for small electronics batches to fill the gap. Any advice?,2025-03-22 00:00:00,Mumbai,5,forum,manufacturing
+id_0316,We have underutilized woodworking machinery in our shop. Would love to lease it out to local carpenters on weekends.,2024-02-16 00:00:00,Pune,5,social_media,manufacturing
+id_0317,"Looking for a group purchasing platform for small restaurants. We can't buy in bulk individually, so we pay retail prices. This is a constant pain point.",2025-02-07 00:00:00,Ahmedabad,3,social_media,food_service
+id_0318,We need a dynamic menu pricing tool that adjusts prices in real-time based on weekly wholesale ingredient cost shifts. Please help!,2025-05-03 00:00:00,Hyderabad,4,social_media,food_service
+id_0319,My dog loves playing fetch in the park. It is driving me crazy.,2024-08-14 00:00:00,Chennai,4,social_media,general
+id_0320,Roommate rent split date conflicts are a monthly headache. Need a platform that holds partial payments until the total rent is gathered. Please help!,2025-05-13 00:00:00,Gurgaon,2,app_review,financial
+id_0321,The customer service at the bank was quite polite. This is a constant pain point.,2025-05-09 00:00:00,Ahmedabad,3,forum,general
+id_0322,Willing to pay a premium for short-term fridge rental in Delhi. High-security deposits on standard rentals are a big barrier. Extremely frustrated.,2024-02-18 00:00:00,Delhi,4,forum,housing
+id_0323,Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. Wasting so much time.,2024-02-28 00:00:00,Delhi,4,support_ticket,education
+id_0324,Managing food costs is a nightmare with current inflation. We need price lock-in agreements for small-scale purchasing. Has anyone solved this?,2024-12-21 00:00:00,Chennai,1,survey,food_service
+id_0325,Wish there was an app that aggregates ingredient orders from multiple local restaurants to negotiate bulk discounts. Any advice?,2024-08-10 00:00:00,Delhi,5,survey,food_service
+id_0326,Moving into a dorm for 9 months. Buying furniture and discarding it at the end of the year is wasteful and expensive.,2024-09-02 00:00:00,Kolkata,4,survey,education
+id_0327,"Our landlord expects rent exactly on the 1st, but my salary date changes. Roommates get frustrated when I ask for a 2-day loan.",2024-02-25 00:00:00,Gurgaon,4,forum,financial
+id_0328,Small restaurants need wholesale discount group buying. Extremely frustrated.,2025-01-02 00:00:00,Bangalore,3,support_ticket,general
+id_0329,We need a portable air conditioner for just the two hottest months of the summer. Long-term rental contracts are too expensive. Any advice?,2024-04-18 00:00:00,Gurgaon,3,app_review,housing
+id_0330,The new metro line is finally open for public. Please help!,2024-03-19 00:00:00,Bangalore,3,social_media,general
+id_0331,We throw away too much fresh produce because we can only buy in fixed large distributor crates. Need flexible sizing. Any advice?,2024-08-14 00:00:00,Hyderabad,3,support_ticket,food_service
+id_0332,Small restaurants need a collective buying syndicate to get wholesale rates from ingredient distributors. Please help!,2025-03-21 00:00:00,Bangalore,1,support_ticket,food_service

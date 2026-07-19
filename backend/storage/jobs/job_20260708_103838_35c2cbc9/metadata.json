@@ -1,0 +1,21 @@
+{
+  "job_id": "job_20260708_103838_35c2cbc9",
+  "original_filename": "unstructured_customer_feedback_dataset.csv",
+  "created_at": "2026-07-08T10:38:38.931952",
+  "status": "uploaded",
+  "row_count": 500,
+  "text_column": "raw_feedback",
+  "column_mapping": {
+    "text_column": "raw_feedback",
+    "timestamp_column": "created_at",
+    "rating_column": "rating",
+    "location_column": "customer_region",
+    "category_column": "product_area",
+    "source_column": "channel",
+    "user_id_column": null
+  },
+  "demo_mode": false,
+  "stages_completed": [],
+  "current_stage": "",
+  "error": null
+}

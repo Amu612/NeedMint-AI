@@ -1,0 +1,33 @@
+{
+  "job_id": "job_20260708_192259_d84dfc88",
+  "original_filename": "unstructured_customer_feedback_dataset.csv",
+  "created_at": "2026-07-08T19:22:59.601144",
+  "status": "completed",
+  "row_count": 500,
+  "text_column": "ground_truth_theme",
+  "column_mapping": {
+    "text_column": "ground_truth_theme",
+    "timestamp_column": "raw_feedback",
+    "rating_column": "rating",
+    "location_column": "feedback_id",
+    "category_column": "product_area",
+    "source_column": "channel",
+    "user_id_column": null
+  },
+  "demo_mode": false,
+  "stages_completed": [
+    "preprocessing",
+    "signal_extraction",
+    "embedding",
+    "clustering",
+    "anomaly_detection",
+    "trend_analysis",
+    "scoring",
+    "evidence_collection",
+    "rag_indexing",
+    "agent_evaluation",
+    "report_generation"
+  ],
+  "current_stage": "report_generation",
+  "error": null
+}

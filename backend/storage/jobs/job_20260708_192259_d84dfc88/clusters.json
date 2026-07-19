@@ -1,0 +1,69 @@
+[
+  {
+    "cluster_id": 0,
+    "label": "Demand Cluster 0: subscription, notifications, support",
+    "keywords": [
+      "subscription",
+      "notifications",
+      "support",
+      "request",
+      "feature",
+      "customer"
+    ],
+    "size": 4,
+    "coherence_score": 0.73,
+    "representative_texts": [
+      "Customer Support",
+      "Subscription",
+      "Notifications",
+      "Feature Request"
+    ],
+    "signal_ids": [
+      "sig_6f9df0187f8a",
+      "sig_c4341be56eeb",
+      "sig_ffc8c18d4fe9",
+      "sig_6a2ba70c73ee"
+    ]
+  },
+  {
+    "cluster_id": 1,
+    "label": "Demand Cluster 1: performance, accessibility, positive",
+    "keywords": [
+      "performance",
+      "accessibility",
+      "positive",
+      "mixed"
+    ],
+    "size": 3,
+    "coherence_score": 0.69,
+    "representative_texts": [
+      "Accessibility",
+      "Positive/Mixed",
+      "Performance"
+    ],
+    "signal_ids": [
+      "sig_f29cadc82c80",
+      "sig_ce9585e48f2f",
+      "sig_10809ab8acf3"
+    ]
+  },
+  {
+    "cluster_id": 2,
+    "label": "Demand Cluster 2: navigation, login, auth",
+    "keywords": [
+      "navigation",
+      "login",
+      "auth"
+    ],
+    "size": 2,
+    "coherence_score": 0.79,
+    "representative_texts": [
+      "UX/Navigation",
+      "Login/Auth"
+    ],
+    "signal_ids": [
+      "sig_432b11a78af1",
+      "sig_eb55f6051136"
+    ]
+  }
+]

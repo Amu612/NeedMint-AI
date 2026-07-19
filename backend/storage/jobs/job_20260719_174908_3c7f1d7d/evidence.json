@@ -1,0 +1,2111 @@
+{
+  "opp_57262ac586db": {
+    "supporting": [
+      {
+        "signal_id": "sig_7ddc77538315",
+        "text": "Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts. Please help!",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000001"
+      },
+      {
+        "signal_id": "sig_ff1ddeaeab7f",
+        "text": " freelance hair stylists and makeup artists constantly clash over wedding day prep times. Need a shared scheduling protocol. Has anyone solved this?",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000009"
+      },
+      {
+        "signal_id": "sig_bbf8dbc04f28",
+        "text": "Bridal makeup schedules keep running late, throwing off the photographer's timeline. Need an active buffer scheduler for wedding days. Extremely frustrated.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000026"
+      },
+      {
+        "signal_id": "sig_b9dd5c6a7f85",
+        "text": "Trying to coordinate my bridal makeup artist, hair stylist, and photographer schedules for the wedding day is causing a breakdown. Seriously need a solution.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000029"
+      },
+      {
+        "signal_id": "sig_777a5c37754e",
+        "text": "Bridal freelancers need a collaborative calendar. Individual booking links don't solve the wedding day timeline coordination problem. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000036"
+      },
+      {
+        "signal_id": "sig_63f508753b42",
+        "text": "I want a scheduler where my wedding vendors can see each other's blocked times on the wedding day so they don't double-book slots. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000038"
+      },
+      {
+        "signal_id": "sig_30d1613d1645",
+        "text": "Wedding photographers and videographers need to coordinate sunset shoots with the makeup touch-up schedule. Currently done via chaotic calls. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000062"
+      },
+      {
+        "signal_id": "sig_2bef834fc752",
+        "text": " freelance hair stylists and makeup artists constantly clash over wedding day prep times. Need a shared scheduling protocol. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000065"
+      },
+      {
+        "signal_id": "sig_4e56e4c387e9",
+        "text": "Is there a collaborative bridal scheduling board where vendors can log their arrival, prep, and departure times in real time? This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000068"
+      },
+      {
+        "signal_id": "sig_49792e66db41",
+        "text": "We had a major wedding delay because the hair stylist and makeup artist miscommunicated the start time. We need a unified scheduling app.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000069"
+      },
+      {
+        "signal_id": "sig_044713d82d1e",
+        "text": "Bridal vendor schedule conflicts are too common. We need a system that alerts vendors when their schedules overlap or conflict. Wasting so much time.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000070"
+      },
+      {
+        "signal_id": "sig_23bc13e0ee57",
+        "text": "Willing to pay for a bridal calendar app that lets independent freelancers claim and trade time slots for prep work. Looking for recommendations.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000074"
+      },
+      {
+        "signal_id": "sig_b95753f78562",
+        "text": "Coordinating bridal photographer, DJ, and decorators is a mess. A single scheduling platform for all wedding day vendors is needed. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000085"
+      },
+      {
+        "signal_id": "sig_183677170cdd",
+        "text": "Wedding photographers and videographers need to coordinate sunset shoots with the makeup touch-up schedule. Currently done via chaotic calls. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000087"
+      },
+      {
+        "signal_id": "sig_51ec54eedbc1",
+        "text": "The decorator and caterer setup schedules need to align. Currently, they arrive at the same time and block the venue entry. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000097"
+      },
+      {
+        "signal_id": "sig_7c7737c07149",
+        "text": "Willing to pay for a bridal calendar app that lets independent freelancers claim and trade time slots for prep work. Extremely frustrated.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000098"
+      },
+      {
+        "signal_id": "sig_c6bdeb38592d",
+        "text": "Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts. Any advice?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000099"
+      },
+      {
+        "signal_id": "sig_a9f6f51d856e",
+        "text": "Is there a collaborative bridal scheduling board where vendors can log their arrival, prep, and departure times in real time? Wasting so much time.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000101"
+      },
+      {
+        "signal_id": "sig_b1adcef392f1",
+        "text": "Coordinating bridal photographer, DJ, and decorators is a mess. A single scheduling platform for all wedding day vendors is needed. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000103"
+      },
+      {
+        "signal_id": "sig_9c1541a96483",
+        "text": "Bridal vendor schedule conflicts are too common. We need a system that alerts vendors when their schedules overlap or conflict. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000110"
+      },
+      {
+        "signal_id": "sig_d774371329f6",
+        "text": "Bridal makeup artists and wedding photographers have scheduling conflicts. It is driving me crazy.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000119"
+      },
+      {
+        "signal_id": "sig_50d4f50f6779",
+        "text": "Our textile factory has idle weaving loom capacity during off-seasons. Need a channel to connect with independent designers. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000123"
+      },
+      {
+        "signal_id": "sig_ab218f354690",
+        "text": "Bridal vendor scheduling is a nightmare. The photographer wants one slot, the makeup artist needs another, and they don't talk to each other. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000128"
+      },
+      {
+        "signal_id": "sig_21622c2dbfb7",
+        "text": "I want a scheduler where my wedding vendors can see each other's blocked times on the wedding day so they don't double-book slots. Please help!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000143"
+      },
+      {
+        "signal_id": "sig_2253a199ff31",
+        "text": "Willing to pay for a bridal calendar app that lets independent freelancers claim and trade time slots for prep work. It is driving me crazy.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000144"
+      },
+      {
+        "signal_id": "sig_6131b9e0cfdf",
+        "text": "Bridal makeup schedules keep running late, throwing off the photographer's timeline. Need an active buffer scheduler for wedding days.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000153"
+      },
+      {
+        "signal_id": "sig_25cbbe0586c7",
+        "text": "Bridal vendor scheduling is a nightmare. The photographer wants one slot, the makeup artist needs another, and they don't talk to each other. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000158"
+      },
+      {
+        "signal_id": "sig_9259992c7711",
+        "text": "Is there a collaborative bridal scheduling board where vendors can log their arrival, prep, and departure times in real time? Any advice?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000169"
+      },
+      {
+        "signal_id": "sig_f42b2e5f13ef",
+        "text": "There's already a wedding day scheduler app where bridal vendors coordinate prepare times. Has anyone solved this?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000171"
+      },
+      {
+        "signal_id": "sig_0620b60d8bf1",
+        "text": "Bridal vendor schedule conflicts are too common. We need a system that alerts vendors when their schedules overlap or conflict. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000172"
+      },
+      {
+        "signal_id": "sig_2042d1e41391",
+        "text": "Looking for a tool that lets wedding clients share a dynamic, real-time schedule with all their independent freelancers. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000176"
+      },
+      {
+        "signal_id": "sig_ccc432817a03",
+        "text": "Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts. It is driving me crazy.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000178"
+      },
+      {
+        "signal_id": "sig_6cbdd2d6bd3b",
+        "text": "Is there an app that syncs bridal party makeup slots with the photographer's portrait schedule? Manual spreadsheets are failing us.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000181"
+      },
+      {
+        "signal_id": "sig_a64d49c52b6e",
+        "text": "Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000191"
+      },
+      {
+        "signal_id": "sig_308577081ae9",
+        "text": "Our textile factory has idle weaving loom capacity during off-seasons. Need a channel to connect with independent designers. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000211"
+      },
+      {
+        "signal_id": "sig_bcd07ac9acf8",
+        "text": "There's already a wedding day scheduler app where bridal vendors coordinate prepare times. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000237"
+      },
+      {
+        "signal_id": "sig_1a817d7c8c8b",
+        "text": "Coordinating bridal photographer, DJ, and decorators is a mess. A single scheduling platform for all wedding day vendors is needed. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000238"
+      },
+      {
+        "signal_id": "sig_876366d98a95",
+        "text": " freelance hair stylists and makeup artists constantly clash over wedding day prep times. Need a shared scheduling protocol. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000244"
+      },
+      {
+        "signal_id": "sig_7acd45f993d3",
+        "text": "Trying to coordinate my bridal makeup artist, hair stylist, and photographer schedules for the wedding day is causing a breakdown. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000245"
+      },
+      {
+        "signal_id": "sig_8bd14b8201ad",
+        "text": "Our textile factory has idle weaving loom capacity during off-seasons. Need a channel to connect with independent designers. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000260"
+      },
+      {
+        "signal_id": "sig_40caabf5bcb3",
+        "text": "I wish there was a centralized dashboard to align bridal freelance vendors on a single timeline. Currently using 5 different chat groups. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000280"
+      },
+      {
+        "signal_id": "sig_b4bf4f09f7bc",
+        "text": "Looking for a tool that lets wedding clients share a dynamic, real-time schedule with all their independent freelancers. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000299"
+      },
+      {
+        "signal_id": "sig_e48277cf785d",
+        "text": "Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000302"
+      },
+      {
+        "signal_id": "sig_45e711955276",
+        "text": "Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a slot shifts. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000311"
+      },
+      {
+        "signal_id": "sig_e0a5813670fd",
+        "text": "I want a scheduler where my wedding vendors can see each other's blocked times on the wedding day so they don't double-book slots. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000314"
+      }
+    ],
+    "contradicting": [
+      {
+        "signal_id": "sig_37395c482f6f",
+        "text": "We had a major wedding delay because the hair stylist and makeup artist miscommunicated the start time. We need a unified scheduling app. Wasting so much time.",
+        "similarity_score": 0.9,
+        "evidence_type": "contradicting",
+        "source_row_id": "row_000011"
+      },
+      {
+        "signal_id": "sig_921d1aa42614",
+        "text": "There's already a wedding day scheduler app where bridal vendors coordinate prepare times. Any advice?",
+        "similarity_score": 0.9,
+        "evidence_type": "contradicting",
+        "source_row_id": "row_000025"
+      }
+    ],
+    "supporting_count": 45,
+    "contradicting_count": 2
+  },
+  "opp_6eb46348a696": {
+    "supporting": [
+      {
+        "signal_id": "sig_0a08b79777aa",
+        "text": "Looking for a monthly rental for a vacuum cleaner. I only need it for post-renovation deep cleaning, not permanently. It is driving me crazy.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000002"
+      },
+      {
+        "signal_id": "sig_7706835e2877",
+        "text": "I need a short term washing machine rental for 3 months. Looking for recommendations.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000005"
+      },
+      {
+        "signal_id": "sig_c94fa84c52a8",
+        "text": "Willing to pay a premium for short-term fridge rental in Delhi. High-security deposits on standard rentals are a big barrier.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000006"
+      },
+      {
+        "signal_id": "sig_946a7c4fdf58",
+        "text": "I am looking to rent an oven for the holiday baking season (just December). Buying one makes no sense. Seriously need a solution.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000007"
+      },
+      {
+        "signal_id": "sig_f54d8af19e1e",
+        "text": "I am looking to rent an oven for the holiday baking season (just December). Buying one makes no sense.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000012"
+      },
+      {
+        "signal_id": "sig_f09e564f9050",
+        "text": "I need a short term washing machine rental for 3 months. It is driving me crazy.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000017"
+      },
+      {
+        "signal_id": "sig_cbaca9621bc1",
+        "text": "We have underutilized woodworking machinery in our shop. Would love to lease it out to local carpenters on weekends. Looking for recommendations.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000030"
+      },
+      {
+        "signal_id": "sig_3c479286b401",
+        "text": "Looking for a monthly rental for a vacuum cleaner. I only need it for post-renovation deep cleaning, not permanently. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000034"
+      },
+      {
+        "signal_id": "sig_314def147d80",
+        "text": "Are there any appliance rental websites that offer month-to-month terms? Everything requires a long lease. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000043"
+      },
+      {
+        "signal_id": "sig_70b998a9e881",
+        "text": "Willing to pay a premium for short-term fridge rental in Delhi. High-security deposits on standard rentals are a big barrier. Looking for recommendations.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000048"
+      },
+      {
+        "signal_id": "sig_9068b9a1a1c3",
+        "text": "I am looking to rent an oven for the holiday baking season (just December). Buying one makes no sense. Please help!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000056"
+      },
+      {
+        "signal_id": "sig_023ec574194f",
+        "text": "We need a temporary water purifier for our summer rental house, but standard rental companies only do annual subscriptions. Looking for recommendations.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000058"
+      },
+      {
+        "signal_id": "sig_4ee2027bd811",
+        "text": "Are there any appliance rental websites that offer month-to-month terms? Everything requires a long lease. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000060"
+      },
+      {
+        "signal_id": "sig_2632a7e324b9",
+        "text": "Willing to pay a premium for short-term fridge rental in Delhi. High-security deposits on standard rentals are a big barrier. Extremely frustrated.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000066"
+      },
+      {
+        "signal_id": "sig_3c16c1a5de46",
+        "text": "I need a short term washing machine rental for 3 months. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000075"
+      },
+      {
+        "signal_id": "sig_b14c9af3afae",
+        "text": "I found a great service that rents washing machines monthly with no deposit! Works perfectly. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000080"
+      },
+      {
+        "signal_id": "sig_be8fd1c49c95",
+        "text": "Short-term appliance rentals are non-existent here. Had to buy a cheap washing machine and it broke within weeks. Wish I could rent quality. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000084"
+      },
+      {
+        "signal_id": "sig_4a9cef5c5acc",
+        "text": "Need a temporary induction cooktop while our gas line is being repaired. Can't find anyone renting them for under a year. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000089"
+      },
+      {
+        "signal_id": "sig_43e3eb921fc4",
+        "text": "Looking for short-term microwave rental in Chennai. Every dealer I talked to only rents to corporate offices, not individuals. Please help!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000105"
+      },
+      {
+        "signal_id": "sig_c6a385d4e486",
+        "text": "We need a temporary water purifier for our summer rental house, but standard rental companies only do annual subscriptions. Any advice?",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000108"
+      },
+      {
+        "signal_id": "sig_84a9aa211e64",
+        "text": "I want to rent a dishwasher for six months to see if it fits my kitchen routine before making a purchase decision. Any advice?",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000120"
+      },
+      {
+        "signal_id": "sig_b5d6d2ada6ac",
+        "text": "Our washing machine broke down and parts will take a month. Is there any short-term appliance rental service near Pune? Wasting so much time.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000124"
+      },
+      {
+        "signal_id": "sig_2a0065e60aa8",
+        "text": "I need a short term washing machine rental for 3 months. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000131"
+      },
+      {
+        "signal_id": "sig_b1978d78a84a",
+        "text": "Need a temporary induction cooktop while our gas line is being repaired. Can't find anyone renting them for under a year. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000146"
+      },
+      {
+        "signal_id": "sig_c29a437bc9e2",
+        "text": "Willing to pay a premium for short-term fridge rental in Delhi. High-security deposits on standard rentals are a big barrier. Has anyone solved this?",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000147"
+      },
+      {
+        "signal_id": "sig_6573af4463e4",
+        "text": "Moving to Mumbai for a short project. Wish there was a service that lets me rent a small fridge and microwave without huge security deposits. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000165"
+      },
+      {
+        "signal_id": "sig_bac6a84736cc",
+        "text": "Willing to pay a premium for short-term fridge rental in Delhi. High-security deposits on standard rentals are a big barrier. Please help!",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000173"
+      },
+      {
+        "signal_id": "sig_c2234c6edffc",
+        "text": "We need a temporary water purifier for our summer rental house, but standard rental companies only do annual subscriptions. Extremely frustrated.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000175"
+      },
+      {
+        "signal_id": "sig_ad33da961afd",
+        "text": "We need a portable air conditioner for just the two hottest months of the summer. Long-term rental contracts are too expensive. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000198"
+      },
+      {
+        "signal_id": "sig_e958a3217833",
+        "text": "Is there a marketplace to rent home appliances directly from other students who are going away for the summer? Any advice?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000201"
+      },
+      {
+        "signal_id": "sig_b13848741b41",
+        "text": "We have underutilized woodworking machinery in our shop. Would love to lease it out to local carpenters on weekends. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000202"
+      },
+      {
+        "signal_id": "sig_5cf59a36bc69",
+        "text": "Short-term appliance rentals are non-existent here. Had to buy a cheap washing machine and it broke within weeks. Wish I could rent quality. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000215"
+      },
+      {
+        "signal_id": "sig_fcf1928cfbf8",
+        "text": "We have underutilized woodworking machinery in our shop. Would love to lease it out to local carpenters on weekends. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000216"
+      },
+      {
+        "signal_id": "sig_7b24d5bc4048",
+        "text": "Moving to Mumbai for a short project. Wish there was a service that lets me rent a small fridge and microwave without huge security deposits. Please help!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000234"
+      },
+      {
+        "signal_id": "sig_5bca7111ffc6",
+        "text": "Looking for a short-term dryer rental in Bangalore. The monsoon makes line-drying impossible. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000235"
+      },
+      {
+        "signal_id": "sig_e57d7439d974",
+        "text": "Short-term appliance rentals are non-existent here. Had to buy a cheap washing machine and it broke within weeks. Wish I could rent quality. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000239"
+      },
+      {
+        "signal_id": "sig_2f959efc6103",
+        "text": "I move apartments every 6 months. It's frustrating that I have to buy and resell appliances each time. Month-to-month rentals would save me. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000241"
+      },
+      {
+        "signal_id": "sig_0457e7735628",
+        "text": "I found a great service that rents washing machines monthly with no deposit! Works perfectly. Has anyone solved this?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000247"
+      },
+      {
+        "signal_id": "sig_af7962260c7d",
+        "text": "I found a great service that rents washing machines monthly with no deposit! Works perfectly. Please help!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000250"
+      },
+      {
+        "signal_id": "sig_fced56a4c496",
+        "text": "Looking for a short-term dryer rental in Bangalore. The monsoon makes line-drying impossible. Wasting so much time.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000255"
+      },
+      {
+        "signal_id": "sig_5f5a649af558",
+        "text": "We have underutilized woodworking machinery in our shop. Would love to lease it out to local carpenters on weekends. Wasting so much time.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000267"
+      },
+      {
+        "signal_id": "sig_eb8e0068bb5d",
+        "text": "I move apartments every 6 months. It's frustrating that I have to buy and resell appliances each time. Month-to-month rentals would save me. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000289"
+      },
+      {
+        "signal_id": "sig_3de9a4c1e95b",
+        "text": "Short-term appliance rentals are non-existent here. Had to buy a cheap washing machine and it broke within weeks. Wish I could rent quality. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000292"
+      },
+      {
+        "signal_id": "sig_5c1c6b2466bd",
+        "text": "We have underutilized woodworking machinery in our shop. Would love to lease it out to local carpenters on weekends.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000316"
+      },
+      {
+        "signal_id": "sig_82b09fb1425b",
+        "text": "We need a portable air conditioner for just the two hottest months of the summer. Long-term rental contracts are too expensive. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000329"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 45,
+    "contradicting_count": 0
+  },
+  "opp_12d1820dff00": {
+    "supporting": [
+      {
+        "signal_id": "sig_08d0b1a6d754",
+        "text": "Small restaurants need a collective buying syndicate to get wholesale rates from ingredient distributors. It is driving me crazy.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000014"
+      },
+      {
+        "signal_id": "sig_c101299927b4",
+        "text": "Unpredictable logistics means ingredient deliveries are often late, forcing us to buy retail at local supermarkets. It is driving me crazy.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000021"
+      },
+      {
+        "signal_id": "sig_80b3ca5bac7e",
+        "text": "Fluctuating dairy prices are eating into our restaurant margins. Fixed-price supply contracts are only for major chains. This is a constant pain point.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000023"
+      },
+      {
+        "signal_id": "sig_4cd93ab8105d",
+        "text": "We throw away too much fresh produce because we can only buy in fixed large distributor crates. Need flexible sizing. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000033"
+      },
+      {
+        "signal_id": "sig_680f3cb07948",
+        "text": "Small food businesses need an inventory-sharing network. If I have surplus avocados and my neighbor needs them, we should swap. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000037"
+      },
+      {
+        "signal_id": "sig_a94471fb26ac",
+        "text": "Small restaurants need a collective buying syndicate to get wholesale rates from ingredient distributors. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000050"
+      },
+      {
+        "signal_id": "sig_aa5199ef1d08",
+        "text": "Small restaurant owners have no bargaining power with national food distributors. We need a collaborative ordering network.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000052"
+      },
+      {
+        "signal_id": "sig_3ff282e42faf",
+        "text": "Distributors demand cash on delivery for small orders, which hurts our cash flow. We need a flexible purchasing credit system. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000067"
+      },
+      {
+        "signal_id": "sig_feb3dd04a82d",
+        "text": "Fluctuating dairy prices are eating into our restaurant margins. Fixed-price supply contracts are only for major chains. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000076"
+      },
+      {
+        "signal_id": "sig_f4b19e29f748",
+        "text": "Is there a local produce exchange where restaurants can buy surplus ingredients from local farms at short notice?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000093"
+      },
+      {
+        "signal_id": "sig_ad3552754c39",
+        "text": "Tired of ingredient quality inconsistency from main vendors. Need a platform that rates local wholesale distributors. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000096"
+      },
+      {
+        "signal_id": "sig_bfcdc91215f6",
+        "text": "We throw away too much fresh produce because we can only buy in fixed large distributor crates. Need flexible sizing. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000104"
+      },
+      {
+        "signal_id": "sig_a1b7c3d3173e",
+        "text": "Is there an ingredients marketplace that specializes in odd-lot bulk purchases for boutique restaurants? This is a constant pain point.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000112"
+      },
+      {
+        "signal_id": "sig_7cfa0d4eb267",
+        "text": "Ingredient purchasing is disorganized. We spend hours calling different vendors to find the best price on chicken breast. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000113"
+      },
+      {
+        "signal_id": "sig_375f87aa177c",
+        "text": "We get wholesale discounts from food distributors using our local restaurant purchasing co-op. Please help!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000116"
+      },
+      {
+        "signal_id": "sig_4b51b9ace8cd",
+        "text": "Wish there was an app that aggregates ingredient orders from multiple local restaurants to negotiate bulk discounts. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000122"
+      },
+      {
+        "signal_id": "sig_49edb70b5357",
+        "text": "Small restaurants need wholesale discount group buying. Wasting so much time.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000126"
+      },
+      {
+        "signal_id": "sig_e6404b7c625e",
+        "text": "Distributors charge high delivery fees for small orders. If local restaurants could pool their orders, we would save thousands. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000129"
+      },
+      {
+        "signal_id": "sig_88536f7ff532",
+        "text": "Small restaurant owners have no bargaining power with national food distributors. We need a collaborative ordering network. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000136"
+      },
+      {
+        "signal_id": "sig_c7241c5a0900",
+        "text": "Distributors charge high delivery fees for small orders. If local restaurants could pool their orders, we would save thousands.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000145"
+      },
+      {
+        "signal_id": "sig_d67f1bcdec11",
+        "text": "Is there a local produce exchange where restaurants can buy surplus ingredients from local farms at short notice? It is driving me crazy.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000148"
+      },
+      {
+        "signal_id": "sig_dd8784d51bc4",
+        "text": "We need a dynamic menu pricing tool that adjusts prices in real-time based on weekly wholesale ingredient cost shifts. Wasting so much time.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000170"
+      },
+      {
+        "signal_id": "sig_433d72791d96",
+        "text": "Small food businesses need an inventory-sharing network. If I have surplus avocados and my neighbor needs them, we should swap. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000182"
+      },
+      {
+        "signal_id": "sig_48f0856b0bb0",
+        "text": "Managing food costs is a nightmare with current inflation. We need price lock-in agreements for small-scale purchasing. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000186"
+      },
+      {
+        "signal_id": "sig_bc2331c95197",
+        "text": "Tired of supply chain surprises. One week tomatoes are cheap, the next week they are out of stock or double the price. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000208"
+      },
+      {
+        "signal_id": "sig_46b866cdc67c",
+        "text": "Small restaurants need a collective buying syndicate to get wholesale rates from ingredient distributors. Please help!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000227"
+      },
+      {
+        "signal_id": "sig_00effe53eff2",
+        "text": "We get wholesale discounts from food distributors using our local restaurant purchasing co-op. It is driving me crazy.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000230"
+      },
+      {
+        "signal_id": "sig_a75d84c32356",
+        "text": "Distributors demand cash on delivery for small orders, which hurts our cash flow. We need a flexible purchasing credit system. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000252"
+      },
+      {
+        "signal_id": "sig_b4febf40f8b0",
+        "text": "Wish there was an app that aggregates ingredient orders from multiple local restaurants to negotiate bulk discounts. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000253"
+      },
+      {
+        "signal_id": "sig_a8abd2a4111e",
+        "text": "Unpredictable demand means we either run out of fish or throw it away. Distributor ordering timelines are too rigid. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000256"
+      },
+      {
+        "signal_id": "sig_817c97e0f2bc",
+        "text": "We get wholesale discounts from food distributors using our local restaurant purchasing co-op. Has anyone solved this?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000258"
+      },
+      {
+        "signal_id": "sig_3aaae72348dd",
+        "text": "Unpredictable logistics means ingredient deliveries are often late, forcing us to buy retail at local supermarkets.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000263"
+      },
+      {
+        "signal_id": "sig_d794bbf0a195",
+        "text": "Ingredient purchasing is disorganized. We spend hours calling different vendors to find the best price on chicken breast. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000264"
+      },
+      {
+        "signal_id": "sig_9473e5e295a5",
+        "text": "Looking for a group purchasing platform for small restaurants. We can't buy in bulk individually, so we pay retail prices. Looking for recommendations.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000272"
+      },
+      {
+        "signal_id": "sig_7aba8b79e67b",
+        "text": "Tired of supply chain surprises. One week tomatoes are cheap, the next week they are out of stock or double the price. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000273"
+      },
+      {
+        "signal_id": "sig_5e521f304f2e",
+        "text": "Small food businesses need an inventory-sharing network. If I have surplus avocados and my neighbor needs them, we should swap. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000290"
+      },
+      {
+        "signal_id": "sig_57d463c51e2a",
+        "text": "Looking for a group purchasing platform for small restaurants. We can't buy in bulk individually, so we pay retail prices. This is a constant pain point.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000317"
+      },
+      {
+        "signal_id": "sig_64c342901487",
+        "text": "We need a dynamic menu pricing tool that adjusts prices in real-time based on weekly wholesale ingredient cost shifts. Please help!",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000318"
+      },
+      {
+        "signal_id": "sig_e09ca33d2ddc",
+        "text": "The customer service at the bank was quite polite. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000321"
+      },
+      {
+        "signal_id": "sig_bab3790b7099",
+        "text": "Managing food costs is a nightmare with current inflation. We need price lock-in agreements for small-scale purchasing. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000324"
+      },
+      {
+        "signal_id": "sig_f3e41662c639",
+        "text": "Small restaurants need wholesale discount group buying. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000328"
+      }
+    ],
+    "contradicting": [
+      {
+        "signal_id": "sig_d5404d8abae0",
+        "text": "Small restaurant owners have no bargaining power with national food distributors. We need a collaborative ordering network. It is driving me crazy.",
+        "similarity_score": 0.9,
+        "evidence_type": "contradicting",
+        "source_row_id": "row_000008"
+      }
+    ],
+    "supporting_count": 41,
+    "contradicting_count": 1
+  },
+  "opp_4a23da215a7e": {
+    "supporting": [
+      {
+        "signal_id": "sig_4fed342a41e8",
+        "text": "We need a roommate rent splitting app that accounts for different income dates. Standard split apps only log expenses, they don't hold funds. Looking for recommendations.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000003"
+      },
+      {
+        "signal_id": "sig_ed42f0ca3314",
+        "text": "I wish there was a rent split tool that acts as a financial escrow, allowing roommates to deposit their share on different dates. Wasting so much time.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000016"
+      },
+      {
+        "signal_id": "sig_5277836abf04",
+        "text": "We need a roommate rent splitting app that accounts for different income dates. Standard split apps only log expenses, they don't hold funds. It is driving me crazy.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000020"
+      },
+      {
+        "signal_id": "sig_6464c53d0ab5",
+        "text": "My roommate gets paid on the 10th but rent is due on the 1st. I have to front the money every single month and it's exhausting. Extremely frustrated.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000031"
+      },
+      {
+        "signal_id": "sig_a00cbbc49077",
+        "text": "Tired of arguing with my flatmate because his salary is credited late and he misses the rent split date. Wish we had a buffer system. Please help!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000032"
+      },
+      {
+        "signal_id": "sig_9fc42c1cade3",
+        "text": "We are 3 roommates with different pay cycles (weekly, bi-weekly, monthly). Splitting rent on the 1st causes constant cash flow stress.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000045"
+      },
+      {
+        "signal_id": "sig_5024857b9385",
+        "text": "Salary date mismatch among roommates makes paying rent a nightmare. I get paid on the 25th, they get paid on the 5th. This is a constant pain point.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000053"
+      },
+      {
+        "signal_id": "sig_8fbcab316f1e",
+        "text": "My roommates get paid late so fronting rent split on 1st is annoying. Please help!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000055"
+      },
+      {
+        "signal_id": "sig_5e45abbd804f",
+        "text": "Salary date mismatch among roommates makes paying rent a nightmare. I get paid on the 25th, they get paid on the 5th. Has anyone solved this?",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000071"
+      },
+      {
+        "signal_id": "sig_fda58f13adef",
+        "text": "Our landlord expects rent exactly on the 1st, but my salary date changes. Roommates get frustrated when I ask for a 2-day loan. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000077"
+      },
+      {
+        "signal_id": "sig_39712b3d1446",
+        "text": "Salary date mismatch among roommates makes paying rent a nightmare. I get paid on the 25th, they get paid on the 5th. Please help!",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000083"
+      },
+      {
+        "signal_id": "sig_e33ccc124e8d",
+        "text": "Struggling to split rent when we have different salary dates. A tool that handles rolling rent collection based on paydays would be great. Seriously need a solution.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000088"
+      },
+      {
+        "signal_id": "sig_fd4c02751cf6",
+        "text": "We are 3 roommates with different pay cycles (weekly, bi-weekly, monthly). Splitting rent on the 1st causes constant cash flow stress. Looking for recommendations.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000100"
+      },
+      {
+        "signal_id": "sig_c3ede1c90715",
+        "text": "Is there a service that advances roommate rent portions to the landlord and collects from roommates on their respective paydays? Has anyone solved this?",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000106"
+      },
+      {
+        "signal_id": "sig_19735652bda0",
+        "text": "My roommates get paid late so fronting rent split on 1st is annoying. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000111"
+      },
+      {
+        "signal_id": "sig_566ae763fd43",
+        "text": "Looking for a rent payment app that accommodates different salary schedules. Half our flat gets paid weekly, the other half monthly. Has anyone solved this?",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000121"
+      },
+      {
+        "signal_id": "sig_ac9e95a484e6",
+        "text": "Fronting rent for my roommates who get paid late is ruining our friendship. There should be a system to automate rent collection buffers. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000138"
+      },
+      {
+        "signal_id": "sig_5fde25bc9d3f",
+        "text": "Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly. This is a constant pain point.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000140"
+      },
+      {
+        "signal_id": "sig_c0aab2f2b33d",
+        "text": "Is there an app that lets roommates pay their share of rent as soon as they get paid, and aggregates it for the landlord on the 1st? Please help!",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000151"
+      },
+      {
+        "signal_id": "sig_821e3b4b6dac",
+        "text": "Is there an app that lets roommates pay their share of rent as soon as they get paid, and aggregates it for the landlord on the 1st? This is a constant pain point.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000154"
+      },
+      {
+        "signal_id": "sig_8e2050731c63",
+        "text": "Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly. Wasting so much time.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000163"
+      },
+      {
+        "signal_id": "sig_2466c42d96d4",
+        "text": "Tired of manual follow-ups for rent splits. If we get paid on different dates, the app should adjust the collection timeline automatically. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000167"
+      },
+      {
+        "signal_id": "sig_84a127d8f5a1",
+        "text": "Is there any way to set up automatic rent collection from roommates that syncs with their direct deposits? Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000168"
+      },
+      {
+        "signal_id": "sig_7d502e454059",
+        "text": "Our landlord expects rent exactly on the 1st, but my salary date changes. Roommates get frustrated when I ask for a 2-day loan. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000177"
+      },
+      {
+        "signal_id": "sig_4d2fd5094dcc",
+        "text": "Fronting rent for my roommates who get paid late is ruining our friendship. There should be a system to automate rent collection buffers. It is driving me crazy.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000184"
+      },
+      {
+        "signal_id": "sig_be3773ec5edb",
+        "text": "We are 3 roommates with different pay cycles (weekly, bi-weekly, monthly). Splitting rent on the 1st causes constant cash flow stress. Please help!",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000193"
+      },
+      {
+        "signal_id": "sig_5ef5ddeea5a8",
+        "text": "Is there an app that lets roommates pay their share of rent as soon as they get paid, and aggregates it for the landlord on the 1st? Wasting so much time.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000195"
+      },
+      {
+        "signal_id": "sig_f58178034b77",
+        "text": "My roommate gets paid on the 10th but rent is due on the 1st. I have to front the money every single month and it's exhausting. This is a constant pain point.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000203"
+      },
+      {
+        "signal_id": "sig_58fc06648bf3",
+        "text": "Our roommate group uses a rent manager app that coordinates salary buffers for us.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000221"
+      },
+      {
+        "signal_id": "sig_0b0099d5e42c",
+        "text": "Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly. Has anyone solved this?",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000224"
+      },
+      {
+        "signal_id": "sig_74658103a1db",
+        "text": "We are 3 roommates with different pay cycles (weekly, bi-weekly, monthly). Splitting rent on the 1st causes constant cash flow stress. Wasting so much time.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000231"
+      },
+      {
+        "signal_id": "sig_34fbe9fb92f2",
+        "text": "We are 3 roommates with different pay cycles (weekly, bi-weekly, monthly). Splitting rent on the 1st causes constant cash flow stress. Seriously need a solution.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000233"
+      },
+      {
+        "signal_id": "sig_8b13953c988a",
+        "text": "Salary date mismatch among roommates makes paying rent a nightmare. I get paid on the 25th, they get paid on the 5th.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000236"
+      },
+      {
+        "signal_id": "sig_2f12f280ad61",
+        "text": "Is there a service that advances roommate rent portions to the landlord and collects from roommates on their respective paydays?",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000248"
+      },
+      {
+        "signal_id": "sig_bf5c3356cffa",
+        "text": "Roommate rent split date conflicts are a monthly headache. Need a platform that holds partial payments until the total rent is gathered. Please help!",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000270"
+      },
+      {
+        "signal_id": "sig_b9b11f27733a",
+        "text": "We need a roommate rent splitting app that accounts for different income dates. Standard split apps only log expenses, they don't hold funds. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000277"
+      },
+      {
+        "signal_id": "sig_531a208bff6f",
+        "text": "Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly. Looking for recommendations.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000283"
+      },
+      {
+        "signal_id": "sig_64d2431b33ad",
+        "text": "Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly. It is driving me crazy.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000294"
+      },
+      {
+        "signal_id": "sig_baf5cd1c084a",
+        "text": "Coordination of rent payment is a mess. Need an app that tracks individual salary dates and schedules automated split requests accordingly.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000306"
+      },
+      {
+        "signal_id": "sig_5645c741d45c",
+        "text": "My flatmate is a freelancer with unpredictable payment dates. I always end up paying the full rent on the 1st and waiting weeks for his share. Any advice?",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000313"
+      },
+      {
+        "signal_id": "sig_b465ab35de86",
+        "text": "Our landlord expects rent exactly on the 1st, but my salary date changes. Roommates get frustrated when I ask for a 2-day loan.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000327"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 41,
+    "contradicting_count": 0
+  },
+  "opp_781445397374": {
+    "supporting": [
+      {
+        "signal_id": "sig_31de934ff81d",
+        "text": "Looking for a platform to list our idle laser cutting machine capacity. It's a waste of capital to let it sit unused. Extremely frustrated.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000015"
+      },
+      {
+        "signal_id": "sig_328dd2dd01aa",
+        "text": "Our engineering firm has an idle waterjet cutter. We want to monetize its downtime but don't know where to find clients. Any advice?",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000028"
+      },
+      {
+        "signal_id": "sig_cbd11870fdab",
+        "text": "Is there a way to lease unused robotic welding capacity from nearby automotive suppliers? Their machines are often idle. Has anyone solved this?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000040"
+      },
+      {
+        "signal_id": "sig_1200de51849b",
+        "text": "Is there an online register of machine shops with spare capacity? Currently, we have to cold-call local shops to find machine time. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000049"
+      },
+      {
+        "signal_id": "sig_25b50bd0a947",
+        "text": "Small-batch manufacturing is hard when you don't own the machines. Connecting with factories that have idle time would solve this.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000059"
+      },
+      {
+        "signal_id": "sig_834ae779d469",
+        "text": "Industrial capacity sharing is fragmented. We need a secure platform to list machine availability and verify operator credentials. Wasting so much time.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000073"
+      },
+      {
+        "signal_id": "sig_f2d82febfbcd",
+        "text": "Is there a marketplace for idle industrial machine capacity? We have a 3D metal printer that we only use 3 days a month. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000079"
+      },
+      {
+        "signal_id": "sig_1b13e7b50630",
+        "text": "Is there any network of machine shops that share idle capacity for prototype manufacturing? We need CNC routing time. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000081"
+      },
+      {
+        "signal_id": "sig_0192f5dfc27a",
+        "text": "Factories should lease out idle CNC machine spare capacity. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000082"
+      },
+      {
+        "signal_id": "sig_46fb94d9e884",
+        "text": "Is there a marketplace for idle industrial machine capacity? We have a 3D metal printer that we only use 3 days a month.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000092"
+      },
+      {
+        "signal_id": "sig_a56205519a20",
+        "text": "Monetizing idle machine capacity would help cover our shop's fixed overheads. We need a trusted industrial rental broker. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000115"
+      },
+      {
+        "signal_id": "sig_fe7f360f32c8",
+        "text": "Connecting small hardware startups with manufacturers who have idle machinery would accelerate prototyping significantly. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000125"
+      },
+      {
+        "signal_id": "sig_6edec70c4ead",
+        "text": "Is there a way to lease unused robotic welding capacity from nearby automotive suppliers? Their machines are often idle. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000133"
+      },
+      {
+        "signal_id": "sig_7fff6aaf5bf8",
+        "text": "Our factory CNC machine sits idle for 15 hours a week. Wish we could easily lease out this spare capacity to local makers. Please help!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000134"
+      },
+      {
+        "signal_id": "sig_8c401af56173",
+        "text": "Industrial capacity sharing is fragmented. We need a secure platform to list machine availability and verify operator credentials.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000137"
+      },
+      {
+        "signal_id": "sig_38d60fa5b0a6",
+        "text": "We have idle PCB assembly machine capacity during mid-month slumps. Looking for small electronics batches to fill the gap. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000157"
+      },
+      {
+        "signal_id": "sig_4dcb25a37cde",
+        "text": "Small machine shops need an Airbnb-style platform to share unused capacity. We have lathes and mills idle during night shifts. Wasting so much time.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000166"
+      },
+      {
+        "signal_id": "sig_1bbfb01a0b20",
+        "text": "We have idle PCB assembly machine capacity during mid-month slumps. Looking for small electronics batches to fill the gap. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000179"
+      },
+      {
+        "signal_id": "sig_20a76fcb6418",
+        "text": "Small machine shops need an Airbnb-style platform to share unused capacity. We have lathes and mills idle during night shifts. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000185"
+      },
+      {
+        "signal_id": "sig_ea20b439a0da",
+        "text": "Factories should lease out idle CNC machine spare capacity.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000187"
+      },
+      {
+        "signal_id": "sig_3c3ddf5c7ce1",
+        "text": "Is there a way to lease unused robotic welding capacity from nearby automotive suppliers? Their machines are often idle.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000194"
+      },
+      {
+        "signal_id": "sig_3c4b702eb99d",
+        "text": "Is there an online register of machine shops with spare capacity? Currently, we have to cold-call local shops to find machine time. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000196"
+      },
+      {
+        "signal_id": "sig_c29d1f29d1e5",
+        "text": "Is there any network of machine shops that share idle capacity for prototype manufacturing? We need CNC routing time. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000204"
+      },
+      {
+        "signal_id": "sig_53f5b1a3f821",
+        "text": "We have idle metal bending machines. Need a business-to-business platform to list these open slots to structural engineers.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000206"
+      },
+      {
+        "signal_id": "sig_57614b6a9c67",
+        "text": "Is there a way to lease unused robotic welding capacity from nearby automotive suppliers? Their machines are often idle. It is driving me crazy.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000207"
+      },
+      {
+        "signal_id": "sig_920b90874469",
+        "text": "Connecting small hardware startups with manufacturers who have idle machinery would accelerate prototyping significantly. Please help!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000213"
+      },
+      {
+        "signal_id": "sig_153c0c4eef41",
+        "text": "Industrial capacity sharing is fragmented. We need a secure platform to list machine availability and verify operator credentials. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000217"
+      },
+      {
+        "signal_id": "sig_f81f70c3c479",
+        "text": "Looking for a platform to list our idle laser cutting machine capacity. It's a waste of capital to let it sit unused.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000251"
+      },
+      {
+        "signal_id": "sig_9b163ed2b584",
+        "text": "We need access to a specialized industrial press for a week. Purchasing one is out of the question; leasing idle time is the key. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000286"
+      },
+      {
+        "signal_id": "sig_ff88630a6492",
+        "text": "Small-batch manufacturing is hard when you don't own the machines. Connecting with factories that have idle time would solve this. Please help!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000291"
+      },
+      {
+        "signal_id": "sig_9cc2b8565227",
+        "text": "Small-batch manufacturing is hard when you don't own the machines. Connecting with factories that have idle time would solve this. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000301"
+      },
+      {
+        "signal_id": "sig_5bf4a7952c2d",
+        "text": "Is there a marketplace for idle industrial machine capacity? We have a 3D metal printer that we only use 3 days a month. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000304"
+      },
+      {
+        "signal_id": "sig_63dd901a55d0",
+        "text": "Industrial capacity sharing is fragmented. We need a secure platform to list machine availability and verify operator credentials. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000305"
+      },
+      {
+        "signal_id": "sig_9c1599ac8e81",
+        "text": "We have idle PCB assembly machine capacity during mid-month slumps. Looking for small electronics batches to fill the gap. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000315"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 34,
+    "contradicting_count": 0
+  },
+  "opp_0ccf9d90913c": {
+    "supporting": [
+      {
+        "signal_id": "sig_229fe586f131",
+        "text": "Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. Seriously need a solution.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000004"
+      },
+      {
+        "signal_id": "sig_673512bcecdf",
+        "text": "Is there a furniture subscription service designed specifically for college students? We need flexible, monthly terms. Any advice?",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000018"
+      },
+      {
+        "signal_id": "sig_85c01aa898cc",
+        "text": "Discarded student furniture piles up on sidewalks every graduation. A circular rental economy for students would fix this. Has anyone solved this?",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000022"
+      },
+      {
+        "signal_id": "sig_aede545cf432",
+        "text": "Buying furniture for a 6-month exchange program is a huge headache. Rental services are targeted at corporate relocations. Please help!",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000024"
+      },
+      {
+        "signal_id": "sig_49f1c765c193",
+        "text": "I subscribed to a student dorm furniture rental package, they set it up in 10 minutes. It is driving me crazy.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000035"
+      },
+      {
+        "signal_id": "sig_944c30c6164c",
+        "text": "We need a platform to rent furniture from graduating seniors and return it at the end of our academic year. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000047"
+      },
+      {
+        "signal_id": "sig_44b267a84ea1",
+        "text": "I want to rent a quality ergonomic desk chair for my exam preparation months, then return it. Buying one is too expensive. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000057"
+      },
+      {
+        "signal_id": "sig_a44874db0b4d",
+        "text": "Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000064"
+      },
+      {
+        "signal_id": "sig_ee3d28215039",
+        "text": "Discarded student furniture piles up on sidewalks every graduation. A circular rental economy for students would fix this. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000078"
+      },
+      {
+        "signal_id": "sig_d91d7fda69af",
+        "text": "Looking for a package rental (bed, desk, wardrobe, lamp) for the academic year with delivery and setup included. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000086"
+      },
+      {
+        "signal_id": "sig_8c0a26af3408",
+        "text": "Looking for temporary student furniture packages. Buying cheap IKEA furniture that breaks during moving is a waste. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000091"
+      },
+      {
+        "signal_id": "sig_e0b56bb34ec2",
+        "text": "Moving into a dorm for 9 months. Buying furniture and discarding it at the end of the year is wasteful and expensive. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000109"
+      },
+      {
+        "signal_id": "sig_6eb1940ce483",
+        "text": "Students need flexible short term study desk rentals for exams.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000114"
+      },
+      {
+        "signal_id": "sig_a8d975c7836a",
+        "text": "Moving into a dorm for 9 months. Buying furniture and discarding it at the end of the year is wasteful and expensive.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000117"
+      },
+      {
+        "signal_id": "sig_fa87e7b6190c",
+        "text": "Discarded student furniture piles up on sidewalks every graduation. A circular rental economy for students would fix this. Wasting so much time.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000127"
+      },
+      {
+        "signal_id": "sig_de9961fe3e5c",
+        "text": "Is there a service that rents out dorm-sized appliances and furniture with flexible pickup dates aligned with finals week?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000135"
+      },
+      {
+        "signal_id": "sig_d54ec96dbef9",
+        "text": "Discarded student furniture piles up on sidewalks every graduation. A circular rental economy for students would fix this. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000152"
+      },
+      {
+        "signal_id": "sig_82cff21a2a5a",
+        "text": "Looking for modular furniture rentals that can easily fit in small student apartments and be swapped out if we move. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000155"
+      },
+      {
+        "signal_id": "sig_462a7b9c2cad",
+        "text": "Buying furniture for a 6-month exchange program is a huge headache. Rental services are targeted at corporate relocations. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000162"
+      },
+      {
+        "signal_id": "sig_c796c18813a4",
+        "text": "Students need affordable, short-term study desk and ergonomic chair rentals. Studying on the bed is ruining my back. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000183"
+      },
+      {
+        "signal_id": "sig_7a25f624fb23",
+        "text": "Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000189"
+      },
+      {
+        "signal_id": "sig_1db47b026a4e",
+        "text": "Moving into a dorm for 9 months. Buying furniture and discarding it at the end of the year is wasteful and expensive. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000199"
+      },
+      {
+        "signal_id": "sig_96848beb7291",
+        "text": "Tired of selling furniture on Facebook Marketplace at a loss when leaving campus. A returnable furniture subscription is better. Wasting so much time.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000214"
+      },
+      {
+        "signal_id": "sig_21ba1aae9de0",
+        "text": "We need a student-run furniture rental co-op. Commercial options are too expensive and require credit checks. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000218"
+      },
+      {
+        "signal_id": "sig_f8f78d63e14f",
+        "text": "Students need flexible short term study desk rentals for exams. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000219"
+      },
+      {
+        "signal_id": "sig_cfd36f39428b",
+        "text": "Looking for a package rental (bed, desk, wardrobe, lamp) for the academic year with delivery and setup included. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000220"
+      },
+      {
+        "signal_id": "sig_aaa7f8d34157",
+        "text": "Is there a service that rents out dorm-sized appliances and furniture with flexible pickup dates aligned with finals week? Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000222"
+      },
+      {
+        "signal_id": "sig_6f5390c5211c",
+        "text": "Tired of selling furniture on Facebook Marketplace at a loss when leaving campus. A returnable furniture subscription is better. Has anyone solved this?",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000229"
+      },
+      {
+        "signal_id": "sig_e448a7cd9948",
+        "text": "Students are forced to buy low-quality furniture because there are no affordable short-term rental alternatives. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000242"
+      },
+      {
+        "signal_id": "sig_8784c434226b",
+        "text": "Looking for modular furniture rentals that can easily fit in small student apartments and be swapped out if we move. Wasting so much time.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000243"
+      },
+      {
+        "signal_id": "sig_7e79143b6cf1",
+        "text": "Is there a furniture subscription service designed specifically for college students? We need flexible, monthly terms. Has anyone solved this?",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000254"
+      },
+      {
+        "signal_id": "sig_53f795817ff6",
+        "text": "It is frustrating to move heavy mattresses and desks every semester. Wish there was a furniture rental service with free pickup. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000257"
+      },
+      {
+        "signal_id": "sig_49393b3d7d7f",
+        "text": "Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000259"
+      },
+      {
+        "signal_id": "sig_6600d91df43b",
+        "text": "I want to rent a quality ergonomic desk chair for my exam preparation months, then return it. Buying one is too expensive.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000265"
+      },
+      {
+        "signal_id": "sig_094026898eb2",
+        "text": "Is there a furniture subscription service designed specifically for college students? We need flexible, monthly terms. Wasting so much time.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000271"
+      },
+      {
+        "signal_id": "sig_d2270906b5d1",
+        "text": "Moving into a dorm for 9 months. Buying furniture and discarding it at the end of the year is wasteful and expensive. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000281"
+      },
+      {
+        "signal_id": "sig_9bfb9fcc8f82",
+        "text": "Dorm rooms are unfurnished. Renting furniture for the academic year should be as simple as ordering a pizza. It is driving me crazy.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000295"
+      },
+      {
+        "signal_id": "sig_984046ea1162",
+        "text": "We need a platform to rent furniture from graduating seniors and return it at the end of our academic year. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000300"
+      },
+      {
+        "signal_id": "sig_56b835d502c8",
+        "text": "I want to rent student furniture (desk, chair, bed) for just one semester, but standard rental companies have 12-month minimums. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000310"
+      },
+      {
+        "signal_id": "sig_4f3dc157bc61",
+        "text": "Moving to a new city for a summer internship. Need a bed and desk for 10 weeks. Rental companies laugh at under-12-month requests. Wasting so much time.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000323"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 40,
+    "contradicting_count": 0
+  },
+  "opp_c98877edb20b": {
+    "supporting": [
+      {
+        "signal_id": "sig_4854de36eac1",
+        "text": "Going to watch a movie tonight with friends. It is driving me crazy.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000019"
+      },
+      {
+        "signal_id": "sig_c956ac91e07d",
+        "text": "Looking forward to the weekend trip to the beach. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000039"
+      },
+      {
+        "signal_id": "sig_746de357e5be",
+        "text": "Looking forward to the weekend trip to the beach. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000041"
+      },
+      {
+        "signal_id": "sig_24f77f84d3d2",
+        "text": "Learning python is fun but requires practice. Has anyone solved this?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000044"
+      },
+      {
+        "signal_id": "sig_ede7a86c3406",
+        "text": "I am planning to plant some tomatoes in my garden. Wasting so much time.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000061"
+      },
+      {
+        "signal_id": "sig_271be72da8c7",
+        "text": "I need to buy a new pair of running shoes soon. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000063"
+      },
+      {
+        "signal_id": "sig_785c60ce1149",
+        "text": "Looking forward to the weekend trip to the beach. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000090"
+      },
+      {
+        "signal_id": "sig_985e2a60555e",
+        "text": "Learning python is fun but requires practice. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000094"
+      },
+      {
+        "signal_id": "sig_a287a4d287cf",
+        "text": "Looking forward to the weekend trip to the beach.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000142"
+      },
+      {
+        "signal_id": "sig_e1d9cbaef5c8",
+        "text": "My dog loves playing fetch in the park. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000164"
+      },
+      {
+        "signal_id": "sig_74854f96231e",
+        "text": "Going to watch a movie tonight with friends.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000180"
+      },
+      {
+        "signal_id": "sig_1640d79a69e5",
+        "text": "My dog loves playing fetch in the park. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000188"
+      },
+      {
+        "signal_id": "sig_26952e387faf",
+        "text": "Just ordered a pizza, hope it arrives hot. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000205"
+      },
+      {
+        "signal_id": "sig_630bc8066da2",
+        "text": "Looking forward to the weekend trip to the beach. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000210"
+      },
+      {
+        "signal_id": "sig_0ab32d782798",
+        "text": "Looking forward to the weekend trip to the beach. Please help!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000225"
+      },
+      {
+        "signal_id": "sig_c5073c0a649f",
+        "text": "My computer is installing updates, takes forever. Has anyone solved this?",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000246"
+      },
+      {
+        "signal_id": "sig_d8cf8897e068",
+        "text": "I need to buy a new pair of running shoes soon. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000268"
+      },
+      {
+        "signal_id": "sig_561fc3236178",
+        "text": "Going to watch a movie tonight with friends. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000278"
+      },
+      {
+        "signal_id": "sig_fa5a62c69b0b",
+        "text": "Why is traffic so bad on the highway today? Wasting so much time.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000279"
+      },
+      {
+        "signal_id": "sig_dc1b211a2889",
+        "text": "The sunset yesterday was absolutely beautiful. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000309"
+      },
+      {
+        "signal_id": "sig_e6c5ab631bae",
+        "text": "My dog loves playing fetch in the park. It is driving me crazy.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000319"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 21,
+    "contradicting_count": 0
+  },
+  "opp_bc28bcb70839": {
+    "supporting": [
+      {
+        "signal_id": "sig_6ce80cf5b7d9",
+        "text": "I am hosting a temporary pop-up kitchen and need to rent commercial-grade blenders and mixers for 3 weeks. Looking for recommendations.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000013"
+      },
+      {
+        "signal_id": "sig_1084d847d6c7",
+        "text": "Wish I could rent a high-end coffee machine for a 2-week family reunion rather than buying a cheap one that will sit in the closet. Please help!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000046"
+      },
+      {
+        "signal_id": "sig_f41244b8e772",
+        "text": "I am hosting a temporary pop-up kitchen and need to rent commercial-grade blenders and mixers for 3 weeks. Has anyone solved this?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000072"
+      },
+      {
+        "signal_id": "sig_ba9ff648e059",
+        "text": "I am hosting a temporary pop-up kitchen and need to rent commercial-grade blenders and mixers for 3 weeks.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000156"
+      },
+      {
+        "signal_id": "sig_61c403889fae",
+        "text": "The coffee at this shop is way too sweet. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000160"
+      },
+      {
+        "signal_id": "sig_7cf6678a6e82",
+        "text": "The coffee at this shop is way too sweet.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000192"
+      },
+      {
+        "signal_id": "sig_eeeca2a43fe7",
+        "text": "Wish I could rent a high-end coffee machine for a 2-week family reunion rather than buying a cheap one that will sit in the closet. This is a constant pain point.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000212"
+      },
+      {
+        "signal_id": "sig_b6377113df58",
+        "text": "I am hosting a temporary pop-up kitchen and need to rent commercial-grade blenders and mixers for 3 weeks. It is driving me crazy.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000226"
+      },
+      {
+        "signal_id": "sig_c87df142d5c3",
+        "text": "I am hosting a temporary pop-up kitchen and need to rent commercial-grade blenders and mixers for 3 weeks. Extremely frustrated.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000296"
+      },
+      {
+        "signal_id": "sig_39831378022f",
+        "text": "Wish I could rent a high-end coffee machine for a 2-week family reunion rather than buying a cheap one that will sit in the closet. Wasting so much time.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000312"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 10,
+    "contradicting_count": 0
+  },
+  "opp_a3028ea002ca": {
+    "supporting": [
+      {
+        "signal_id": "sig_66b15c471fed",
+        "text": "The local library is closed on public holidays. Looking for recommendations.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000010"
+      },
+      {
+        "signal_id": "sig_750e99e93468",
+        "text": "Our office is moving to a new building next month. It is driving me crazy.",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000027"
+      },
+      {
+        "signal_id": "sig_ae402b9bbb02",
+        "text": "Need to renew my driver's license next week. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000042"
+      },
+      {
+        "signal_id": "sig_51541520d084",
+        "text": "Our office is moving to a new building next month. Wasting so much time.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000051"
+      },
+      {
+        "signal_id": "sig_9344a3708d57",
+        "text": "Need to renew my driver's license next week. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000095"
+      },
+      {
+        "signal_id": "sig_13d7584ddf86",
+        "text": "Need to renew my driver's license next week.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000107"
+      },
+      {
+        "signal_id": "sig_51241e9ff78d",
+        "text": "The local library is closed on public holidays. Seriously need a solution.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000161"
+      },
+      {
+        "signal_id": "sig_624f75836916",
+        "text": "The local library is closed on public holidays. Any advice?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000190"
+      },
+      {
+        "signal_id": "sig_73ce68e8b684",
+        "text": "Our office is moving to a new building next month. Looking for recommendations.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000197"
+      },
+      {
+        "signal_id": "sig_9be2ba22a26c",
+        "text": "The local library is closed on public holidays. Please help!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000262"
+      },
+      {
+        "signal_id": "sig_73cf98050e70",
+        "text": "Need to renew my driver's license next week. Any advice?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000287"
+      },
+      {
+        "signal_id": "sig_bf6b72b3063c",
+        "text": "The new metro line is finally open for public. Please help!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000330"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 12,
+    "contradicting_count": 0
+  }
+}

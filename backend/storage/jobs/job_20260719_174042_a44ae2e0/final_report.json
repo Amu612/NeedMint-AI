@@ -1,0 +1,886 @@
+{
+  "job_id": "job_20260719_174042_a44ae2e0",
+  "created_at": "2026-07-19T17:42:31.540584",
+  "total_rows": 332,
+  "cleaned_rows": 292,
+  "signals_extracted": 292,
+  "clusters_found": 9,
+  "opportunities_found": 9,
+  "top_opportunities": [
+    {
+      "opportunity_id": "opp_44e28f09633f",
+      "title": "Demand Cluster 0: wedding, need, bridal",
+      "description": "Recurring user problems centered around: wedding, need, bridal, vendors, day. Urgency: 4.5/15, Willingness-to-pay: 1.6/10.",
+      "cluster_id": 0,
+      "score": {
+        "total": 61.77,
+        "frequency": 16.1,
+        "urgency": 4.5,
+        "growth_trend": 7.5,
+        "evidence_diversity": 10.0,
+        "cluster_coherence": 7.6,
+        "willingness_to_pay": 1.57,
+        "solution_gap": 10.0,
+        "geographic_concentration": 1.06,
+        "anomaly_emergence": 3.44,
+        "explanation": "This opportunity scored 61.8/100, driven by high frequency/volume, clear solution/tooling gap.",
+        "confidence": 1.0,
+        "missing_components": []
+      },
+      "keywords": [
+        "wedding",
+        "need",
+        "bridal",
+        "vendors",
+        "day",
+        "makeup",
+        "time",
+        "scheduling"
+      ],
+      "signal_count": 47,
+      "supporting_evidence_count": 47,
+      "contradicting_evidence_count": 0,
+      "trend": "stable",
+      "verdict": "INVESTIGATE",
+      "agent_verdicts": {
+        "pain_miner": {
+          "agent_name": "pain_miner",
+          "verdict": "identified",
+          "confidence": 0.8,
+          "reasoning": "The pain_miner evaluated 47 user signals related to wedding, need, bridal, vendors. The dominant type of user pain is categorized as 'unmet_need'. Users repeatedly complain about issues matching these keywords.",
+          "findings": {
+            "core_unresolved_problem": "Recurring challenges in area: wedding, need, bridal, vendors",
+            "dominant_pain_category": "unmet_need",
+            "pain_distribution": {
+              "unknown": 10,
+              "unmet_need": 27,
+              "frustration": 8,
+              "workaround": 1,
+              "quality_issue": 1
+            },
+            "sample_user_problems": [
+              "There's already a wedding day scheduler app where bridal vendors coordinate prepare times",
+              "Coordination is the hardest part of wedding planning",
+              "Bridal makeup schedules keep running late, throwing off the photographer's timeline",
+              "Freelance hair stylists and makeup artists constantly clash over wedding day prep times",
+              "We had a major wedding delay because the hair stylist and makeup artist miscommunicated the start time"
+            ]
+          },
+          "limitations": [
+            "Based purely on statistical heuristics of text patterns."
+          ]
+        },
+        "demand": {
+          "agent_name": "demand",
+          "verdict": "moderate_demand",
+          "confidence": 0.85,
+          "reasoning": "The demand agent calculated a Demand Score of 4/10. Frequency ratio is 16.1%, average urgency is 0.30, willingness-to-pay signal is 0.16, and the category trend is 'stable'.",
+          "findings": {
+            "demand_score": 4,
+            "frequency_ratio": 0.161,
+            "average_urgency": 0.3,
+            "average_willingness_to_pay": 0.16,
+            "trend_direction": "stable",
+            "evidence_count": 47
+          },
+          "limitations": [
+            "Uses a fixed heuristic mapping of parsed fields."
+          ]
+        },
+        "competition": {
+          "agent_name": "competition",
+          "verdict": "high_competition",
+          "confidence": 0.7,
+          "reasoning": "The competition agent parsed 47 complaints, finding 23 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 48.9%, representing 'high_competition'.",
+          "findings": {
+            "competitor_evidence_ratio": 0.489,
+            "alternatives_count": 23,
+            "sample_alternatives_mentions": [
+              "Coordination is the hardest part of wedding planning. A timeline tool that automatically updates all freelancers when a ...",
+              "We had a major wedding delay because the hair stylist and makeup artist miscommunicated the start time. We need a unifie...",
+              "There's already a wedding day scheduler app where bridal vendors coordinate prepare times. Any advice?...",
+              "We had a major wedding delay because the hair stylist and makeup artist miscommunicated the start time. We need a unifie..."
+            ]
+          },
+          "limitations": [
+            "Competition analysis is based strictly on internal dataset mentions.",
+            "No external active web crawling/market research was performed."
+          ]
+        },
+        "contradiction": {
+          "agent_name": "contradiction",
+          "verdict": "caution",
+          "confidence": 0.8,
+          "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.30, solution ratio is 0.0%, duplicate content rate is 57.4%, sample size is 47.",
+          "findings": {
+            "risk_factors_identified": [
+              "Low average urgency (0.30) - problem might be a mild inconvenience.",
+              "High duplicate rate (57.4%) - signal count is likely artificially inflated by repetitive complaints."
+            ],
+            "risk_severity": "caution",
+            "average_urgency": 0.3,
+            "solution_saturation_ratio": 0.0,
+            "duplicate_text_ratio": 0.574,
+            "evidence_count": 47
+          },
+          "limitations": [
+            "Evaluates constraints deterministically based on standard dataset benchmarks."
+          ]
+        },
+        "market": {
+          "agent_name": "market",
+          "verdict": "segment_identified",
+          "confidence": 0.6,
+          "reasoning": "Proposing first customer segment based on measured evidence. Dataset contains 6 explicit role descriptors out of 47 entries.",
+          "findings": {
+            "first_customer_segment": "bridal calendar app",
+            "segment_basis": "measured",
+            "explicit_roles_found": [
+              "tool that lets",
+              "centralized dashboard to",
+              "bridal calendar app"
+            ],
+            "target_audience_profile": "Users facing immediate challenges with wedding, need, bridal."
+          },
+          "limitations": [
+            "Market sizing and profile are inferred from feedback text, not verified from external directories."
+          ]
+        },
+        "mvp": {
+          "agent_name": "mvp",
+          "verdict": "mvp_proposed",
+          "confidence": 0.6,
+          "reasoning": "Proposing standard lean startup MVP template tailored to keywords: wedding, need, bridal.",
+          "findings": {
+            "smallest_testable_mvp": "A simple web tool or landing page targeting wedding, need, bridal problems, featuring a manual backend workflow.",
+            "validation_experiment": "Launch landing page ads targeting keywords related to wedding, need, bridal and collect email signups.",
+            "success_metrics": [
+              "Landing page signup conversion rate > 5%",
+              "At least 50 emails collected from qualified prospects in 2 weeks",
+              "Minimum 5 scheduled follow-up user interviews"
+            ]
+          },
+          "limitations": [
+            "Heuristic proposals based on keywords; requires human product manager review."
+          ]
+        },
+        "evidence_judge": {
+          "agent_name": "evidence_judge",
+          "verdict": "INVESTIGATE",
+          "confidence": 0.8,
+          "reasoning": "The opportunity is marginal (score: 61.8/100). The evidence is mixed and requires manual validation or additional data collection.",
+          "findings": {
+            "final_verdict": "INVESTIGATE",
+            "score_evaluated": 61.77,
+            "contradiction_status": "caution",
+            "demand_strength": "moderate_demand",
+            "competition_status": "high_competition"
+          },
+          "limitations": [
+            "Combines input metrics via basic logical thresholds."
+          ]
+        }
+      }
+    },
+    {
+      "opportunity_id": "opp_39d22c232e65",
+      "title": "Demand Cluster 2: need, local, small",
+      "description": "Recurring user problems centered around: need, local, small, ingredient, restaurants. Urgency: 4.5/15, Willingness-to-pay: 1.6/10.",
+      "cluster_id": 2,
+      "score": {
+        "total": 56.69,
+        "frequency": 14.38,
+        "urgency": 4.5,
+        "growth_trend": 7.5,
+        "evidence_diversity": 7.5,
+        "cluster_coherence": 7.0,
+        "willingness_to_pay": 1.55,
+        "solution_gap": 10.0,
+        "geographic_concentration": 0.83,
+        "anomaly_emergence": 3.43,
+        "explanation": "This opportunity scored 56.7/100, driven by high frequency/volume, clear solution/tooling gap.",
+        "confidence": 1.0,
+        "missing_components": []
+      },
+      "keywords": [
+        "need",
+        "local",
+        "small",
+        "ingredient",
+        "restaurants",
+        "distributors",
+        "wholesale",
+        "purchasing"
+      ],
+      "signal_count": 42,
+      "supporting_evidence_count": 42,
+      "contradicting_evidence_count": 0,
+      "trend": "stable",
+      "verdict": "INVESTIGATE",
+      "agent_verdicts": {
+        "pain_miner": {
+          "agent_name": "pain_miner",
+          "verdict": "identified",
+          "confidence": 0.8,
+          "reasoning": "The pain_miner evaluated 42 user signals related to need, local, small, ingredient. The dominant type of user pain is categorized as 'unmet_need'. Users repeatedly complain about issues matching these keywords.",
+          "findings": {
+            "core_unresolved_problem": "Recurring challenges in area: need, local, small, ingredient",
+            "dominant_pain_category": "unmet_need",
+            "pain_distribution": {
+              "unmet_need": 15,
+              "unknown": 7,
+              "frustration": 12,
+              "cost_pain": 8
+            },
+            "sample_user_problems": [
+              "Unpredictable logistics means ingredient deliveries are often late, forcing us to buy retail at local supermarkets",
+              "Fluctuating dairy prices are eating into our restaurant margins",
+              "Small restaurants need a collective buying syndicate to get wholesale rates from ingredient distributors",
+              "We throw away too much fresh produce because we can only buy in fixed large distributor crates",
+              "Small restaurant owners have no bargaining power with national food distributors"
+            ]
+          },
+          "limitations": [
+            "Based purely on statistical heuristics of text patterns."
+          ]
+        },
+        "demand": {
+          "agent_name": "demand",
+          "verdict": "moderate_demand",
+          "confidence": 0.85,
+          "reasoning": "The demand agent calculated a Demand Score of 4/10. Frequency ratio is 14.4%, average urgency is 0.30, willingness-to-pay signal is 0.15, and the category trend is 'stable'.",
+          "findings": {
+            "demand_score": 4,
+            "frequency_ratio": 0.144,
+            "average_urgency": 0.3,
+            "average_willingness_to_pay": 0.15,
+            "trend_direction": "stable",
+            "evidence_count": 42
+          },
+          "limitations": [
+            "Uses a fixed heuristic mapping of parsed fields."
+          ]
+        },
+        "competition": {
+          "agent_name": "competition",
+          "verdict": "moderate_competition",
+          "confidence": 0.7,
+          "reasoning": "The competition agent parsed 42 complaints, finding 10 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 23.8%, representing 'moderate_competition'.",
+          "findings": {
+            "competitor_evidence_ratio": 0.238,
+            "alternatives_count": 10,
+            "sample_alternatives_mentions": [
+              "Distributors demand cash on delivery for small orders, which hurts our cash flow. We need a flexible purchasing credit s...",
+              "Tired of ingredient quality inconsistency from main vendors. Need a platform that rates local wholesale distributors. Th...",
+              "Wish there was an app that aggregates ingredient orders from multiple local restaurants to negotiate bulk discounts. Loo...",
+              "We need a dynamic menu pricing tool that adjusts prices in real-time based on weekly wholesale ingredient cost shifts. W..."
+            ]
+          },
+          "limitations": [
+            "Competition analysis is based strictly on internal dataset mentions.",
+            "No external active web crawling/market research was performed."
+          ]
+        },
+        "contradiction": {
+          "agent_name": "contradiction",
+          "verdict": "caution",
+          "confidence": 0.8,
+          "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.30, solution ratio is 0.0%, duplicate content rate is 47.6%, sample size is 42.",
+          "findings": {
+            "risk_factors_identified": [
+              "Low average urgency (0.30) - problem might be a mild inconvenience.",
+              "High duplicate rate (47.6%) - signal count is likely artificially inflated by repetitive complaints."
+            ],
+            "risk_severity": "caution",
+            "average_urgency": 0.3,
+            "solution_saturation_ratio": 0.0,
+            "duplicate_text_ratio": 0.476,
+            "evidence_count": 42
+          },
+          "limitations": [
+            "Evaluates constraints deterministically based on standard dataset benchmarks."
+          ]
+        },
+        "market": {
+          "agent_name": "market",
+          "verdict": "segment_identified",
+          "confidence": 0.6,
+          "reasoning": "Proposing first customer segment based on measured evidence. Dataset contains 2 explicit role descriptors out of 42 entries.",
+          "findings": {
+            "first_customer_segment": "group purchasing platform",
+            "segment_basis": "measured",
+            "explicit_roles_found": [
+              "group purchasing platform"
+            ],
+            "target_audience_profile": "Users facing immediate challenges with need, local, small."
+          },
+          "limitations": [
+            "Market sizing and profile are inferred from feedback text, not verified from external directories."
+          ]
+        },
+        "mvp": {
+          "agent_name": "mvp",
+          "verdict": "mvp_proposed",
+          "confidence": 0.6,
+          "reasoning": "Proposing standard lean startup MVP template tailored to keywords: need, local, small.",
+          "findings": {
+            "smallest_testable_mvp": "A simple web tool or landing page targeting need, local, small problems, featuring a manual backend workflow.",
+            "validation_experiment": "Launch landing page ads targeting keywords related to need, local, small and collect email signups.",
+            "success_metrics": [
+              "Landing page signup conversion rate > 5%",
+              "At least 50 emails collected from qualified prospects in 2 weeks",
+              "Minimum 5 scheduled follow-up user interviews"
+            ]
+          },
+          "limitations": [
+            "Heuristic proposals based on keywords; requires human product manager review."
+          ]
+        },
+        "evidence_judge": {
+          "agent_name": "evidence_judge",
+          "verdict": "INVESTIGATE",
+          "confidence": 0.8,
+          "reasoning": "The opportunity is marginal (score: 56.7/100). The evidence is mixed and requires manual validation or additional data collection.",
+          "findings": {
+            "final_verdict": "INVESTIGATE",
+            "score_evaluated": 56.69,
+            "contradiction_status": "caution",
+            "demand_strength": "moderate_demand",
+            "competition_status": "moderate_competition"
+          },
+          "limitations": [
+            "Combines input metrics via basic logical thresholds."
+          ]
+        }
+      }
+    },
+    {
+      "opportunity_id": "opp_c600f6b8cf75",
+      "title": "Demand Cluster 4: rent, paid, roommates",
+      "description": "Recurring user problems centered around: rent, paid, roommates, roommate, salary. Urgency: 4.5/15, Willingness-to-pay: 4.1/10.",
+      "cluster_id": 4,
+      "score": {
+        "total": 56.05,
+        "frequency": 14.04,
+        "urgency": 4.5,
+        "growth_trend": 7.5,
+        "evidence_diversity": 7.5,
+        "cluster_coherence": 7.7,
+        "willingness_to_pay": 4.07,
+        "solution_gap": 10.0,
+        "geographic_concentration": 0.73,
+        "anomaly_emergence": 0.0,
+        "explanation": "This opportunity scored 56.0/100, driven by high frequency/volume, clear solution/tooling gap. Warning: missing indicators for anomaly_emergence.",
+        "confidence": 0.89,
+        "missing_components": [
+          "anomaly_emergence"
+        ]
+      },
+      "keywords": [
+        "rent",
+        "paid",
+        "roommates",
+        "roommate",
+        "salary",
+        "app",
+        "split",
+        "dates"
+      ],
+      "signal_count": 41,
+      "supporting_evidence_count": 41,
+      "contradicting_evidence_count": 0,
+      "trend": "stable",
+      "verdict": "INVESTIGATE",
+      "agent_verdicts": {
+        "pain_miner": {
+          "agent_name": "pain_miner",
+          "verdict": "identified",
+          "confidence": 0.8,
+          "reasoning": "The pain_miner evaluated 41 user signals related to rent, paid, roommates, roommate. The dominant type of user pain is categorized as 'unmet_need'. Users repeatedly complain about issues matching these keywords.",
+          "findings": {
+            "core_unresolved_problem": "Recurring challenges in area: rent, paid, roommates, roommate",
+            "dominant_pain_category": "unmet_need",
+            "pain_distribution": {
+              "unmet_need": 16,
+              "frustration": 12,
+              "unknown": 12,
+              "time_pain": 1
+            },
+            "sample_user_problems": [
+              "My roommate gets paid on the 10th but rent is due on the 1st",
+              "Recommendations",
+              "Tired of arguing with my flatmate because his salary is credited late and he misses the rent split date",
+              "There was a rent split tool that acts as a financial escrow",
+              "We need a roommate rent splitting app that accounts for different income dates"
+            ]
+          },
+          "limitations": [
+            "Based purely on statistical heuristics of text patterns."
+          ]
+        },
+        "demand": {
+          "agent_name": "demand",
+          "verdict": "moderate_demand",
+          "confidence": 0.85,
+          "reasoning": "The demand agent calculated a Demand Score of 6/10. Frequency ratio is 14.0%, average urgency is 0.30, willingness-to-pay signal is 0.41, and the category trend is 'stable'.",
+          "findings": {
+            "demand_score": 6,
+            "frequency_ratio": 0.14,
+            "average_urgency": 0.3,
+            "average_willingness_to_pay": 0.41,
+            "trend_direction": "stable",
+            "evidence_count": 41
+          },
+          "limitations": [
+            "Uses a fixed heuristic mapping of parsed fields."
+          ]
+        },
+        "competition": {
+          "agent_name": "competition",
+          "verdict": "high_competition",
+          "confidence": 0.7,
+          "reasoning": "The competition agent parsed 41 complaints, finding 25 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 61.0%, representing 'high_competition'.",
+          "findings": {
+            "competitor_evidence_ratio": 0.61,
+            "alternatives_count": 25,
+            "sample_alternatives_mentions": [
+              "We need a roommate rent splitting app that accounts for different income dates. Standard split apps only log expenses, t...",
+              "I wish there was a rent split tool that acts as a financial escrow, allowing roommates to deposit their share on differe...",
+              "We need a roommate rent splitting app that accounts for different income dates. Standard split apps only log expenses, t...",
+              "My roommate gets paid on the 10th but rent is due on the 1st. I have to front the money every single month and it's exha..."
+            ]
+          },
+          "limitations": [
+            "Competition analysis is based strictly on internal dataset mentions.",
+            "No external active web crawling/market research was performed."
+          ]
+        },
+        "contradiction": {
+          "agent_name": "contradiction",
+          "verdict": "caution",
+          "confidence": 0.8,
+          "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.30, solution ratio is 0.0%, duplicate content rate is 53.7%, sample size is 41.",
+          "findings": {
+            "risk_factors_identified": [
+              "Low average urgency (0.30) - problem might be a mild inconvenience.",
+              "High duplicate rate (53.7%) - signal count is likely artificially inflated by repetitive complaints."
+            ],
+            "risk_severity": "caution",
+            "average_urgency": 0.3,
+            "solution_saturation_ratio": 0.0,
+            "duplicate_text_ratio": 0.537,
+            "evidence_count": 41
+          },
+          "limitations": [
+            "Evaluates constraints deterministically based on standard dataset benchmarks."
+          ]
+        },
+        "market": {
+          "agent_name": "market",
+          "verdict": "segment_identified",
+          "confidence": 0.6,
+          "reasoning": "Proposing first customer segment based on measured evidence. Dataset contains 4 explicit role descriptors out of 41 entries.",
+          "findings": {
+            "first_customer_segment": "roommates who get",
+            "segment_basis": "measured",
+            "explicit_roles_found": [
+              "rent split tool",
+              "rent payment app",
+              "roommates who get"
+            ],
+            "target_audience_profile": "Users facing immediate challenges with rent, paid, roommates."
+          },
+          "limitations": [
+            "Market sizing and profile are inferred from feedback text, not verified from external directories."
+          ]
+        },
+        "mvp": {
+          "agent_name": "mvp",
+          "verdict": "mvp_proposed",
+          "confidence": 0.6,
+          "reasoning": "Proposing standard lean startup MVP template tailored to keywords: rent, paid, roommates.",
+          "findings": {
+            "smallest_testable_mvp": "A simple web tool or landing page targeting rent, paid, roommates problems, featuring a manual backend workflow.",
+            "validation_experiment": "Launch landing page ads targeting keywords related to rent, paid, roommates and collect email signups.",
+            "success_metrics": [
+              "Landing page signup conversion rate > 5%",
+              "At least 50 emails collected from qualified prospects in 2 weeks",
+              "Minimum 5 scheduled follow-up user interviews"
+            ]
+          },
+          "limitations": [
+            "Heuristic proposals based on keywords; requires human product manager review."
+          ]
+        },
+        "evidence_judge": {
+          "agent_name": "evidence_judge",
+          "verdict": "INVESTIGATE",
+          "confidence": 0.8,
+          "reasoning": "The opportunity is marginal (score: 56.0/100). The evidence is mixed and requires manual validation or additional data collection.",
+          "findings": {
+            "final_verdict": "INVESTIGATE",
+            "score_evaluated": 56.05,
+            "contradiction_status": "caution",
+            "demand_strength": "moderate_demand",
+            "competition_status": "high_competition"
+          },
+          "limitations": [
+            "Combines input metrics via basic logical thresholds."
+          ]
+        }
+      }
+    },
+    {
+      "opportunity_id": "opp_b08f767371e0",
+      "title": "Demand Cluster 5: rental, need, term",
+      "description": "Recurring user problems centered around: rental, need, term, looking, short. Urgency: 4.5/15, Willingness-to-pay: 2.5/10.",
+      "cluster_id": 5,
+      "score": {
+        "total": 55.43,
+        "frequency": 15.41,
+        "urgency": 4.5,
+        "growth_trend": 7.5,
+        "evidence_diversity": 7.5,
+        "cluster_coherence": 6.9,
+        "willingness_to_pay": 2.51,
+        "solution_gap": 10.0,
+        "geographic_concentration": 1.11,
+        "anomaly_emergence": 0.0,
+        "explanation": "This opportunity scored 55.4/100, driven by high frequency/volume, clear solution/tooling gap. Warning: missing indicators for anomaly_emergence.",
+        "confidence": 0.89,
+        "missing_components": [
+          "anomaly_emergence"
+        ]
+      },
+      "keywords": [
+        "rental",
+        "need",
+        "term",
+        "looking",
+        "short",
+        "washing",
+        "rent",
+        "months"
+      ],
+      "signal_count": 45,
+      "supporting_evidence_count": 45,
+      "contradicting_evidence_count": 0,
+      "trend": "stable",
+      "verdict": "INVESTIGATE",
+      "agent_verdicts": {
+        "pain_miner": {
+          "agent_name": "pain_miner",
+          "verdict": "identified",
+          "confidence": 0.8,
+          "reasoning": "The pain_miner evaluated 45 user signals related to rental, need, term, looking. The dominant type of user pain is categorized as 'unmet_need'. Users repeatedly complain about issues matching these keywords.",
+          "findings": {
+            "core_unresolved_problem": "Recurring challenges in area: rental, need, term, looking",
+            "dominant_pain_category": "unmet_need",
+            "pain_distribution": {
+              "unmet_need": 25,
+              "unknown": 8,
+              "frustration": 11,
+              "quality_issue": 1
+            },
+            "sample_user_problems": [
+              "Willing to pay a premium for short-term fridge rental in delhi",
+              "I am looking to rent an oven for the holiday baking season (just december)",
+              "A short term washing machine rental for 3 months",
+              "A monthly rental for a vacuum cleaner"
+            ]
+          },
+          "limitations": [
+            "Based purely on statistical heuristics of text patterns."
+          ]
+        },
+        "demand": {
+          "agent_name": "demand",
+          "verdict": "moderate_demand",
+          "confidence": 0.85,
+          "reasoning": "The demand agent calculated a Demand Score of 4/10. Frequency ratio is 15.4%, average urgency is 0.30, willingness-to-pay signal is 0.25, and the category trend is 'stable'.",
+          "findings": {
+            "demand_score": 4,
+            "frequency_ratio": 0.154,
+            "average_urgency": 0.3,
+            "average_willingness_to_pay": 0.25,
+            "trend_direction": "stable",
+            "evidence_count": 45
+          },
+          "limitations": [
+            "Uses a fixed heuristic mapping of parsed fields."
+          ]
+        },
+        "competition": {
+          "agent_name": "competition",
+          "verdict": "moderate_competition",
+          "confidence": 0.7,
+          "reasoning": "The competition agent parsed 45 complaints, finding 8 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 17.8%, representing 'moderate_competition'.",
+          "findings": {
+            "competitor_evidence_ratio": 0.178,
+            "alternatives_count": 8,
+            "sample_alternatives_mentions": [
+              "I found a great service that rents washing machines monthly with no deposit! Works perfectly. Seriously need a solution....",
+              "Our washing machine broke down and parts will take a month. Is there any short-term appliance rental service near Pune? ...",
+              "Moving to Mumbai for a short project. Wish there was a service that lets me rent a small fridge and microwave without hu...",
+              "Moving to Mumbai for a short project. Wish there was a service that lets me rent a small fridge and microwave without hu..."
+            ]
+          },
+          "limitations": [
+            "Competition analysis is based strictly on internal dataset mentions.",
+            "No external active web crawling/market research was performed."
+          ]
+        },
+        "contradiction": {
+          "agent_name": "contradiction",
+          "verdict": "caution",
+          "confidence": 0.8,
+          "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.30, solution ratio is 0.0%, duplicate content rate is 53.3%, sample size is 45.",
+          "findings": {
+            "risk_factors_identified": [
+              "Low average urgency (0.30) - problem might be a mild inconvenience.",
+              "High duplicate rate (53.3%) - signal count is likely artificially inflated by repetitive complaints."
+            ],
+            "risk_severity": "caution",
+            "average_urgency": 0.3,
+            "solution_saturation_ratio": 0.0,
+            "duplicate_text_ratio": 0.533,
+            "evidence_count": 45
+          },
+          "limitations": [
+            "Evaluates constraints deterministically based on standard dataset benchmarks."
+          ]
+        },
+        "market": {
+          "agent_name": "market",
+          "verdict": "segment_identified",
+          "confidence": 0.6,
+          "reasoning": "Proposing first customer segment based on measured evidence. Dataset contains 6 explicit role descriptors out of 45 entries.",
+          "findings": {
+            "first_customer_segment": "monthly rental for",
+            "segment_basis": "measured",
+            "explicit_roles_found": [
+              "short",
+              "monthly rental for",
+              "short project"
+            ],
+            "target_audience_profile": "Users facing immediate challenges with rental, need, term."
+          },
+          "limitations": [
+            "Market sizing and profile are inferred from feedback text, not verified from external directories."
+          ]
+        },
+        "mvp": {
+          "agent_name": "mvp",
+          "verdict": "mvp_proposed",
+          "confidence": 0.6,
+          "reasoning": "Proposing standard lean startup MVP template tailored to keywords: rental, need, term.",
+          "findings": {
+            "smallest_testable_mvp": "A simple web tool or landing page targeting rental, need, term problems, featuring a manual backend workflow.",
+            "validation_experiment": "Launch landing page ads targeting keywords related to rental, need, term and collect email signups.",
+            "success_metrics": [
+              "Landing page signup conversion rate > 5%",
+              "At least 50 emails collected from qualified prospects in 2 weeks",
+              "Minimum 5 scheduled follow-up user interviews"
+            ]
+          },
+          "limitations": [
+            "Heuristic proposals based on keywords; requires human product manager review."
+          ]
+        },
+        "evidence_judge": {
+          "agent_name": "evidence_judge",
+          "verdict": "INVESTIGATE",
+          "confidence": 0.8,
+          "reasoning": "The opportunity is marginal (score: 55.4/100). The evidence is mixed and requires manual validation or additional data collection.",
+          "findings": {
+            "final_verdict": "INVESTIGATE",
+            "score_evaluated": 55.43,
+            "contradiction_status": "caution",
+            "demand_strength": "moderate_demand",
+            "competition_status": "moderate_competition"
+          },
+          "limitations": [
+            "Combines input metrics via basic logical thresholds."
+          ]
+        }
+      }
+    },
+    {
+      "opportunity_id": "opp_d33adff419d9",
+      "title": "Demand Cluster 3: idle, machine, capacity",
+      "description": "Recurring user problems centered around: idle, machine, capacity, need, small. Urgency: 4.5/15, Willingness-to-pay: 1.0/10.",
+      "cluster_id": 3,
+      "score": {
+        "total": 51.21,
+        "frequency": 11.64,
+        "urgency": 4.5,
+        "growth_trend": 7.5,
+        "evidence_diversity": 5.0,
+        "cluster_coherence": 7.2,
+        "willingness_to_pay": 1.0,
+        "solution_gap": 10.0,
+        "geographic_concentration": 0.88,
+        "anomaly_emergence": 3.48,
+        "explanation": "This opportunity scored 51.2/100, driven by clear solution/tooling gap.",
+        "confidence": 1.0,
+        "missing_components": []
+      },
+      "keywords": [
+        "idle",
+        "machine",
+        "capacity",
+        "need",
+        "small",
+        "looking",
+        "time",
+        "platform"
+      ],
+      "signal_count": 34,
+      "supporting_evidence_count": 34,
+      "contradicting_evidence_count": 0,
+      "trend": "stable",
+      "verdict": "INVESTIGATE",
+      "agent_verdicts": {
+        "pain_miner": {
+          "agent_name": "pain_miner",
+          "verdict": "identified",
+          "confidence": 0.8,
+          "reasoning": "The pain_miner evaluated 34 user signals related to idle, machine, capacity, need. The dominant type of user pain is categorized as 'unmet_need'. Users repeatedly complain about issues matching these keywords.",
+          "findings": {
+            "core_unresolved_problem": "Recurring challenges in area: idle, machine, capacity, need",
+            "dominant_pain_category": "unmet_need",
+            "pain_distribution": {
+              "frustration": 7,
+              "unmet_need": 19,
+              "unknown": 8
+            },
+            "sample_user_problems": [
+              "To monetize its downtime but don't know where to find clients",
+              "Is there a way to lease unused robotic welding capacity from nearby automotive suppliers",
+              "Small-batch manufacturing is hard when you don't own the machines",
+              "A platform to list our idle laser cutting machine capacity",
+              "Is there an online register of machine shops with spare capacity"
+            ]
+          },
+          "limitations": [
+            "Based purely on statistical heuristics of text patterns."
+          ]
+        },
+        "demand": {
+          "agent_name": "demand",
+          "verdict": "moderate_demand",
+          "confidence": 0.85,
+          "reasoning": "The demand agent calculated a Demand Score of 4/10. Frequency ratio is 11.6%, average urgency is 0.30, willingness-to-pay signal is 0.10, and the category trend is 'stable'.",
+          "findings": {
+            "demand_score": 4,
+            "frequency_ratio": 0.116,
+            "average_urgency": 0.3,
+            "average_willingness_to_pay": 0.1,
+            "trend_direction": "stable",
+            "evidence_count": 34
+          },
+          "limitations": [
+            "Uses a fixed heuristic mapping of parsed fields."
+          ]
+        },
+        "competition": {
+          "agent_name": "competition",
+          "verdict": "moderate_competition",
+          "confidence": 0.7,
+          "reasoning": "The competition agent parsed 34 complaints, finding 9 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 26.5%, representing 'moderate_competition'.",
+          "findings": {
+            "competitor_evidence_ratio": 0.265,
+            "alternatives_count": 9,
+            "sample_alternatives_mentions": [
+              "Looking for a platform to list our idle laser cutting machine capacity. It's a waste of capital to let it sit unused. Ex...",
+              "Industrial capacity sharing is fragmented. We need a secure platform to list machine availability and verify operator cr...",
+              "Industrial capacity sharing is fragmented. We need a secure platform to list machine availability and verify operator cr...",
+              "Small machine shops need an Airbnb-style platform to share unused capacity. We have lathes and mills idle during night s..."
+            ]
+          },
+          "limitations": [
+            "Competition analysis is based strictly on internal dataset mentions.",
+            "No external active web crawling/market research was performed."
+          ]
+        },
+        "contradiction": {
+          "agent_name": "contradiction",
+          "verdict": "caution",
+          "confidence": 0.8,
+          "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.30, solution ratio is 0.0%, duplicate content rate is 52.9%, sample size is 34.",
+          "findings": {
+            "risk_factors_identified": [
+              "Low average urgency (0.30) - problem might be a mild inconvenience.",
+              "High duplicate rate (52.9%) - signal count is likely artificially inflated by repetitive complaints."
+            ],
+            "risk_severity": "caution",
+            "average_urgency": 0.3,
+            "solution_saturation_ratio": 0.0,
+            "duplicate_text_ratio": 0.529,
+            "evidence_count": 34
+          },
+          "limitations": [
+            "Evaluates constraints deterministically based on standard dataset benchmarks."
+          ]
+        },
+        "market": {
+          "agent_name": "market",
+          "verdict": "segment_identified",
+          "confidence": 0.6,
+          "reasoning": "Proposing first customer segment based on measured evidence. Dataset contains 3 explicit role descriptors out of 34 entries.",
+          "findings": {
+            "first_customer_segment": "platform to list",
+            "segment_basis": "measured",
+            "explicit_roles_found": [
+              "platform to list",
+              "week"
+            ],
+            "target_audience_profile": "Users facing immediate challenges with idle, machine, capacity."
+          },
+          "limitations": [
+            "Market sizing and profile are inferred from feedback text, not verified from external directories."
+          ]
+        },
+        "mvp": {
+          "agent_name": "mvp",
+          "verdict": "mvp_proposed",
+          "confidence": 0.6,
+          "reasoning": "Proposing standard lean startup MVP template tailored to keywords: idle, machine, capacity.",
+          "findings": {
+            "smallest_testable_mvp": "A simple web tool or landing page targeting idle, machine, capacity problems, featuring a manual backend workflow.",
+            "validation_experiment": "Launch landing page ads targeting keywords related to idle, machine, capacity and collect email signups.",
+            "success_metrics": [
+              "Landing page signup conversion rate > 5%",
+              "At least 50 emails collected from qualified prospects in 2 weeks",
+              "Minimum 5 scheduled follow-up user interviews"
+            ]
+          },
+          "limitations": [
+            "Heuristic proposals based on keywords; requires human product manager review."
+          ]
+        },
+        "evidence_judge": {
+          "agent_name": "evidence_judge",
+          "verdict": "INVESTIGATE",
+          "confidence": 0.8,
+          "reasoning": "The opportunity is marginal (score: 51.2/100). The evidence is mixed and requires manual validation or additional data collection.",
+          "findings": {
+            "final_verdict": "INVESTIGATE",
+            "score_evaluated": 51.21,
+            "contradiction_status": "caution",
+            "demand_strength": "moderate_demand",
+            "competition_status": "moderate_competition"
+          },
+          "limitations": [
+            "Combines input metrics via basic logical thresholds."
+          ]
+        }
+      }
+    }
+  ],
+  "summary": "NeedMint AI successfully processed the dataset with 332 feedback records, identifying 5 business opportunity candidates. The leading opportunity identified is 'Demand Cluster 0: wedding, need, bridal' scoring 61.8/100. This represents a significant concentration of user pain with sufficient evidence to justify investigation.",
+  "demo_mode": false,
+  "limitations": [
+    "Granite instruction models were used; inferences depend on the input CSV quality."
+  ]
+}

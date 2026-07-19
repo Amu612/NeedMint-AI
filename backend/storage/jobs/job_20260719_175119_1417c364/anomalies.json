@@ -1,0 +1,177 @@
+[
+  {
+    "signal_id": "sig_500bb359e4dd",
+    "anomaly_score": 0.907,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_6c51d855a1f0",
+    "anomaly_score": 0.979,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_73b354b1b065",
+    "anomaly_score": 0.726,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_e16873c743ba",
+    "anomaly_score": 1.0,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_fe7d0fed302c",
+    "anomaly_score": 0.778,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_8c4bf1fc8686",
+    "anomaly_score": 0.805,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_71bd39b7ecf3",
+    "anomaly_score": 0.721,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_a63117d296d4",
+    "anomaly_score": 0.725,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_2fc968d926be",
+    "anomaly_score": 0.741,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_c25b823d773d",
+    "anomaly_score": 0.806,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_a8445da7da3c",
+    "anomaly_score": 0.933,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_00063486197f",
+    "anomaly_score": 0.743,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_5e90b1c95812",
+    "anomaly_score": 0.744,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_9aea6f991837",
+    "anomaly_score": 0.816,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_147258cfaada",
+    "anomaly_score": 0.719,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_71e6ca08bec1",
+    "anomaly_score": 0.84,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_3a56cdaf63ba",
+    "anomaly_score": 0.778,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_3c0d281493a4",
+    "anomaly_score": 0.919,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_a578e07e5e62",
+    "anomaly_score": 0.752,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_89e835913658",
+    "anomaly_score": 0.739,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_fe360f7efd91",
+    "anomaly_score": 0.792,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_3b8e78b3630c",
+    "anomaly_score": 0.752,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_5cd78383a411",
+    "anomaly_score": 0.824,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_f29c34e8a836",
+    "anomaly_score": 0.726,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_ddd418387b75",
+    "anomaly_score": 0.859,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_6d2be83a692d",
+    "anomaly_score": 0.718,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_f5089088e6f9",
+    "anomaly_score": 0.726,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_1f95bdf39b89",
+    "anomaly_score": 0.751,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_2b7658f11707",
+    "anomaly_score": 0.889,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_ed314e520358",
+    "anomaly_score": 0.811,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_1b7125330815",
+    "anomaly_score": 0.845,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_81e31adf9452",
+    "anomaly_score": 0.756,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_4239137e55f7",
+    "anomaly_score": 0.809,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_de8e8537af42",
+    "anomaly_score": 0.736,
+    "is_anomaly": true
+  },
+  {
+    "signal_id": "sig_ecd36787fb5d",
+    "anomaly_score": 0.742,
+    "is_anomaly": true
+  }
+]

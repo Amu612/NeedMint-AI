@@ -1,0 +1,3117 @@
+{
+  "opp_92b6585c0e7e": {
+    "supporting": [
+      {
+        "signal_id": "sig_552102a61b7f",
+        "text": "Agent: Hello, how can I help?\nCustomer: The latest update feels much faster. Nice work on the cleaner dashboard. after latest update\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000003"
+      },
+      {
+        "signal_id": "sig_96f81a26b8b6",
+        "text": "Customer: Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes. honestly\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000019"
+      },
+      {
+        "signal_id": "sig_1d76edcb158c",
+        "text": "Customer: Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes. \ud83d\ude21\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000020"
+      },
+      {
+        "signal_id": "sig_305dfa1b4f3c",
+        "text": "Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes. honestly",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000052"
+      },
+      {
+        "signal_id": "sig_4238b99b0c9d",
+        "text": "the latest update feels much faster. nice work on the cleaner dashboard. pls fix",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000067"
+      },
+      {
+        "signal_id": "sig_efee4a7981c1",
+        "text": "Agent: Hello, how can I help?\nCustomer: Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes. after latest update\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000098"
+      },
+      {
+        "signal_id": "sig_0225a7b4d734",
+        "text": "The latest update feels much faster. Nice work on the cleaner dashboard.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000113"
+      },
+      {
+        "signal_id": "sig_6de728e78bff",
+        "text": "Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000137"
+      },
+      {
+        "signal_id": "sig_f163e1d3ffd7",
+        "text": "Customer: The latest update feels much faster. Nice work on the cleaner dashboard. after latest update\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000150"
+      },
+      {
+        "signal_id": "sig_a0cfad4d34ef",
+        "text": "Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes.!!!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000151"
+      },
+      {
+        "signal_id": "sig_e18cc1ffffcf",
+        "text": "The latest update feels much faster. Nice work on the cleaner dashboard. asap",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000166"
+      },
+      {
+        "signal_id": "sig_6be580abc582",
+        "text": "dashboard is painfully slow when i filter more than one month of data. browser tab even freezes.!!!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000179"
+      },
+      {
+        "signal_id": "sig_fd05e6baf3a5",
+        "text": "The latest update feels much faster. Nice work on the cleaner dashboard. this is not okay",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000190"
+      },
+      {
+        "signal_id": "sig_c314082f40f9",
+        "text": "Dashboard is painfully slow when I filter more than one month of data Browser tab even freezes asap",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000233"
+      },
+      {
+        "signal_id": "sig_040a05ef3fd7",
+        "text": "The latest update feels much faster. Nice work on the cleaner dashboard. since yesterday",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000242"
+      },
+      {
+        "signal_id": "sig_aff12457ea2f",
+        "text": "the latest update feels much faster. nice work on the cleaner dashboard. this is not okay",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000254"
+      },
+      {
+        "signal_id": "sig_1ccdbea1148e",
+        "text": "Customer: Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes. anyone else?\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000257"
+      },
+      {
+        "signal_id": "sig_6b9ca8e6e597",
+        "text": "Customer: The latest update feels much faster. Nice work on the cleaner dashboard. tried reinstalling already\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000286"
+      },
+      {
+        "signal_id": "sig_5deac896be66",
+        "text": "Customer: Dashboard is painfully slow when I filter more than one month of data Browser tab even freezes tried reinstalling already\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000290"
+      },
+      {
+        "signal_id": "sig_9f5821632508",
+        "text": "Customer: Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes. #bug\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000319"
+      },
+      {
+        "signal_id": "sig_63eff2c413ea",
+        "text": "The latest update feels much faster Nice work on the cleaner dashboard asap",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000332"
+      },
+      {
+        "signal_id": "sig_0bb91fee287e",
+        "text": "The latest update feels much faster. Nice work on the cleaner dashboard. tried reinstalling already",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000338"
+      },
+      {
+        "signal_id": "sig_c0b63d1256de",
+        "text": "The latest update feels much faster. Nice work on the cleaner dashboard. v2.8.1",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000341"
+      },
+      {
+        "signal_id": "sig_9de10b6c6e0f",
+        "text": "Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes. anyone else?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000351"
+      },
+      {
+        "signal_id": "sig_43f918537ac9",
+        "text": "Agent: Hello, how can I help?\nCustomer: Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes. tried reinstalling already\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000370"
+      },
+      {
+        "signal_id": "sig_941d58de0b3b",
+        "text": "Customer: The latest update feels much faster. Nice work on the cleaner dashboard. \ud83d\ude21\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000395"
+      },
+      {
+        "signal_id": "sig_e18df0d26ad8",
+        "text": "Customer: Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes.!!!\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000452"
+      },
+      {
+        "signal_id": "sig_863d0138b9be",
+        "text": "Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes. tried reinstalling already",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000475"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 28,
+    "contradicting_count": 0
+  },
+  "opp_ca572f507eb4": {
+    "supporting": [
+      {
+        "signal_id": "sig_f4093dff0ec3",
+        "text": "Important payment alerts arrive late, but marketing notifications come instantly.!!!",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000017"
+      },
+      {
+        "signal_id": "sig_2d2e54208e80",
+        "text": "Important payment alerts arrive late, but marketing notifications come instantly. after latest update",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000060"
+      },
+      {
+        "signal_id": "sig_ee9037a3de30",
+        "text": "way too many push notifications. i disabled promotions but still get offers every day. this is not okay",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000075"
+      },
+      {
+        "signal_id": "sig_2a921a5b963c",
+        "text": "Customer: Important payment alerts arrive late, but marketing notifications come instantly. honestly\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000077"
+      },
+      {
+        "signal_id": "sig_a58cd8a04701",
+        "text": "Agent: Hello, how can I help?\nCustomer: Important payment alerts arrive late, but marketing notifications come instantly. honestly\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000096"
+      },
+      {
+        "signal_id": "sig_5cd891e320c8",
+        "text": "Way too many push notifications. I disabled promotions but still get offers every day. v2.8.1",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000118"
+      },
+      {
+        "signal_id": "sig_5d0d5661b883",
+        "text": "Way too many push notifications. I disabled promotions but still get offers every day. honestly",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000133"
+      },
+      {
+        "signal_id": "sig_21e92df51c92",
+        "text": "Customer: way too many push notifications i disabled promotions but still get offers every day v281\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000136"
+      },
+      {
+        "signal_id": "sig_71b48f01945f",
+        "text": "Way too many push notifications. I disabled promotions but still get offers every day. after latest update",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000185"
+      },
+      {
+        "signal_id": "sig_df4cafcba55d",
+        "text": "Customer: Way too many push notifications. I disabled promotions but still get offers every day. \ud83d\ude21\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000194"
+      },
+      {
+        "signal_id": "sig_11bbcd3a5834",
+        "text": "Customer: Important payment alerts arrive late, but marketing notifications come instantly. asap\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000207"
+      },
+      {
+        "signal_id": "sig_9898eb0a4364",
+        "text": "Way too many push notifications. I disabled promotions but still get offers every day. tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000244"
+      },
+      {
+        "signal_id": "sig_cd8781a6d964",
+        "text": "Important payment alerts arrive late, but marketing notifications come instantly. on wifi and 5g both",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000271"
+      },
+      {
+        "signal_id": "sig_47f0e5dcd9d8",
+        "text": "Important payment alerts arrive late but marketing notifications come instantly!!!",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000273"
+      },
+      {
+        "signal_id": "sig_83a0d984e681",
+        "text": "Important payment alerts arrive late, but marketing notifications come instantly. since yesterday",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000283"
+      },
+      {
+        "signal_id": "sig_539846c0dec9",
+        "text": "Customer: Important payment alerts arrive late but marketing notifications come instantly!!!\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000288"
+      },
+      {
+        "signal_id": "sig_f8a8aaf2fbce",
+        "text": "Way too many push notifications. I disabled promotions but still get offers every day. anyone else?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000340"
+      },
+      {
+        "signal_id": "sig_e4d872aaeeb5",
+        "text": "Customer: Way too many push notifications. I disabled promotions but still get offers every day.!!!\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000355"
+      },
+      {
+        "signal_id": "sig_5d124e955a0d",
+        "text": "Agent: Hello, how can I help?\nCustomer: important payment alerts arrive late, but marketing notifications come instantly. anyone else?\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000402"
+      },
+      {
+        "signal_id": "sig_72b45463c093",
+        "text": "Customer: Important payment alerts arrive late, but marketing notifications come instantly. pls fix\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000409"
+      },
+      {
+        "signal_id": "sig_3338bdc790f2",
+        "text": "Way too many push notifications. I disabled promotions but still get offers every day. \ud83d\ude4f",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000460"
+      },
+      {
+        "signal_id": "sig_002cdb1307a7",
+        "text": "Agent: Hello, how can I help?\nCustomer: important payment alerts arrive late, but marketing notifications come instantly.!!!\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000470"
+      },
+      {
+        "signal_id": "sig_a3fcc87d8c9c",
+        "text": "Important payment alerts arrive late, but marketing notifications come instantly. honestly",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000478"
+      },
+      {
+        "signal_id": "sig_48e332a96542",
+        "text": "way too many push notifications. i disabled promotions but still get offers every day.!!!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000487"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 24,
+    "contradicting_count": 0
+  },
+  "opp_adca1d4e82fe": {
+    "supporting": [
+      {
+        "signal_id": "sig_9895915eaa7e",
+        "text": "I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password again. this is not okay",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000041"
+      },
+      {
+        "signal_id": "sig_e2a4fed0ecaf",
+        "text": "can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000064"
+      },
+      {
+        "signal_id": "sig_f2ea50d24490",
+        "text": "can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating this is not okay",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000080"
+      },
+      {
+        "signal_id": "sig_d60b36393ed5",
+        "text": "I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password again. honestly",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000115"
+      },
+      {
+        "signal_id": "sig_96e85f3c45e8",
+        "text": "can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating on wifi and 5g both",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000125"
+      },
+      {
+        "signal_id": "sig_2fa594dd0446",
+        "text": "Customer: I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password again. \ud83d\ude4f\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000149"
+      },
+      {
+        "signal_id": "sig_18dc339a1fbd",
+        "text": "can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating honestly",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000202"
+      },
+      {
+        "signal_id": "sig_7889088fb5e1",
+        "text": "I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password again. since yesterday",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000210"
+      },
+      {
+        "signal_id": "sig_e5d501891e92",
+        "text": "Agent: Hello, how can I help?\nCustomer: I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password again. tried reinstalling already\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000249"
+      },
+      {
+        "signal_id": "sig_92e29f0ace2a",
+        "text": "can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating asap",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000264"
+      },
+      {
+        "signal_id": "sig_05a3b826ed91",
+        "text": "I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password again. on wifi and 5g both",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000285"
+      },
+      {
+        "signal_id": "sig_0a58f25f3094",
+        "text": "can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating anyone else?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000300"
+      },
+      {
+        "signal_id": "sig_3483a006a2e3",
+        "text": "I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password again. pls fix",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000333"
+      },
+      {
+        "signal_id": "sig_35a16d3b29ab",
+        "text": "Agent: Hello, how can I help?\nCustomer: I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password again.!!!\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000345"
+      },
+      {
+        "signal_id": "sig_38ddb6a9415b",
+        "text": "Customer: can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating \ud83d\ude4f\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000375"
+      },
+      {
+        "signal_id": "sig_2e3c6f0e283c",
+        "text": "can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating \ud83d\ude21",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000385"
+      },
+      {
+        "signal_id": "sig_251502b81ba3",
+        "text": "can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating v2.8.1",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000391"
+      },
+      {
+        "signal_id": "sig_5cc96906c69f",
+        "text": "I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password again. anyone else?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000407"
+      },
+      {
+        "signal_id": "sig_de6b2490d85e",
+        "text": "Customer: I keep getting logged out every time I switch apps Face ID also randomly stops working and I have to reset my password again since yesterday\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000410"
+      },
+      {
+        "signal_id": "sig_58170ae5419e",
+        "text": "Customer: can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating after latest update\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000413"
+      },
+      {
+        "signal_id": "sig_516829d15019",
+        "text": "Customer: I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password again. after latest update\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000421"
+      },
+      {
+        "signal_id": "sig_8ae6a2a85fc5",
+        "text": "Customer: can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating anyone else?\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000436"
+      },
+      {
+        "signal_id": "sig_1eb524203df8",
+        "text": "Agent: Hello, how can I help?\nCustomer: can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating this is not okay\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000443"
+      },
+      {
+        "signal_id": "sig_b53d9169a90b",
+        "text": "can't sign in since the update. otp arrives like 10 mins late and then says expired. super frustrating since yesterday",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000461"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 24,
+    "contradicting_count": 0
+  },
+  "opp_582c0799780e": {
+    "supporting": [
+      {
+        "signal_id": "sig_4293a350c96d",
+        "text": "Support resolved my refund issue in one chat. Very helpful agent.!!!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000001"
+      },
+      {
+        "signal_id": "sig_b353204a1bb4",
+        "text": "Agent closed my ticket without fixing the issue. Had to explain everything again to another person. honestly",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000002"
+      },
+      {
+        "signal_id": "sig_87e89e5cb708",
+        "text": "Customer: Payment failed but money was deducted from my bank account. Support says wait 5-7 days, why?\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000005"
+      },
+      {
+        "signal_id": "sig_469b2354ed35",
+        "text": "I cancelled before renewal but still got charged. The cancellation flow is confusing and I never received confirmation. anyone else?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000009"
+      },
+      {
+        "signal_id": "sig_02bdeed064c3",
+        "text": "support resolved my refund issue in one chat. very helpful agent. after latest update",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000011"
+      },
+      {
+        "signal_id": "sig_62ef77c81baf",
+        "text": "Support resolved my refund issue in one chat. Very helpful agent. \ud83d\ude21",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000012"
+      },
+      {
+        "signal_id": "sig_965893754774",
+        "text": "Support resolved my refund issue in one chat. Very helpful agent. tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000013"
+      },
+      {
+        "signal_id": "sig_bb221248b1fe",
+        "text": "upi keeps showing pending even though the payment succeeded in my banking app.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000016"
+      },
+      {
+        "signal_id": "sig_26bf704f9be9",
+        "text": "Agent closed my ticket without fixing the issue. Had to explain everything again to another person. tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000023"
+      },
+      {
+        "signal_id": "sig_1485fc00d8ac",
+        "text": "Agent: Hello, how can I help?\nCustomer: UPI keeps showing pending even though the payment succeeded in my banking app. after latest update\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000031"
+      },
+      {
+        "signal_id": "sig_08e291a6be0f",
+        "text": "Customer: Support resolved my refund issue in one chat. Very helpful agent. anyone else?\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000032"
+      },
+      {
+        "signal_id": "sig_fe5c26cc9c40",
+        "text": "I cancelled before renewal but still got charged. The cancellation flow is confusing and I never received confirmation. \ud83d\ude4f",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000035"
+      },
+      {
+        "signal_id": "sig_b4c6a80b2d03",
+        "text": "Agent: Hello, how can I help?\nCustomer: Payment failed but money was deducted from my bank account. Support says wait 5-7 days, why? \ud83d\ude4f\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000039"
+      },
+      {
+        "signal_id": "sig_cd57f0c06215",
+        "text": "Customer: Agent closed my ticket without fixing the issue. Had to explain everything again to another person. this is not okay\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000048"
+      },
+      {
+        "signal_id": "sig_13019c3318b6",
+        "text": "Payment failed but money was deducted from my bank account. Support says wait 5-7 days, why? after latest update",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000050"
+      },
+      {
+        "signal_id": "sig_f21a5101c81e",
+        "text": "Customer: Support resolved my refund issue in one chat. Very helpful agent. pls fix\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000051"
+      },
+      {
+        "signal_id": "sig_28990f2eba21",
+        "text": "Support resolved my refund issue in one chat. Very helpful agent. v2.8.1",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000053"
+      },
+      {
+        "signal_id": "sig_760ac776e568",
+        "text": "Support resolved my refund issue in one chat. Very helpful agent. anyone else?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000055"
+      },
+      {
+        "signal_id": "sig_40be903304db",
+        "text": "Payment failed but money was deducted from my bank account. Support says wait 5-7 days, why? asap",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000061"
+      },
+      {
+        "signal_id": "sig_bd536eb7bd50",
+        "text": "upi keeps showing pending even though the payment succeeded in my banking app. v2.8.1",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000076"
+      },
+      {
+        "signal_id": "sig_f684a89cf9bf",
+        "text": "I cancelled before renewal but still got charged The cancellation flow is confusing and I never received confirmation asap",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000082"
+      },
+      {
+        "signal_id": "sig_b53ace3d0a53",
+        "text": "i cancelled before renewal but still got charged. the cancellation flow is confusing and i never received confirmation. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000086"
+      },
+      {
+        "signal_id": "sig_b686ac78ef17",
+        "text": "Agent: Hello, how can I help?\nCustomer: I cancelled before renewal but still got charged. The cancellation flow is confusing and I never received confirmation. this is not okay\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000092"
+      },
+      {
+        "signal_id": "sig_9be1d3189f6a",
+        "text": "Payment failed but money was deducted from my bank account. Support says wait 5-7 days, why? tried reinstalling already",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000100"
+      },
+      {
+        "signal_id": "sig_f33664aa2bec",
+        "text": "Agent closed my ticket without fixing the issue. Had to explain everything again to another person. on wifi and 5g both",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000105"
+      },
+      {
+        "signal_id": "sig_e42c9a7a1c25",
+        "text": "Payment failed but money was deducted from my bank account. Support says wait 5-7 days, why? this is not okay",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000109"
+      },
+      {
+        "signal_id": "sig_846d27baebce",
+        "text": "Support resolved my refund issue in one chat. Very helpful agent. \ud83d\ude4f",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000117"
+      },
+      {
+        "signal_id": "sig_96611d4cdcf4",
+        "text": "Payment failed but money was deducted from my bank account. Support says wait 5-7 days, why? on wifi and 5g both",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000130"
+      },
+      {
+        "signal_id": "sig_9c87bf109973",
+        "text": "Agent closed my ticket without fixing the issue Had to explain everything again to another person!!!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000132"
+      },
+      {
+        "signal_id": "sig_7900b90dc4a4",
+        "text": "UPI keeps showing pending even though the payment succeeded in my banking app on wifi and 5g both",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000139"
+      },
+      {
+        "signal_id": "sig_114aeec8c46f",
+        "text": "Support resolved my refund issue in one chat. Very helpful agent. asap",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000155"
+      },
+      {
+        "signal_id": "sig_029492081203",
+        "text": "UPI keeps showing pending even though the payment succeeded in my banking app.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000163"
+      },
+      {
+        "signal_id": "sig_fb5e7cd6960e",
+        "text": "Agent: Hello, how can I help?\nCustomer: Payment failed but money was deducted from my bank account. Support says wait 5-7 days, why? this is not okay\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000164"
+      },
+      {
+        "signal_id": "sig_ab0438af43ad",
+        "text": "UPI keeps showing pending even though the payment succeeded in my banking app. since yesterday",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000175"
+      },
+      {
+        "signal_id": "sig_2341cdc3b1eb",
+        "text": "Agent: Hello, how can I help?\nCustomer: Agent closed my ticket without fixing the issue. Had to explain everything again to another person. pls fix\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000188"
+      },
+      {
+        "signal_id": "sig_e4633678e596",
+        "text": "Customer: payment failed but money was deducted from my bank account. support says wait 5-7 days, why? anyone else?\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000205"
+      },
+      {
+        "signal_id": "sig_b44bc68e7293",
+        "text": "Agent: Hello, how can I help?\nCustomer: UPI keeps showing pending even though the payment succeeded in my banking app. \ud83d\ude21\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000211"
+      },
+      {
+        "signal_id": "sig_ac781af519e9",
+        "text": "Customer: UPI keeps showing pending even though the payment succeeded in my banking app. this is not okay\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000223"
+      },
+      {
+        "signal_id": "sig_dbbfc51fcd74",
+        "text": "support resolved my refund issue in one chat. very helpful agent. on wifi and 5g both",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000243"
+      },
+      {
+        "signal_id": "sig_2056cb07b4df",
+        "text": "Agent closed my ticket without fixing the issue. Had to explain everything again to another person. pls fix",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000262"
+      },
+      {
+        "signal_id": "sig_9c0f7f8a3cdc",
+        "text": "Payment failed but money was deducted from my bank account. Support says wait 5-7 days, why? since yesterday",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000282"
+      },
+      {
+        "signal_id": "sig_4e9671113bc8",
+        "text": "agent closed my ticket without fixing the issue. had to explain everything again to another person. \ud83d\ude4f",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000293"
+      },
+      {
+        "signal_id": "sig_dfff4a4df537",
+        "text": "Agent closed my ticket without fixing the issue. Had to explain everything again to another person.!!!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000309"
+      },
+      {
+        "signal_id": "sig_c83be418923d",
+        "text": "I cancelled before renewal but still got charged. The cancellation flow is confusing and I never received confirmation. tried reinstalling already",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000320"
+      },
+      {
+        "signal_id": "sig_089b6dfbfc91",
+        "text": "Agent closed my ticket without fixing the issue. Had to explain everything again to another person. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000344"
+      },
+      {
+        "signal_id": "sig_93f5e2f5f277",
+        "text": "Customer: Support resolved my refund issue in one chat. Very helpful agent. tried reinstalling already\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000361"
+      },
+      {
+        "signal_id": "sig_9bed36803c0c",
+        "text": "Support resolved my refund issue in one chat. Very helpful agent. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000383"
+      },
+      {
+        "signal_id": "sig_ff747f63c14c",
+        "text": "agent closed my ticket without fixing the issue. had to explain everything again to another person. v2.8.1",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000388"
+      },
+      {
+        "signal_id": "sig_66ddfce2461a",
+        "text": "Agent: Hello, how can I help?\nCustomer: Agent closed my ticket without fixing the issue. Had to explain everything again to another person. tried reinstalling already\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000392"
+      },
+      {
+        "signal_id": "sig_e15fc9d14c5e",
+        "text": "I cancelled before renewal but still got charged. The cancellation flow is confusing and I never received confirmation. asap",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000411"
+      },
+      {
+        "signal_id": "sig_8a57d9e04001",
+        "text": "upi keeps showing pending even though the payment succeeded in my banking app. after latest update",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000412"
+      },
+      {
+        "signal_id": "sig_5e44202cf71c",
+        "text": "support resolved my refund issue in one chat. very helpful agent. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000420"
+      },
+      {
+        "signal_id": "sig_e5ce18d180d1",
+        "text": "Customer: I cancelled before renewal but still got charged. The cancellation flow is confusing and I never received confirmation.!!!\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000428"
+      },
+      {
+        "signal_id": "sig_932abf2f812d",
+        "text": "UPI keeps showing pending even though the payment succeeded in my banking app.!!!",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000451"
+      },
+      {
+        "signal_id": "sig_a60ed451a380",
+        "text": "Payment failed but money was deducted from my bank account. Support says wait 5-7 days, why? \ud83d\ude21",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000466"
+      },
+      {
+        "signal_id": "sig_c49fee095a88",
+        "text": "Agent: Hello, how can I help?\nCustomer: I cancelled before renewal but still got charged. The cancellation flow is confusing and I never received confirmation. since yesterday\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000467"
+      },
+      {
+        "signal_id": "sig_ca22b6de6e49",
+        "text": "Customer: Support resolved my refund issue in one chat. Very helpful agent. \ud83d\ude4f\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000469"
+      },
+      {
+        "signal_id": "sig_5610cb3e8c6b",
+        "text": "agent closed my ticket without fixing the issue. had to explain everything again to another person. \ud83d\ude21",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000473"
+      },
+      {
+        "signal_id": "sig_0e54e4382ce4",
+        "text": "Agent closed my ticket without fixing the issue Had to explain everything again to another person since yesterday",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000495"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 59,
+    "contradicting_count": 0
+  },
+  "opp_f926630b166e": {
+    "supporting": [
+      {
+        "signal_id": "sig_5c291c46fe1f",
+        "text": "Customer: Please add dark mode. Using this app at night is painful. after latest update\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000033"
+      },
+      {
+        "signal_id": "sig_2c3f57a08ccf",
+        "text": "Agent: Hello, how can I help?\nCustomer: Please add dark mode. Using this app at night is painful. pls fix\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000072"
+      },
+      {
+        "signal_id": "sig_92f475976627",
+        "text": "Agent: Hello, how can I help?\nCustomer: Please add dark mode. Using this app at night is painful. on wifi and 5g both\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000089"
+      },
+      {
+        "signal_id": "sig_5673237f67d8",
+        "text": "Customer: Please add dark mode. Using this app at night is painful. \ud83d\ude4f\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000097"
+      },
+      {
+        "signal_id": "sig_3b750aaabc23",
+        "text": "Agent: Hello, how can I help?\nCustomer: Please add dark mode Using this app at night is painful anyone else?\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000106"
+      },
+      {
+        "signal_id": "sig_71c81d825f47",
+        "text": "please add dark mode. using this app at night is painful. \ud83d\ude21",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000157"
+      },
+      {
+        "signal_id": "sig_42584fbf3f03",
+        "text": "Customer: Please add dark mode. Using this app at night is painful. \ud83d\ude21\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000184"
+      },
+      {
+        "signal_id": "sig_b9dfb47a40a4",
+        "text": "Please add dark mode. Using this app at night is painful. \ud83d\ude4f",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000197"
+      },
+      {
+        "signal_id": "sig_a4682b1fa9f9",
+        "text": "Please add dark mode. Using this app at night is painful. this is not okay",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000250"
+      },
+      {
+        "signal_id": "sig_79059eef0b50",
+        "text": "please add dark mode. using this app at night is painful. v2.8.1",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000272"
+      },
+      {
+        "signal_id": "sig_0015a8e56296",
+        "text": "Please add dark mode. Using this app at night is painful. on wifi and 5g both",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000296"
+      },
+      {
+        "signal_id": "sig_64d3fb740321",
+        "text": "Please add dark mode. Using this app at night is painful. v2.8.1",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000323"
+      },
+      {
+        "signal_id": "sig_157f624e2bbb",
+        "text": "Please add dark mode. Using this app at night is painful. \ud83d\ude21",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000387"
+      },
+      {
+        "signal_id": "sig_a9bdff0695c2",
+        "text": "Customer: Please add dark mode. Using this app at night is painful. since yesterday\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000408"
+      },
+      {
+        "signal_id": "sig_90ecdd354bb0",
+        "text": "Please add dark mode Using this app at night is painful this is not okay",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000449"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 15,
+    "contradicting_count": 0
+  },
+  "opp_0f887a0553f5": {
+    "supporting": [
+      {
+        "signal_id": "sig_30526b08f2c0",
+        "text": "need bulk export to csv instead of downloading each report one by one. this is not okay",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000043"
+      },
+      {
+        "signal_id": "sig_b88bf403ccbc",
+        "text": "Need bulk export to CSV instead of downloading each report one by one. \ud83d\ude4f",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000054"
+      },
+      {
+        "signal_id": "sig_1edbeccfe7ad",
+        "text": "Need bulk export to CSV instead of downloading each report one by one. anyone else?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000066"
+      },
+      {
+        "signal_id": "sig_36a923867bd9",
+        "text": "Agent: Hello, how can I help?\nCustomer: Need bulk export to CSV instead of downloading each report one by one. since yesterday\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000200"
+      },
+      {
+        "signal_id": "sig_27725ac69c6a",
+        "text": "Need bulk export to CSV instead of downloading each report one by one.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000221"
+      },
+      {
+        "signal_id": "sig_2fbe4057aed8",
+        "text": "Customer: Need bulk export to CSV instead of downloading each report one by one. this is not okay\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000224"
+      },
+      {
+        "signal_id": "sig_7b1c8ce9fecd",
+        "text": "Customer: Need bulk export to CSV instead of downloading each report one by one. \ud83d\ude21\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000268"
+      },
+      {
+        "signal_id": "sig_cc4ec609e099",
+        "text": "Need bulk export to CSV instead of downloading each report one by one. \ud83d\ude21",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000307"
+      },
+      {
+        "signal_id": "sig_03a9b94198e2",
+        "text": "Agent: Hello, how can I help?\nCustomer: Need bulk export to CSV instead of downloading each report one by one.!!!\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000311"
+      },
+      {
+        "signal_id": "sig_18a0248eef7d",
+        "text": "Need bulk export to CSV instead of downloading each report one by one.!!!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000326"
+      },
+      {
+        "signal_id": "sig_c25ee79715b0",
+        "text": "Customer: Need bulk export to CSV instead of downloading each report one by one. v2.8.1\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000342"
+      },
+      {
+        "signal_id": "sig_5869c3691f52",
+        "text": "Customer: need bulk export to csv instead of downloading each report one by one. honestly\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000418"
+      },
+      {
+        "signal_id": "sig_f9cda0496bc6",
+        "text": "Agent: Hello, how can I help?\nCustomer: need bulk export to csv instead of downloading each report one by one.!!!\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000433"
+      },
+      {
+        "signal_id": "sig_5d81fb64b320",
+        "text": "Need bulk export to CSV instead of downloading each report one by one. honestly",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000439"
+      },
+      {
+        "signal_id": "sig_2bf873c3e335",
+        "text": "Need bulk export to CSV instead of downloading each report one by one. v2.8.1",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000444"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 15,
+    "contradicting_count": 0
+  },
+  "opp_d341f7313871": {
+    "supporting": [
+      {
+        "signal_id": "sig_0a914b1ce386",
+        "text": "Support agent was helpful once I reached a human, but getting past the bot took forever. asap",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000007"
+      },
+      {
+        "signal_id": "sig_38682174c821",
+        "text": "Been waiting 3 days for a human response. Bot keeps repeating the same article that doesn't solve anything. after latest update",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000008"
+      },
+      {
+        "signal_id": "sig_e00125c2bbbf",
+        "text": "Been waiting 3 days for a human response Bot keeps repeating the same article that doesn't solve anything",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000022"
+      },
+      {
+        "signal_id": "sig_a492ae718541",
+        "text": "Support agent was helpful once I reached a human, but getting past the bot took forever.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000025"
+      },
+      {
+        "signal_id": "sig_3094a859602c",
+        "text": "support agent was helpful once i reached a human but getting past the bot took forever tried reinstalling already",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000069"
+      },
+      {
+        "signal_id": "sig_57ef4ef63349",
+        "text": "Been waiting 3 days for a human response. Bot keeps repeating the same article that doesn't solve anything. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000094"
+      },
+      {
+        "signal_id": "sig_07d7cb05d8ac",
+        "text": "support agent was helpful once i reached a human, but getting past the bot took forever. after latest update",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000111"
+      },
+      {
+        "signal_id": "sig_e1c7397a290a",
+        "text": "Support agent was helpful once I reached a human, but getting past the bot took forever. \ud83d\ude4f",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000148"
+      },
+      {
+        "signal_id": "sig_df460b857ae4",
+        "text": "been waiting 3 days for a human response. bot keeps repeating the same article that doesn't solve anything. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000160"
+      },
+      {
+        "signal_id": "sig_0095105cfd4e",
+        "text": "Been waiting 3 days for a human response. Bot keeps repeating the same article that doesn't solve anything.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000165"
+      },
+      {
+        "signal_id": "sig_c74f317cd5eb",
+        "text": "Been waiting 3 days for a human response. Bot keeps repeating the same article that doesn't solve anything. \ud83d\ude21",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000172"
+      },
+      {
+        "signal_id": "sig_8703ce3e7ffc",
+        "text": "Support agent was helpful once I reached a human, but getting past the bot took forever. since yesterday",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000176"
+      },
+      {
+        "signal_id": "sig_1d71ff200c2b",
+        "text": "Customer: Been waiting 3 days for a human response Bot keeps repeating the same article that doesn't solve anything anyone else?\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000191"
+      },
+      {
+        "signal_id": "sig_4e00294b9a19",
+        "text": "Customer: Support agent was helpful once I reached a human, but getting past the bot took forever. honestly\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000203"
+      },
+      {
+        "signal_id": "sig_49ec8ffb62a2",
+        "text": "Been waiting 3 days for a human response. Bot keeps repeating the same article that doesn't solve anything. honestly",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000231"
+      },
+      {
+        "signal_id": "sig_ebe492b3b2b9",
+        "text": "Support agent was helpful once I reached a human, but getting past the bot took forever. pls fix",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000232"
+      },
+      {
+        "signal_id": "sig_417d80af4fe7",
+        "text": "Support agent was helpful once I reached a human, but getting past the bot took forever. \ud83d\ude21",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000299"
+      },
+      {
+        "signal_id": "sig_ada69b61b25b",
+        "text": "Been waiting 3 days for a human response. Bot keeps repeating the same article that doesn't solve anything. pls fix",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000308"
+      },
+      {
+        "signal_id": "sig_d4933f46d5e2",
+        "text": "Customer: Been waiting 3 days for a human response. Bot keeps repeating the same article that doesn't solve anything. v2.8.1\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000352"
+      },
+      {
+        "signal_id": "sig_3bf586dfb5f8",
+        "text": "Support agent was helpful once I reached a human, but getting past the bot took forever. tried reinstalling already",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000368"
+      },
+      {
+        "signal_id": "sig_68a8cd21f10f",
+        "text": "Been waiting 3 days for a human response. Bot keeps repeating the same article that doesn't solve anything.!!!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000384"
+      },
+      {
+        "signal_id": "sig_1a4a7fdce81a",
+        "text": "Been waiting 3 days for a human response. Bot keeps repeating the same article that doesn't solve anything. \ud83d\ude4f",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000462"
+      },
+      {
+        "signal_id": "sig_5d529cf24478",
+        "text": "Support agent was helpful once I reached a human but getting past the bot took forever after latest update",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000468"
+      },
+      {
+        "signal_id": "sig_0f367b394ab3",
+        "text": "Support agent was helpful once I reached a human, but getting past the bot took forever. anyone else?",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000474"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 24,
+    "contradicting_count": 0
+  },
+  "opp_c58b2145761c": {
+    "supporting": [
+      {
+        "signal_id": "sig_b7640f7b6562",
+        "text": "why is there no monthly plan anymore? i don't want to commit for a full year. honestly",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000065"
+      },
+      {
+        "signal_id": "sig_bd086ff95271",
+        "text": "Agent: Hello, how can I help?\nCustomer: Why is there no monthly plan anymore? I don't want to commit for a full year. anyone else?\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000087"
+      },
+      {
+        "signal_id": "sig_29dd537c6b9f",
+        "text": "why is there no monthly plan anymore? i don't want to commit for a full year. since yesterday",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000088"
+      },
+      {
+        "signal_id": "sig_e5021b8e36c4",
+        "text": "Why is there no monthly plan anymore? I don't want to commit for a full year. honestly",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000119"
+      },
+      {
+        "signal_id": "sig_0110fcb129db",
+        "text": "why is there no monthly plan anymore? i don't want to commit for a full year.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000123"
+      },
+      {
+        "signal_id": "sig_5753033b199b",
+        "text": "Why is there no monthly plan anymore? I don't want to commit for a full year. asap",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000128"
+      },
+      {
+        "signal_id": "sig_e6682a0d65d5",
+        "text": "Customer: Why is there no monthly plan anymore? I don't want to commit for a full year. \ud83d\ude21\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000134"
+      },
+      {
+        "signal_id": "sig_9664d700532f",
+        "text": "Why is there no monthly plan anymore? I don't want to commit for a full year. \ud83d\ude4f",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000140"
+      },
+      {
+        "signal_id": "sig_a83f3a2337c7",
+        "text": "Agent: Hello, how can I help?\nCustomer: Why is there no monthly plan anymore? I don't want to commit for a full year. pls fix\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000147"
+      },
+      {
+        "signal_id": "sig_470193ab9088",
+        "text": "Agent: Hello, how can I help?\nCustomer: why is there no monthly plan anymore? i don't want to commit for a full year. asap\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000161"
+      },
+      {
+        "signal_id": "sig_97f92e5ffc7c",
+        "text": "Customer: Why is there no monthly plan anymore? I don't want to commit for a full year. \ud83d\ude21\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000170"
+      },
+      {
+        "signal_id": "sig_693e29024e0d",
+        "text": "Customer: Why is there no monthly plan anymore? I don't want to commit for a full year. v2.8.1\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000180"
+      },
+      {
+        "signal_id": "sig_3fff2025e244",
+        "text": "Why is there no monthly plan anymore? I don't want to commit for a full year. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000182"
+      },
+      {
+        "signal_id": "sig_fd14332da26b",
+        "text": "why is there no monthly plan anymore? i don't want to commit for a full year. tried reinstalling already",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000212"
+      },
+      {
+        "signal_id": "sig_746572c64377",
+        "text": "Why is there no monthly plan anymore? I don't want to commit for a full year. since yesterday",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000246"
+      },
+      {
+        "signal_id": "sig_6e8f630b69c2",
+        "text": "why is there no monthly plan anymore? i don't want to commit for a full year. asap",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000258"
+      },
+      {
+        "signal_id": "sig_1beb1dd6e2b1",
+        "text": "Why is there no monthly plan anymore? I don't want to commit for a full year. this is not okay",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000301"
+      },
+      {
+        "signal_id": "sig_9f47b18eeb1d",
+        "text": "Why is there no monthly plan anymore? I don't want to commit for a full year. pls fix",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000334"
+      },
+      {
+        "signal_id": "sig_c17036917820",
+        "text": "Why is there no monthly plan anymore? I don't want to commit for a full year. v2.8.1",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000356"
+      },
+      {
+        "signal_id": "sig_dac4a3a9f064",
+        "text": "Why is there no monthly plan anymore? I don't want to commit for a full year. on wifi and 5g both",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000400"
+      },
+      {
+        "signal_id": "sig_4cbbd393b580",
+        "text": "Customer: Why is there no monthly plan anymore? I don't want to commit for a full year. anyone else?\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000482"
+      },
+      {
+        "signal_id": "sig_ab802d4b02c7",
+        "text": "Customer: Why is there no monthly plan anymore? I don't want to commit for a full year. tried reinstalling already\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000494"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 22,
+    "contradicting_count": 0
+  },
+  "opp_69ab61d4273e": {
+    "supporting": [
+      {
+        "signal_id": "sig_4f691a320eb1",
+        "text": "Customer: Every time I upload a photo the app closes without any warning. Pixel 8, latest Android. anyone else?\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000010"
+      },
+      {
+        "signal_id": "sig_8e0b16b4cba2",
+        "text": "Customer: Too many steps to change my delivery address. The save button is hidden below the keyboard.!!!\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000014"
+      },
+      {
+        "signal_id": "sig_10ee7bd7f197",
+        "text": "Agent: Hello, how can I help?\nCustomer: Every time I upload a photo the app closes without any warning. Pixel 8, latest Android. anyone else?\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000021"
+      },
+      {
+        "signal_id": "sig_e270a2bc4acf",
+        "text": "The app takes forever to open lately. Sometimes I just stare at the loading spinner and give up. after latest update",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000026"
+      },
+      {
+        "signal_id": "sig_76ceed062c9d",
+        "text": "love the design and the app is usually smooth, but checkout has become unreliable this week. since yesterday",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000027"
+      },
+      {
+        "signal_id": "sig_8b550ed1b239",
+        "text": "Agent: Hello, how can I help?\nCustomer: App crashed twice while I was trying to complete checkout. Lost my cart both times. tried reinstalling already\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000030"
+      },
+      {
+        "signal_id": "sig_ef911ed5c4bf",
+        "text": "Too many steps to change my delivery address. The save button is hidden below the keyboard. anyone else?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000038"
+      },
+      {
+        "signal_id": "sig_2260bacb2ede",
+        "text": "Customer: Too many steps to change my delivery address. The save button is hidden below the keyboard. anyone else?\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000049"
+      },
+      {
+        "signal_id": "sig_5052e07b25c8",
+        "text": "Too many steps to change my delivery address. The save button is hidden below the keyboard.!!!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000063"
+      },
+      {
+        "signal_id": "sig_044a9afa12e5",
+        "text": "Love the design and the app is usually smooth but checkout has become unreliable this week",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000084"
+      },
+      {
+        "signal_id": "sig_6b2b41842d2d",
+        "text": "Customer: The app takes forever to open lately. Sometimes I just stare at the loading spinner and give up. #bug\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000099"
+      },
+      {
+        "signal_id": "sig_936c8bdbed8c",
+        "text": "The app takes forever to open lately. Sometimes I just stare at the loading spinner and give up. pls fix",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000107"
+      },
+      {
+        "signal_id": "sig_8880be8ca9e3",
+        "text": "Too many steps to change my delivery address. The save button is hidden below the keyboard. tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000110"
+      },
+      {
+        "signal_id": "sig_e5583c3a29e2",
+        "text": "Customer: The app takes forever to open lately. Sometimes I just stare at the loading spinner and give up. honestly\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000112"
+      },
+      {
+        "signal_id": "sig_fc480f1d1cff",
+        "text": "Too many steps to change my delivery address. The save button is hidden below the keyboard. asap",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000124"
+      },
+      {
+        "signal_id": "sig_c0a237f72f5f",
+        "text": "App crashed twice while I was trying to complete checkout. Lost my cart both times. tried reinstalling already",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000129"
+      },
+      {
+        "signal_id": "sig_acab04421dae",
+        "text": "Customer: The app takes forever to open lately. Sometimes I just stare at the loading spinner and give up. asap\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000142"
+      },
+      {
+        "signal_id": "sig_4c27a564d8ec",
+        "text": "Every time I upload a photo the app closes without any warning. Pixel 8, latest Android. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000143"
+      },
+      {
+        "signal_id": "sig_5d2d445207c3",
+        "text": "The app takes forever to open lately. Sometimes I just stare at the loading spinner and give up. this is not okay",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000167"
+      },
+      {
+        "signal_id": "sig_2e6c227e13c3",
+        "text": "Customer: App crashed twice while I was trying to complete checkout. Lost my cart both times. asap\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000178"
+      },
+      {
+        "signal_id": "sig_b1f78a0eb484",
+        "text": "Every time I upload a photo the app closes without any warning. Pixel 8, latest Android. \ud83d\ude21",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000186"
+      },
+      {
+        "signal_id": "sig_0656f6dfdff8",
+        "text": "App crashed twice while I was trying to complete checkout. Lost my cart both times. this is not okay",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000187"
+      },
+      {
+        "signal_id": "sig_bd55affa4e02",
+        "text": "Customer: Too many steps to change my delivery address. The save button is hidden below the keyboard. after latest update\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000189"
+      },
+      {
+        "signal_id": "sig_d89fa324798b",
+        "text": "App crashed twice while I was trying to complete checkout. Lost my cart both times. honestly",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000206"
+      },
+      {
+        "signal_id": "sig_1322db05956b",
+        "text": "the app takes forever to open lately sometimes i just stare at the loading spinner and give up #bug",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000208"
+      },
+      {
+        "signal_id": "sig_fbf48accfe9d",
+        "text": "App crashed twice while I was trying to complete checkout. Lost my cart both times. asap",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000215"
+      },
+      {
+        "signal_id": "sig_0a9243d590eb",
+        "text": "App crashed twice while I was trying to complete checkout Lost my cart both times since yesterday",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000222"
+      },
+      {
+        "signal_id": "sig_05ab0cdf4a0f",
+        "text": "Customer: Love the design and the app is usually smooth but checkout has become unreliable this week \ud83d\ude4f\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000229"
+      },
+      {
+        "signal_id": "sig_a0a884765af0",
+        "text": "App crashed twice while I was trying to complete checkout. Lost my cart both times. anyone else?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000239"
+      },
+      {
+        "signal_id": "sig_616923425f46",
+        "text": "Every time I upload a photo the app closes without any warning. Pixel 8, latest Android. this is not okay",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000240"
+      },
+      {
+        "signal_id": "sig_abc3d86c1dca",
+        "text": "Customer: App crashed twice while I was trying to complete checkout. Lost my cart both times.!!!\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000247"
+      },
+      {
+        "signal_id": "sig_67c640d21e82",
+        "text": "Every time I upload a photo the app closes without any warning. Pixel 8, latest Android. asap",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000256"
+      },
+      {
+        "signal_id": "sig_794b1ecbe0b8",
+        "text": "Customer: App crashed twice while I was trying to complete checkout. Lost my cart both times. tried reinstalling already\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000260"
+      },
+      {
+        "signal_id": "sig_c600ebf3d5ce",
+        "text": "Customer: App crashed twice while I was trying to complete checkout. Lost my cart both times. this is not okay\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000276"
+      },
+      {
+        "signal_id": "sig_aff0628f9e42",
+        "text": "The app takes forever to open lately Sometimes I just stare at the loading spinner and give up since yesterday",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000280"
+      },
+      {
+        "signal_id": "sig_4ac92362c603",
+        "text": "The app takes forever to open lately. Sometimes I just stare at the loading spinner and give up. #bug",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000294"
+      },
+      {
+        "signal_id": "sig_ebc2391df92b",
+        "text": "Every time I upload a photo the app closes without any warning. Pixel 8, latest Android. anyone else?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000302"
+      },
+      {
+        "signal_id": "sig_ba5e872517f7",
+        "text": "Customer: app crashed twice while i was trying to complete checkout. lost my cart both times. #bug\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000303"
+      },
+      {
+        "signal_id": "sig_59e537eb8ff0",
+        "text": "Love the design and the app is usually smooth, but checkout has become unreliable this week. \ud83d\ude21",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000354"
+      },
+      {
+        "signal_id": "sig_97f14bc9fe45",
+        "text": "The app takes forever to open lately. Sometimes I just stare at the loading spinner and give up.!!!",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000365"
+      },
+      {
+        "signal_id": "sig_3335364aa62f",
+        "text": "Customer: App crashed twice while I was trying to complete checkout. Lost my cart both times. honestly\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000376"
+      },
+      {
+        "signal_id": "sig_4e503903cd27",
+        "text": "Love the design and the app is usually smooth, but checkout has become unreliable this week. after latest update",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000378"
+      },
+      {
+        "signal_id": "sig_e082ccfce9bd",
+        "text": "Agent: Hello, how can I help?\nCustomer: Too many steps to change my delivery address. The save button is hidden below the keyboard. \ud83d\ude21\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000382"
+      },
+      {
+        "signal_id": "sig_dd83bc260cf7",
+        "text": "Every time I upload a photo the app closes without any warning. Pixel 8, latest Android. since yesterday",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000405"
+      },
+      {
+        "signal_id": "sig_31514c716615",
+        "text": "App crashed twice while I was trying to complete checkout. Lost my cart both times. on wifi and 5g both",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000414"
+      },
+      {
+        "signal_id": "sig_2159123c6d7e",
+        "text": "Too many steps to change my delivery address. The save button is hidden below the keyboard. since yesterday",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000416"
+      },
+      {
+        "signal_id": "sig_7822e88df9d7",
+        "text": "Too many steps to change my delivery address. The save button is hidden below the keyboard. after latest update",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000429"
+      },
+      {
+        "signal_id": "sig_dd782858e015",
+        "text": "Agent: Hello, how can I help?\nCustomer: App crashed twice while I was trying to complete checkout. Lost my cart both times. after latest update\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000442"
+      },
+      {
+        "signal_id": "sig_8bd52a2c1c70",
+        "text": "the app takes forever to open lately sometimes i just stare at the loading spinner and give up!!!",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000447"
+      },
+      {
+        "signal_id": "sig_426391378b25",
+        "text": "Love the design and the app is usually smooth, but checkout has become unreliable this week.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000455"
+      },
+      {
+        "signal_id": "sig_fb6158cfa358",
+        "text": "Customer: Love the design and the app is usually smooth, but checkout has become unreliable this week. v2.8.1\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000471"
+      },
+      {
+        "signal_id": "sig_b8007ca909a7",
+        "text": "Customer: too many steps to change my delivery address. the save button is hidden below the keyboard. asap\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000481"
+      },
+      {
+        "signal_id": "sig_6d1d033b09da",
+        "text": "Every time I upload a photo the app closes without any warning. Pixel 8, latest Android. v2.8.1",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000483"
+      },
+      {
+        "signal_id": "sig_fd5d6aca6774",
+        "text": "Love the design and the app is usually smooth, but checkout has become unreliable this week. v2.8.1",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000484"
+      },
+      {
+        "signal_id": "sig_a473fce1fe15",
+        "text": "Customer: love the design and the app is usually smooth, but checkout has become unreliable this week. tried reinstalling already\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000492"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 55,
+    "contradicting_count": 0
+  },
+  "opp_f0fd19dcd271": {
+    "supporting": [
+      {
+        "signal_id": "sig_2c20f20811d4",
+        "text": "My saved items disappeared after reinstalling. Thought this was synced to my account. since yesterday",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000028"
+      },
+      {
+        "signal_id": "sig_628058cb192e",
+        "text": "Changes I make on web don't show up in the mobile app unless I log out and back in.!!!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000029"
+      },
+      {
+        "signal_id": "sig_d1562f5dfc84",
+        "text": "Agent: Hello, how can I help?\nCustomer: changes i make on web don't show up in the mobile app unless i log out and back in. this is not okay\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000045"
+      },
+      {
+        "signal_id": "sig_2b9f5a6982cd",
+        "text": "Changes I make on web don't show up in the mobile app unless I log out and back in. on wifi and 5g both",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000056"
+      },
+      {
+        "signal_id": "sig_86a8175ed8b3",
+        "text": "My saved items disappeared after reinstalling. Thought this was synced to my account.!!!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000090"
+      },
+      {
+        "signal_id": "sig_96123216c53e",
+        "text": "Changes I make on web don't show up in the mobile app unless I log out and back in. tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000095"
+      },
+      {
+        "signal_id": "sig_564421bd3caf",
+        "text": "Customer: changes i make on web don't show up in the mobile app unless i log out and back in. since yesterday\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000158"
+      },
+      {
+        "signal_id": "sig_8d19da4a1b2a",
+        "text": "My saved items disappeared after reinstalling. Thought this was synced to my account. anyone else?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000174"
+      },
+      {
+        "signal_id": "sig_d36e7bfdd4f7",
+        "text": "Changes I make on web don't show up in the mobile app unless I log out and back in. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000192"
+      },
+      {
+        "signal_id": "sig_bd35d2c50c0d",
+        "text": "My saved items disappeared after reinstalling Thought this was synced to my account",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000196"
+      },
+      {
+        "signal_id": "sig_7ee9a0abdad5",
+        "text": "changes i make on web don't show up in the mobile app unless i log out and back in.!!!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000213"
+      },
+      {
+        "signal_id": "sig_22bd6074256a",
+        "text": "My saved items disappeared after reinstalling. Thought this was synced to my account. on wifi and 5g both",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000230"
+      },
+      {
+        "signal_id": "sig_25a93e16f1fd",
+        "text": "Customer: My saved items disappeared after reinstalling Thought this was synced to my account honestly\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000267"
+      },
+      {
+        "signal_id": "sig_a85e636c5302",
+        "text": "My saved items disappeared after reinstalling. Thought this was synced to my account. tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000306"
+      },
+      {
+        "signal_id": "sig_220e49a2de08",
+        "text": "Agent: Hello, how can I help?\nCustomer: Changes I make on web don't show up in the mobile app unless I log out and back in. after latest update\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000324"
+      },
+      {
+        "signal_id": "sig_49e7074308fd",
+        "text": "Agent: Hello, how can I help?\nCustomer: Changes I make on web don't show up in the mobile app unless I log out and back in after latest update\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000327"
+      },
+      {
+        "signal_id": "sig_f9adef052b8d",
+        "text": "Changes I make on web don't show up in the mobile app unless I log out and back in. honestly",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000329"
+      },
+      {
+        "signal_id": "sig_ce3b39b9e81e",
+        "text": "Changes I make on web don't show up in the mobile app unless I log out and back in. after latest update",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000339"
+      },
+      {
+        "signal_id": "sig_9f4dcd4f9c63",
+        "text": "My saved items disappeared after reinstalling. Thought this was synced to my account. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000357"
+      },
+      {
+        "signal_id": "sig_ef6d6caed23d",
+        "text": "Changes I make on web don't show up in the mobile app unless I log out and back in.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000390"
+      },
+      {
+        "signal_id": "sig_64525d1001e7",
+        "text": "Changes I make on web don't show up in the mobile app unless I log out and back in. asap",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000419"
+      },
+      {
+        "signal_id": "sig_90e7c0331e9a",
+        "text": "Changes I make on web don't show up in the mobile app unless I log out and back in \ud83d\ude21",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000427"
+      },
+      {
+        "signal_id": "sig_f4fff0de7b58",
+        "text": "My saved items disappeared after reinstalling. Thought this was synced to my account. v2.8.1",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000441"
+      },
+      {
+        "signal_id": "sig_8b2e7f43fb9f",
+        "text": "My saved items disappeared after reinstalling. Thought this was synced to my account. \ud83d\ude4f",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000448"
+      },
+      {
+        "signal_id": "sig_dd14bea9171a",
+        "text": "Customer: Changes I make on web don't show up in the mobile app unless I log out and back in. since yesterday\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000459"
+      },
+      {
+        "signal_id": "sig_8833e662eba1",
+        "text": "Customer: changes i make on web don't show up in the mobile app unless i log out and back in. since yesterday\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000476"
+      },
+      {
+        "signal_id": "sig_390a6f4df696",
+        "text": "My saved items disappeared after reinstalling. Thought this was synced to my account. this is not okay",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000498"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 27,
+    "contradicting_count": 0
+  },
+  "opp_d980b8d1dd08": {
+    "supporting": [
+      {
+        "signal_id": "sig_b20d9af59091",
+        "text": "Search filters are great and helped me find exactly what I needed. anyone else?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000018"
+      },
+      {
+        "signal_id": "sig_83f7bf531993",
+        "text": "Search filters are great and helped me find exactly what I needed. v2.8.1",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000036"
+      },
+      {
+        "signal_id": "sig_ec3c9d0815cb",
+        "text": "Agent: Hello, how can I help?\nCustomer: Filters reset every time I open a product and go back. Makes comparison impossible. \ud83d\ude21\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000044"
+      },
+      {
+        "signal_id": "sig_5c1fb30631fe",
+        "text": "Agent: Hello, how can I help?\nCustomer: Search filters are great and helped me find exactly what I needed. this is not okay\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000057"
+      },
+      {
+        "signal_id": "sig_1931e032454b",
+        "text": "Search is basically useless. I typed the exact product name and got unrelated sponsored stuff first. \ud83d\ude21",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000070"
+      },
+      {
+        "signal_id": "sig_c12d647b8e49",
+        "text": "search is basically useless i typed the exact product name and got unrelated sponsored stuff first \ud83d\ude21",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000073"
+      },
+      {
+        "signal_id": "sig_3c6f2bffcee0",
+        "text": "Agent: Hello, how can I help?\nCustomer: Search filters are great and helped me find exactly what I needed. honestly\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000074"
+      },
+      {
+        "signal_id": "sig_7c9917e60aaf",
+        "text": "Agent: Hello, how can I help?\nCustomer: Search is basically useless I typed the exact product name and got unrelated sponsored stuff first on wifi and 5g both\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000093"
+      },
+      {
+        "signal_id": "sig_494769b2ad13",
+        "text": "filters reset every time i open a product and go back. makes comparison impossible. asap",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000102"
+      },
+      {
+        "signal_id": "sig_dac468fd743e",
+        "text": "Search filters are great and helped me find exactly what I needed. pls fix",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000104"
+      },
+      {
+        "signal_id": "sig_e808f4e07fe0",
+        "text": "Filters reset every time I open a product and go back. Makes comparison impossible. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000108"
+      },
+      {
+        "signal_id": "sig_5a4c1509e4f6",
+        "text": "Agent: Hello, how can I help?\nCustomer: Search is basically useless. I typed the exact product name and got unrelated sponsored stuff first. honestly\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000116"
+      },
+      {
+        "signal_id": "sig_ac7b2d091a97",
+        "text": "Search filters are great and helped me find exactly what I needed. asap",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000127"
+      },
+      {
+        "signal_id": "sig_df7327fba83c",
+        "text": "Search filters are great and helped me find exactly what I needed. on wifi and 5g both",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000171"
+      },
+      {
+        "signal_id": "sig_2f9c36930553",
+        "text": "Agent: Hello, how can I help?\nCustomer: Search filters are great and helped me find exactly what I needed.!!!\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000181"
+      },
+      {
+        "signal_id": "sig_dfec98ec689c",
+        "text": "Customer: Filters reset every time I open a product and go back. Makes comparison impossible.\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000198"
+      },
+      {
+        "signal_id": "sig_4aae99cc4eb5",
+        "text": "Search is basically useless. I typed the exact product name and got unrelated sponsored stuff first. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000204"
+      },
+      {
+        "signal_id": "sig_c177d8d1b454",
+        "text": "Search is basically useless. I typed the exact product name and got unrelated sponsored stuff first.!!!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000216"
+      },
+      {
+        "signal_id": "sig_26c8ec008434",
+        "text": "Search is basically useless. I typed the exact product name and got unrelated sponsored stuff first. \ud83d\ude4f",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000235"
+      },
+      {
+        "signal_id": "sig_f2764cd992ba",
+        "text": "Customer: Filters reset every time I open a product and go back. Makes comparison impossible.!!!\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000245"
+      },
+      {
+        "signal_id": "sig_b14cf5716602",
+        "text": "Customer: Search is basically useless. I typed the exact product name and got unrelated sponsored stuff first. #bug\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000278"
+      },
+      {
+        "signal_id": "sig_c99d624a932c",
+        "text": "Customer: Filters reset every time I open a product and go back. Makes comparison impossible. #bug\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000304"
+      },
+      {
+        "signal_id": "sig_f4d6a12bed8c",
+        "text": "Filters reset every time I open a product and go back Makes comparison impossible this is not okay",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000328"
+      },
+      {
+        "signal_id": "sig_52b42f4811a5",
+        "text": "Search is basically useless. I typed the exact product name and got unrelated sponsored stuff first. tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000374"
+      },
+      {
+        "signal_id": "sig_3d3089d76c63",
+        "text": "Filters reset every time I open a product and go back. Makes comparison impossible. after latest update",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000379"
+      },
+      {
+        "signal_id": "sig_1225aa7b0ac1",
+        "text": "Search is basically useless. I typed the exact product name and got unrelated sponsored stuff first. asap",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000398"
+      },
+      {
+        "signal_id": "sig_a15f96751a13",
+        "text": "Filters reset every time I open a product and go back. Makes comparison impossible. \ud83d\ude4f",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000399"
+      },
+      {
+        "signal_id": "sig_b6ae43a2da7d",
+        "text": "search is basically useless. i typed the exact product name and got unrelated sponsored stuff first. pls fix",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000423"
+      },
+      {
+        "signal_id": "sig_e928809e4cee",
+        "text": "search filters are great and helped me find exactly what i needed. pls fix",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000426"
+      },
+      {
+        "signal_id": "sig_87445d63638c",
+        "text": "Search is basically useless. I typed the exact product name and got unrelated sponsored stuff first. honestly",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000432"
+      },
+      {
+        "signal_id": "sig_320b7fada7f4",
+        "text": "Search is basically useless. I typed the exact product name and got unrelated sponsored stuff first.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000458"
+      },
+      {
+        "signal_id": "sig_9f80ed06c1b7",
+        "text": "Search filters are great and helped me find exactly what I needed. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000472"
+      },
+      {
+        "signal_id": "sig_5fd2ed406684",
+        "text": "Customer: Search filters are great and helped me find exactly what I needed. this is not okay\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000479"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 33,
+    "contradicting_count": 0
+  },
+  "opp_f12e441dc521": {
+    "supporting": [
+      {
+        "signal_id": "sig_409b6901f75c",
+        "text": "Agent: Hello, how can I help?\nCustomer: Screen reader labels are missing on most checkout buttons. this is not okay\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000004"
+      },
+      {
+        "signal_id": "sig_23864b8a1190",
+        "text": "Customer: Text is too small and doesn't respect my phone's font size setting. this is not okay\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000059"
+      },
+      {
+        "signal_id": "sig_20302a054a5b",
+        "text": "screen reader labels are missing on most checkout buttons.!!!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000085"
+      },
+      {
+        "signal_id": "sig_96514f8b9f55",
+        "text": "Agent: Hello, how can I help?\nCustomer: Screen reader labels are missing on most checkout buttons. #bug\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000101"
+      },
+      {
+        "signal_id": "sig_3175f1fb829c",
+        "text": "Screen reader labels are missing on most checkout buttons.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000144"
+      },
+      {
+        "signal_id": "sig_a2ea5b3b4aff",
+        "text": "Screen reader labels are missing on most checkout buttons. on wifi and 5g both",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000154"
+      },
+      {
+        "signal_id": "sig_df414840361f",
+        "text": "Text is too small and doesn't respect my phone's font size setting. on wifi and 5g both",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000195"
+      },
+      {
+        "signal_id": "sig_07bd0c3f6a4a",
+        "text": "Screen reader labels are missing on most checkout buttons. asap",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000219"
+      },
+      {
+        "signal_id": "sig_171a831d50ad",
+        "text": "Screen reader labels are missing on most checkout buttons. this is not okay",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000228"
+      },
+      {
+        "signal_id": "sig_7e2184b8768b",
+        "text": "Screen reader labels are missing on most checkout buttons. pls fix",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000236"
+      },
+      {
+        "signal_id": "sig_fdfe75ce720f",
+        "text": "Customer: Text is too small and doesn't respect my phone's font size setting. pls fix\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000251"
+      },
+      {
+        "signal_id": "sig_547764d7cfb4",
+        "text": "Agent: Hello, how can I help?\nCustomer: screen reader labels are missing on most checkout buttons. since yesterday\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000265"
+      },
+      {
+        "signal_id": "sig_d41b4d53c657",
+        "text": "Agent: Hello, how can I help?\nCustomer: text is too small and doesn't respect my phone's font size setting. after latest update\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000270"
+      },
+      {
+        "signal_id": "sig_70d678c3ec51",
+        "text": "Screen reader labels are missing on most checkout buttons. tried reinstalling already",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000275"
+      },
+      {
+        "signal_id": "sig_9118dc29c359",
+        "text": "screen reader labels are missing on most checkout buttons. pls fix",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000279"
+      },
+      {
+        "signal_id": "sig_3905bdc77601",
+        "text": "Customer: Screen reader labels are missing on most checkout buttons. this is not okay\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000284"
+      },
+      {
+        "signal_id": "sig_da2d5923d404",
+        "text": "screen reader labels are missing on most checkout buttons.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000295"
+      },
+      {
+        "signal_id": "sig_98ee41eb9af5",
+        "text": "screen reader labels are missing on most checkout buttons. \ud83d\ude4f",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000305"
+      },
+      {
+        "signal_id": "sig_cd946eba6d85",
+        "text": "Text is too small and doesn't respect my phone's font size setting. this is not okay",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000317"
+      },
+      {
+        "signal_id": "sig_d9f20f88ac92",
+        "text": "Customer: Screen reader labels are missing on most checkout buttons. on wifi and 5g both\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000321"
+      },
+      {
+        "signal_id": "sig_4d757d7de507",
+        "text": "Screen reader labels are missing on most checkout buttons. \ud83d\ude21",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000350"
+      },
+      {
+        "signal_id": "sig_148b9836b019",
+        "text": "Text is too small and doesn't respect my phone's font size setting. after latest update",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000359"
+      },
+      {
+        "signal_id": "sig_a1f773d54970",
+        "text": "Screen reader labels are missing on most checkout buttons since yesterday",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000360"
+      },
+      {
+        "signal_id": "sig_6ff43b0a113a",
+        "text": "text is too small and doesn't respect my phone's font size setting. v2.8.1",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000422"
+      },
+      {
+        "signal_id": "sig_2d122f4dd79d",
+        "text": "Screen reader labels are missing on most checkout buttons. honestly",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000431"
+      },
+      {
+        "signal_id": "sig_20ae766dbdbb",
+        "text": "Text is too small and doesn't respect my phone's font size setting. anyone else?",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000445"
+      },
+      {
+        "signal_id": "sig_3e622d3c97ee",
+        "text": "Customer: Screen reader labels are missing on most checkout buttons.!!!\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000464"
+      },
+      {
+        "signal_id": "sig_a3b2dda560bf",
+        "text": "Screen reader labels are missing on most checkout buttons. v2.8.1",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000488"
+      },
+      {
+        "signal_id": "sig_098fc3ef7073",
+        "text": "Text is too small and doesn't respect my phone's font size setting. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000497"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 29,
+    "contradicting_count": 0
+  },
+  "opp_25029a7f1e70": {
+    "supporting": [
+      {
+        "signal_id": "sig_6c75af703276",
+        "text": "Customer: Fees are shown only at the last step. Final price is much higher than what was shown initially. #bug\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000015"
+      },
+      {
+        "signal_id": "sig_cce025b145a6",
+        "text": "I can't find where to download invoices anymore. Why move basic features after every redesign? since yesterday",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000024"
+      },
+      {
+        "signal_id": "sig_ed461d8a3766",
+        "text": "Customer: The new service charge makes small orders not worth it anymore. pls fix\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000040"
+      },
+      {
+        "signal_id": "sig_79530204995c",
+        "text": "Fees are shown only at the last step. Final price is much higher than what was shown initially. on wifi and 5g both",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000042"
+      },
+      {
+        "signal_id": "sig_e96eb9eae3cc",
+        "text": "Fees are shown only at the last step. Final price is much higher than what was shown initially. anyone else?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000046"
+      },
+      {
+        "signal_id": "sig_0bc0328aa8d4",
+        "text": "Customer: Fees are shown only at the last step. Final price is much higher than what was shown initially. v2.8.1\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000047"
+      },
+      {
+        "signal_id": "sig_04407be07005",
+        "text": "Agent: Hello, how can I help?\nCustomer: I can't find where to download invoices anymore. Why move basic features after every redesign? pls fix\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000062"
+      },
+      {
+        "signal_id": "sig_29df00afcda1",
+        "text": "Fees are shown only at the last step. Final price is much higher than what was shown initially. pls fix",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000068"
+      },
+      {
+        "signal_id": "sig_a07038837a4b",
+        "text": "The new service charge makes small orders not worth it anymore. tried reinstalling already",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000103"
+      },
+      {
+        "signal_id": "sig_85680b4e0219",
+        "text": "i can't find where to download invoices anymore. why move basic features after every redesign? anyone else?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000114"
+      },
+      {
+        "signal_id": "sig_211a8958f4e5",
+        "text": "Agent: Hello, how can I help?\nCustomer: I can't find where to download invoices anymore. Why move basic features after every redesign?!!!\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000126"
+      },
+      {
+        "signal_id": "sig_1567bec0d557",
+        "text": "The new service charge makes small orders not worth it anymore.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000131"
+      },
+      {
+        "signal_id": "sig_0b3560c837f4",
+        "text": "I can't find where to download invoices anymore. Why move basic features after every redesign? \ud83d\ude21",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000141"
+      },
+      {
+        "signal_id": "sig_552ccceabe61",
+        "text": "Fees are shown only at the last step. Final price is much higher than what was shown initially. v2.8.1",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000146"
+      },
+      {
+        "signal_id": "sig_dc125e520e6a",
+        "text": "Fees are shown only at the last step. Final price is much higher than what was shown initially. this is not okay",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000152"
+      },
+      {
+        "signal_id": "sig_575a9208f964",
+        "text": "The new service charge makes small orders not worth it anymore. after latest update",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000159"
+      },
+      {
+        "signal_id": "sig_33ca35da8dc5",
+        "text": "Agent: Hello, how can I help?\nCustomer: The new service charge makes small orders not worth it anymore since yesterday\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000183"
+      },
+      {
+        "signal_id": "sig_e2244833f027",
+        "text": "Fees are shown only at the last step. Final price is much higher than what was shown initially. tried reinstalling already",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000227"
+      },
+      {
+        "signal_id": "sig_2a1a389116f1",
+        "text": "The new service charge makes small orders not worth it anymore.!!!",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000234"
+      },
+      {
+        "signal_id": "sig_3778c6901356",
+        "text": "I can't find where to download invoices anymore. Why move basic features after every redesign? after latest update",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000237"
+      },
+      {
+        "signal_id": "sig_a07bc6d79223",
+        "text": "Fees are shown only at the last step Final price is much higher than what was shown initially v281",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000238"
+      },
+      {
+        "signal_id": "sig_40d53c7cc236",
+        "text": "Agent: Hello, how can I help?\nCustomer: Fees are shown only at the last step. Final price is much higher than what was shown initially. v2.8.1\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000252"
+      },
+      {
+        "signal_id": "sig_119ddcfc0690",
+        "text": "The new service charge makes small orders not worth it anymore. v2.8.1",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000287"
+      },
+      {
+        "signal_id": "sig_72878611c28f",
+        "text": "The new service charge makes small orders not worth it anymore. on wifi and 5g both",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000291"
+      },
+      {
+        "signal_id": "sig_1127eb1793f2",
+        "text": "Customer: the new service charge makes small orders not worth it anymore!!!\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000292"
+      },
+      {
+        "signal_id": "sig_5c04e077e988",
+        "text": "Customer: fees are shown only at the last step. final price is much higher than what was shown initially. #bug\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000298"
+      },
+      {
+        "signal_id": "sig_ddb90bb92210",
+        "text": "The new service charge makes small orders not worth it anymore. \ud83d\ude21",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000312"
+      },
+      {
+        "signal_id": "sig_a45ed04ce463",
+        "text": "i can't find where to download invoices anymore. why move basic features after every redesign?",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000313"
+      },
+      {
+        "signal_id": "sig_75b4f0dfe842",
+        "text": "Agent: Hello, how can I help?\nCustomer: Fees are shown only at the last step. Final price is much higher than what was shown initially. anyone else?\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000318"
+      },
+      {
+        "signal_id": "sig_fa50a0b74c45",
+        "text": "Agent: Hello, how can I help?\nCustomer: The new service charge makes small orders not worth it anymore. asap\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000322"
+      },
+      {
+        "signal_id": "sig_e79c8247b3a4",
+        "text": "I can't find where to download invoices anymore. Why move basic features after every redesign? #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000346"
+      },
+      {
+        "signal_id": "sig_0342837e3421",
+        "text": "Customer: The new service charge makes small orders not worth it anymore. since yesterday\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000362"
+      },
+      {
+        "signal_id": "sig_bdc93adea9b3",
+        "text": "Customer: i can't find where to download invoices anymore. why move basic features after every redesign? pls fix\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000369"
+      },
+      {
+        "signal_id": "sig_36d96e696bc9",
+        "text": "Fees are shown only at the last step. Final price is much higher than what was shown initially. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000389"
+      },
+      {
+        "signal_id": "sig_1b1ec42d9f5d",
+        "text": "Fees are shown only at the last step. Final price is much higher than what was shown initially.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000403"
+      },
+      {
+        "signal_id": "sig_64cba84a0d39",
+        "text": "Customer: I can't find where to download invoices anymore. Why move basic features after every redesign?\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000404"
+      },
+      {
+        "signal_id": "sig_2e1c37a4b41a",
+        "text": "i can't find where to download invoices anymore. why move basic features after every redesign? asap",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000415"
+      },
+      {
+        "signal_id": "sig_835b3920580d",
+        "text": "Customer: The new service charge makes small orders not worth it anymore. \ud83d\ude21\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000480"
+      },
+      {
+        "signal_id": "sig_970879f345c5",
+        "text": "I can't find where to download invoices anymore. Why move basic features after every redesign? honestly",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000493"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 39,
+    "contradicting_count": 0
+  },
+  "opp_3700a14d4dc1": {
+    "supporting": [
+      {
+        "signal_id": "sig_d00ce9ac968e",
+        "text": "Driver marked delivered but nothing was at my door. Can't find a quick way to report it. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000006"
+      },
+      {
+        "signal_id": "sig_edf9d9875a5c",
+        "text": "Order said 20 minutes and arrived after 75. Tracking map didn't move for almost an hour. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000037"
+      },
+      {
+        "signal_id": "sig_4ca124737784",
+        "text": "Order said 20 minutes and arrived after 75. Tracking map didn't move for almost an hour. \ud83d\ude4f",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000058"
+      },
+      {
+        "signal_id": "sig_7de5efd386ec",
+        "text": "Really smooth experience today. Checkout was fast and tracking updates were accurate. #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000071"
+      },
+      {
+        "signal_id": "sig_f4f03027fe7c",
+        "text": "Customer: Order said 20 minutes and arrived after 75 Tracking map didn't move for almost an hour \ud83d\ude21\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000078"
+      },
+      {
+        "signal_id": "sig_943d070e34f5",
+        "text": "Order said 20 minutes and arrived after 75 Tracking map didn't move for almost an hour tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000081"
+      },
+      {
+        "signal_id": "sig_fae75fd591a9",
+        "text": "Customer: Really smooth experience today. Checkout was fast and tracking updates were accurate. #bug\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000083"
+      },
+      {
+        "signal_id": "sig_962f6073a8f7",
+        "text": "Driver marked delivered but nothing was at my door. Can't find a quick way to report it. tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000120"
+      },
+      {
+        "signal_id": "sig_95ad675a6708",
+        "text": "Really smooth experience today. Checkout was fast and tracking updates were accurate. honestly",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000138"
+      },
+      {
+        "signal_id": "sig_4255e44dc0f2",
+        "text": "Customer: Driver marked delivered but nothing was at my door. Can't find a quick way to report it.\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000145"
+      },
+      {
+        "signal_id": "sig_ed55032ddbdb",
+        "text": "Agent: Hello, how can I help?\nCustomer: order said 20 minutes and arrived after 75. tracking map didn't move for almost an hour. asap\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000153"
+      },
+      {
+        "signal_id": "sig_27d6208a7278",
+        "text": "Order said 20 minutes and arrived after 75. Tracking map didn't move for almost an hour. after latest update",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000168"
+      },
+      {
+        "signal_id": "sig_b52e7fba3cd3",
+        "text": "Agent: Hello, how can I help?\nCustomer: really smooth experience today. checkout was fast and tracking updates were accurate. anyone else?\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000173"
+      },
+      {
+        "signal_id": "sig_c0ab6ecaed20",
+        "text": "Customer: Really smooth experience today. Checkout was fast and tracking updates were accurate. this is not okay\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000220"
+      },
+      {
+        "signal_id": "sig_ab3e029f6939",
+        "text": "Customer: Order said 20 minutes and arrived after 75. Tracking map didn't move for almost an hour. anyone else?\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000225"
+      },
+      {
+        "signal_id": "sig_40f385576d51",
+        "text": "Driver marked delivered but nothing was at my door. Can't find a quick way to report it. \ud83d\ude4f",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000226"
+      },
+      {
+        "signal_id": "sig_67dfb1d105c5",
+        "text": "Really smooth experience today. Checkout was fast and tracking updates were accurate. after latest update",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000255"
+      },
+      {
+        "signal_id": "sig_1a78a619892b",
+        "text": "Really smooth experience today. Checkout was fast and tracking updates were accurate. \ud83d\ude21",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000266"
+      },
+      {
+        "signal_id": "sig_54a2fd555cb4",
+        "text": "Customer: Really smooth experience today Checkout was fast and tracking updates were accurate #bug\nBot: Here is an article that may help.\nCustomer: no this does not answer my question, connect me to a person",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000274"
+      },
+      {
+        "signal_id": "sig_3551eaa1550e",
+        "text": "Agent: Hello, how can I help?\nCustomer: order said 20 minutes and arrived after 75. tracking map didn't move for almost an hour. this is not okay\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000281"
+      },
+      {
+        "signal_id": "sig_e763ee99be71",
+        "text": "Agent: Hello, how can I help?\nCustomer: really smooth experience today. checkout was fast and tracking updates were accurate. pls fix\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000297"
+      },
+      {
+        "signal_id": "sig_ce5d4c2bb951",
+        "text": "Really smooth experience today. Checkout was fast and tracking updates were accurate. \ud83d\ude4f",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000325"
+      },
+      {
+        "signal_id": "sig_47646cd3cd61",
+        "text": "Really smooth experience today. Checkout was fast and tracking updates were accurate. since yesterday",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000330"
+      },
+      {
+        "signal_id": "sig_393f16247320",
+        "text": "Driver marked delivered but nothing was at my door. Can't find a quick way to report it.!!!",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000331"
+      },
+      {
+        "signal_id": "sig_b241ca9e1a06",
+        "text": "Order said 20 minutes and arrived after 75. Tracking map didn't move for almost an hour. tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000343"
+      },
+      {
+        "signal_id": "sig_832819a4c9fa",
+        "text": "Order said 20 minutes and arrived after 75 Tracking map didn't move for almost an hour this is not okay",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000347"
+      },
+      {
+        "signal_id": "sig_f212f4eae251",
+        "text": "Customer: Really smooth experience today Checkout was fast and tracking updates were accurate on wifi and 5g both\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000371"
+      },
+      {
+        "signal_id": "sig_ae6f4b9853f2",
+        "text": "Really smooth experience today Checkout was fast and tracking updates were accurate #bug",
+        "similarity_score": 0.7,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000372"
+      },
+      {
+        "signal_id": "sig_4ca05f1a5a32",
+        "text": "Agent: Hello, how can I help?\nCustomer: Really smooth experience today. Checkout was fast and tracking updates were accurate. asap\nAgent: Let me check that for you.\nCustomer: ok but I've been waiting since morning",
+        "similarity_score": 0.8,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000406"
+      },
+      {
+        "signal_id": "sig_01076709c19a",
+        "text": "Driver marked delivered but nothing was at my door. Can't find a quick way to report it. since yesterday",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000417"
+      },
+      {
+        "signal_id": "sig_c022379af400",
+        "text": "Really smooth experience today. Checkout was fast and tracking updates were accurate.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000434"
+      },
+      {
+        "signal_id": "sig_56dd44843674",
+        "text": "order said 20 minutes and arrived after 75. tracking map didn't move for almost an hour. asap",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000438"
+      },
+      {
+        "signal_id": "sig_6265e1d9ee2b",
+        "text": "Really smooth experience today. Checkout was fast and tracking updates were accurate. pls fix",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000450"
+      },
+      {
+        "signal_id": "sig_27b69a0483ab",
+        "text": "Driver marked delivered but nothing was at my door. Can't find a quick way to report it. asap",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000485"
+      },
+      {
+        "signal_id": "sig_1d0f7cfebe23",
+        "text": "Really smooth experience today. Checkout was fast and tracking updates were accurate. tried reinstalling already",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000490"
+      },
+      {
+        "signal_id": "sig_af1056e815b6",
+        "text": "Customer: Order said 20 minutes and arrived after 75 Tracking map didn't move for almost an hour on wifi and 5g both\nAgent: Thanks for contacting support. Can you share more details?\nCustomer: I already explained this in the previous ticket.",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000496"
+      },
+      {
+        "signal_id": "sig_86c91f0fdb1f",
+        "text": "Order said 20 minutes and arrived after 75 Tracking map didn't move for almost an hour v281",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000500"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 37,
+    "contradicting_count": 0
+  }
+}

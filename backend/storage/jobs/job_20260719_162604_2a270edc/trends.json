@@ -1,0 +1,192 @@
+{
+  "available": true,
+  "trends": {
+    "0": {
+      "slope": -0.5714,
+      "direction": "declining",
+      "data_points": 7,
+      "monthly_counts": [
+        7.0,
+        6.0,
+        5.0,
+        4.0,
+        10.0,
+        3.0,
+        2.0
+      ]
+    },
+    "1": {
+      "slope": 0.1429,
+      "direction": "growing",
+      "data_points": 7,
+      "monthly_counts": [
+        2.0,
+        2.0,
+        5.0,
+        3.0,
+        6.0,
+        5.0,
+        1.0
+      ]
+    },
+    "2": {
+      "slope": -0.4286,
+      "direction": "declining",
+      "data_points": 7,
+      "monthly_counts": [
+        7.0,
+        4.0,
+        6.0,
+        8.0,
+        7.0,
+        5.0,
+        2.0
+      ]
+    },
+    "3": {
+      "slope": -0.6429,
+      "direction": "declining",
+      "data_points": 7,
+      "monthly_counts": [
+        8.0,
+        6.0,
+        8.0,
+        17.0,
+        7.0,
+        8.0,
+        1.0
+      ]
+    },
+    "4": {
+      "slope": -0.4286,
+      "direction": "declining",
+      "data_points": 7,
+      "monthly_counts": [
+        4.0,
+        7.0,
+        2.0,
+        7.0,
+        3.0,
+        5.0,
+        1.0
+      ]
+    },
+    "5": {
+      "slope": -0.6429,
+      "direction": "declining",
+      "data_points": 7,
+      "monthly_counts": [
+        8.0,
+        6.0,
+        3.0,
+        5.0,
+        3.0,
+        6.0,
+        2.0
+      ]
+    },
+    "6": {
+      "slope": 0.1143,
+      "direction": "growing",
+      "data_points": 6,
+      "monthly_counts": [
+        5.0,
+        2.0,
+        5.0,
+        2.0,
+        6.0,
+        4.0
+      ]
+    },
+    "7": {
+      "slope": 0.1143,
+      "direction": "growing",
+      "data_points": 6,
+      "monthly_counts": [
+        6.0,
+        5.0,
+        4.0,
+        2.0,
+        2.0,
+        9.0
+      ]
+    },
+    "8": {
+      "slope": 0.4643,
+      "direction": "growing",
+      "data_points": 7,
+      "monthly_counts": [
+        1.0,
+        3.0,
+        1.0,
+        4.0,
+        4.0,
+        8.0,
+        1.0
+      ]
+    },
+    "9": {
+      "slope": 0.3,
+      "direction": "growing",
+      "data_points": 4,
+      "monthly_counts": [
+        4.0,
+        3.0,
+        3.0,
+        5.0
+      ]
+    },
+    "10": {
+      "slope": -0.0857,
+      "direction": "stable",
+      "data_points": 6,
+      "monthly_counts": [
+        4.0,
+        4.0,
+        7.0,
+        5.0,
+        2.0,
+        5.0
+      ]
+    },
+    "11": {
+      "slope": 0.9,
+      "direction": "growing",
+      "data_points": 5,
+      "monthly_counts": [
+        2.0,
+        1.0,
+        2.0,
+        6.0,
+        4.0
+      ]
+    },
+    "12": {
+      "slope": -0.75,
+      "direction": "declining",
+      "data_points": 7,
+      "monthly_counts": [
+        9.0,
+        9.0,
+        11.0,
+        9.0,
+        8.0,
+        12.0,
+        1.0
+      ]
+    },
+    "13": {
+      "slope": 0.3429,
+      "direction": "growing",
+      "data_points": 6,
+      "monthly_counts": [
+        5.0,
+        1.0,
+        5.0,
+        3.0,
+        4.0,
+        6.0
+      ]
+    }
+  }
+}

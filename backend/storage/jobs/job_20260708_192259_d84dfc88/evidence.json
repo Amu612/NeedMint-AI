@@ -1,0 +1,86 @@
+{
+  "opp_c0633a133e2b": {
+    "supporting": [
+      {
+        "signal_id": "sig_f29cadc82c80",
+        "text": "Accessibility",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000004"
+      },
+      {
+        "signal_id": "sig_ce9585e48f2f",
+        "text": "Positive/Mixed",
+        "similarity_score": 0.9,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000007"
+      },
+      {
+        "signal_id": "sig_10809ab8acf3",
+        "text": "Performance",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000019"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 3,
+    "contradicting_count": 0
+  },
+  "opp_667d01f1d525": {
+    "supporting": [
+      {
+        "signal_id": "sig_432b11a78af1",
+        "text": "UX/Navigation",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000014"
+      },
+      {
+        "signal_id": "sig_eb55f6051136",
+        "text": "Login/Auth",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000041"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 2,
+    "contradicting_count": 0
+  },
+  "opp_0708fa4ff558": {
+    "supporting": [
+      {
+        "signal_id": "sig_6f9df0187f8a",
+        "text": "Customer Support",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000002"
+      },
+      {
+        "signal_id": "sig_c4341be56eeb",
+        "text": "Subscription",
+        "similarity_score": 0.6,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000009"
+      },
+      {
+        "signal_id": "sig_ffc8c18d4fe9",
+        "text": "Notifications",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000017"
+      },
+      {
+        "signal_id": "sig_6a2ba70c73ee",
+        "text": "Feature Request",
+        "similarity_score": 0.5,
+        "evidence_type": "supporting",
+        "source_row_id": "row_000033"
+      }
+    ],
+    "contradicting": [],
+    "supporting_count": 4,
+    "contradicting_count": 0
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "opp_c0633a133e2b": {
+    "pain_miner": {
+      "agent_name": "pain_miner",
+      "verdict": "identified",
+      "confidence": 0.8,
+      "reasoning": "The pain_miner evaluated 3 user signals related to performance, accessibility, positive, mixed. The dominant type of user pain is categorized as 'unknown'. Users repeatedly complain about issues matching these keywords.",
+      "findings": {
+        "core_unresolved_problem": "Recurring challenges in area: performance, accessibility, positive, mixed",
+        "dominant_pain_category": "unknown",
+        "pain_distribution": {
+          "unknown": 3
+        },
+        "sample_user_problems": [
+          "Performance",
+          "Accessibility"
+        ]
+      },
+      "limitations": [
+        "Based purely on statistical heuristics of text patterns."
+      ]
+    },
+    "demand": {
+      "agent_name": "demand",
+      "verdict": "weak_demand",
+      "confidence": 0.85,
+      "reasoning": "The demand agent calculated a Demand Score of 3/10. Frequency ratio is 33.3%, average urgency is 0.20, willingness-to-pay signal is 0.07, and the category trend is 'stable'.",
+      "findings": {
+        "demand_score": 3,
+        "frequency_ratio": 0.333,
+        "average_urgency": 0.2,
+        "average_willingness_to_pay": 0.07,
+        "trend_direction": "stable",
+        "evidence_count": 3
+      },
+      "limitations": [
+        "Uses a fixed heuristic mapping of parsed fields."
+      ]
+    },
+    "competition": {
+      "agent_name": "competition",
+      "verdict": "moderate_competition",
+      "confidence": 0.7,
+      "reasoning": "The competition agent parsed 3 complaints, finding 1 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 33.3%, representing 'moderate_competition'.",
+      "findings": {
+        "competitor_evidence_ratio": 0.333,
+        "alternatives_count": 1,
+        "sample_alternatives_mentions": [
+          "Positive/Mixed..."
+        ]
+      },
+      "limitations": [
+        "Competition analysis is based strictly on internal dataset mentions.",
+        "No external active web crawling/market research was performed."
+      ]
+    },
+    "contradiction": {
+      "agent_name": "contradiction",
+      "verdict": "caution",
+      "confidence": 0.8,
+      "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.20, solution ratio is 0.0%, duplicate content rate is 0.0%, sample size is 3.",
+      "findings": {
+        "risk_factors_identified": [
+          "Low average urgency (0.20) - problem might be a mild inconvenience.",
+          "Small evidence base (3 signals) - high probability of sampling bias."
+        ],
+        "risk_severity": "caution",
+        "average_urgency": 0.2,
+        "solution_saturation_ratio": 0.0,
+        "duplicate_text_ratio": 0.0,
+        "evidence_count": 3
+      },
+      "limitations": [
+        "Evaluates constraints deterministically based on standard dataset benchmarks."
+      ]
+    },
+    "market": {
+      "agent_name": "market",
+      "verdict": "segment_identified",
+      "confidence": 0.6,
+      "reasoning": "Proposing first customer segment based on inference evidence. Dataset contains 0 explicit role descriptors out of 3 entries.",
+      "findings": {
+        "first_customer_segment": "Consumers/professionals dealing with: performance, accessibility, positive",
+        "segment_basis": "inference",
+        "explicit_roles_found": [],
+        "target_audience_profile": "Users facing immediate challenges with performance, accessibility, positive."
+      },
+      "limitations": [
+        "Market sizing and profile are inferred from feedback text, not verified from external directories."
+      ]
+    },
+    "mvp": {
+      "agent_name": "mvp",
+      "verdict": "mvp_proposed",
+      "confidence": 0.6,
+      "reasoning": "Proposing standard lean startup MVP template tailored to keywords: performance, accessibility, positive.",
+      "findings": {
+        "smallest_testable_mvp": "A simple web tool or landing page targeting performance, accessibility, positive problems, featuring a manual backend workflow.",
+        "validation_experiment": "Launch landing page ads targeting keywords related to performance, accessibility, positive and collect email signups.",
+        "success_metrics": [
+          "Landing page signup conversion rate > 5%",
+          "At least 50 emails collected from qualified prospects in 2 weeks",
+          "Minimum 5 scheduled follow-up user interviews"
+        ]
+      },
+      "limitations": [
+        "Heuristic proposals based on keywords; requires human product manager review."
+      ]
+    },
+    "evidence_judge": {
+      "agent_name": "evidence_judge",
+      "verdict": "INVESTIGATE",
+      "confidence": 0.8,
+      "reasoning": "The opportunity is marginal (score: 47.2/100). The evidence is mixed and requires manual validation or additional data collection.",
+      "findings": {
+        "final_verdict": "INVESTIGATE",
+        "score_evaluated": 47.23,
+        "contradiction_status": "caution",
+        "demand_strength": "weak_demand",
+        "competition_status": "moderate_competition"
+      },
+      "limitations": [
+        "Combines input metrics via basic logical thresholds."
+      ]
+    }
+  },
+  "opp_667d01f1d525": {
+    "pain_miner": {
+      "agent_name": "pain_miner",
+      "verdict": "identified",
+      "confidence": 0.8,
+      "reasoning": "The user feedback records mention UX/Navigation and Login/Auth, which are critical components of user experience, suggesting that users are struggling with these aspects.",
+      "findings": {
+        "dominant_pain_category": "frustration",
+        "user_pain_impact": "Users are likely feeling frustrated due to the difficulties in navigating the platform and logging in, which may lead to a negative overall experience."
+      },
+      "limitations": [
+        "LLM generation; validation of factual claims is recommended."
+      ]
+    },
+    "demand": {
+      "agent_name": "demand",
+      "verdict": "weak_demand",
+      "confidence": 0.85,
+      "reasoning": "The demand agent calculated a Demand Score of 3/10. Frequency ratio is 22.2%, average urgency is 0.30, willingness-to-pay signal is 0.10, and the category trend is 'stable'.",
+      "findings": {
+        "demand_score": 3,
+        "frequency_ratio": 0.222,
+        "average_urgency": 0.3,
+        "average_willingness_to_pay": 0.1,
+        "trend_direction": "stable",
+        "evidence_count": 2
+      },
+      "limitations": [
+        "Uses a fixed heuristic mapping of parsed fields."
+      ]
+    },
+    "competition": {
+      "agent_name": "competition",
+      "verdict": "low_competition",
+      "confidence": 0.7,
+      "reasoning": "The competition agent parsed 2 complaints, finding 0 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 0.0%, representing 'low_competition'.",
+      "findings": {
+        "competitor_evidence_ratio": 0.0,
+        "alternatives_count": 0,
+        "sample_alternatives_mentions": []
+      },
+      "limitations": [
+        "Competition analysis is based strictly on internal dataset mentions.",
+        "No external active web crawling/market research was performed."
+      ]
+    },
+    "contradiction": {
+      "agent_name": "contradiction",
+      "verdict": "caution",
+      "confidence": 0.8,
+      "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.30, solution ratio is 0.0%, duplicate content rate is 0.0%, sample size is 2.",
+      "findings": {
+        "risk_factors_identified": [
+          "Low average urgency (0.30) - problem might be a mild inconvenience.",
+          "Small evidence base (2 signals) - high probability of sampling bias."
+        ],
+        "risk_severity": "caution",
+        "average_urgency": 0.3,
+        "solution_saturation_ratio": 0.0,
+        "duplicate_text_ratio": 0.0,
+        "evidence_count": 2
+      },
+      "limitations": [
+        "Evaluates constraints deterministically based on standard dataset benchmarks."
+      ]
+    },
+    "market": {
+      "agent_name": "market",
+      "verdict": "segment_identified",
+      "confidence": 0.6,
+      "reasoning": "Proposing first customer segment based on inference evidence. Dataset contains 0 explicit role descriptors out of 2 entries.",
+      "findings": {
+        "first_customer_segment": "Consumers/professionals dealing with: navigation, login, auth",
+        "segment_basis": "inference",
+        "explicit_roles_found": [],
+        "target_audience_profile": "Users facing immediate challenges with navigation, login, auth."
+      },
+      "limitations": [
+        "Market sizing and profile are inferred from feedback text, not verified from external directories."
+      ]
+    },
+    "mvp": {
+      "agent_name": "mvp",
+      "verdict": "mvp_proposed",
+      "confidence": 0.6,
+      "reasoning": "Proposing standard lean startup MVP template tailored to keywords: navigation, login, auth.",
+      "findings": {
+        "smallest_testable_mvp": "A simple web tool or landing page targeting navigation, login, auth problems, featuring a manual backend workflow.",
+        "validation_experiment": "Launch landing page ads targeting keywords related to navigation, login, auth and collect email signups.",
+        "success_metrics": [
+          "Landing page signup conversion rate > 5%",
+          "At least 50 emails collected from qualified prospects in 2 weeks",
+          "Minimum 5 scheduled follow-up user interviews"
+        ]
+      },
+      "limitations": [
+        "Heuristic proposals based on keywords; requires human product manager review."
+      ]
+    },
+    "evidence_judge": {
+      "agent_name": "evidence_judge",
+      "verdict": "INVESTIGATE",
+      "confidence": 0.8,
+      "reasoning": "The opportunity is marginal (score: 45.9/100). The evidence is mixed and requires manual validation or additional data collection.",
+      "findings": {
+        "final_verdict": "INVESTIGATE",
+        "score_evaluated": 45.9,
+        "contradiction_status": "caution",
+        "demand_strength": "weak_demand",
+        "competition_status": "low_competition"
+      },
+      "limitations": [
+        "Combines input metrics via basic logical thresholds."
+      ]
+    }
+  },
+  "opp_0708fa4ff558": {
+    "pain_miner": {
+      "agent_name": "pain_miner",
+      "verdict": "identified",
+      "confidence": 0.8,
+      "reasoning": "The pain_miner evaluated 4 user signals related to subscription, notifications, support, request. The dominant type of user pain is categorized as 'unknown'. Users repeatedly complain about issues matching these keywords.",
+      "findings": {
+        "core_unresolved_problem": "Recurring challenges in area: subscription, notifications, support, request",
+        "dominant_pain_category": "unknown",
+        "pain_distribution": {
+          "unknown": 4
+        },
+        "sample_user_problems": [
+          "Customer support",
+          "Feature request",
+          "Notifications",
+          "Subscription"
+        ]
+      },
+      "limitations": [
+        "Based purely on statistical heuristics of text patterns."
+      ]
+    },
+    "demand": {
+      "agent_name": "demand",
+      "verdict": "weak_demand",
+      "confidence": 0.85,
+      "reasoning": "The demand agent calculated a Demand Score of 3/10. Frequency ratio is 44.4%, average urgency is 0.30, willingness-to-pay signal is 0.25, and the category trend is 'stable'.",
+      "findings": {
+        "demand_score": 3,
+        "frequency_ratio": 0.444,
+        "average_urgency": 0.3,
+        "average_willingness_to_pay": 0.25,
+        "trend_direction": "stable",
+        "evidence_count": 4
+      },
+      "limitations": [
+        "Uses a fixed heuristic mapping of parsed fields."
+      ]
+    },
+    "competition": {
+      "agent_name": "competition",
+      "verdict": "low_competition",
+      "confidence": 0.7,
+      "reasoning": "The competition agent parsed 4 complaints, finding 0 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 0.0%, representing 'low_competition'.",
+      "findings": {
+        "competitor_evidence_ratio": 0.0,
+        "alternatives_count": 0,
+        "sample_alternatives_mentions": []
+      },
+      "limitations": [
+        "Competition analysis is based strictly on internal dataset mentions.",
+        "No external active web crawling/market research was performed."
+      ]
+    },
+    "contradiction": {
+      "agent_name": "contradiction",
+      "verdict": "caution",
+      "confidence": 0.8,
+      "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.30, solution ratio is 0.0%, duplicate content rate is 0.0%, sample size is 4.",
+      "findings": {
+        "risk_factors_identified": [
+          "Low average urgency (0.30) - problem might be a mild inconvenience.",
+          "Small evidence base (4 signals) - high probability of sampling bias."
+        ],
+        "risk_severity": "caution",
+        "average_urgency": 0.3,
+        "solution_saturation_ratio": 0.0,
+        "duplicate_text_ratio": 0.0,
+        "evidence_count": 4
+      },
+      "limitations": [
+        "Evaluates constraints deterministically based on standard dataset benchmarks."
+      ]
+    },
+    "market": {
+      "agent_name": "market",
+      "verdict": "segment_identified",
+      "confidence": 0.6,
+      "reasoning": "Proposing first customer segment based on inference evidence. Dataset contains 0 explicit role descriptors out of 4 entries.",
+      "findings": {
+        "first_customer_segment": "Consumers/professionals dealing with: subscription, notifications, support",
+        "segment_basis": "inference",
+        "explicit_roles_found": [],
+        "target_audience_profile": "Users facing immediate challenges with subscription, notifications, support."
+      },
+      "limitations": [
+        "Market sizing and profile are inferred from feedback text, not verified from external directories."
+      ]
+    },
+    "mvp": {
+      "agent_name": "mvp",
+      "verdict": "mvp_proposed",
+      "confidence": 0.6,
+      "reasoning": "Proposing standard lean startup MVP template tailored to keywords: subscription, notifications, support.",
+      "findings": {
+        "smallest_testable_mvp": "A simple web tool or landing page targeting subscription, notifications, support problems, featuring a manual backend workflow.",
+        "validation_experiment": "Launch landing page ads targeting keywords related to subscription, notifications, support and collect email signups.",
+        "success_metrics": [
+          "Landing page signup conversion rate > 5%",
+          "At least 50 emails collected from qualified prospects in 2 weeks",
+          "Minimum 5 scheduled follow-up user interviews"
+        ]
+      },
+      "limitations": [
+        "Heuristic proposals based on keywords; requires human product manager review."
+      ]
+    },
+    "evidence_judge": {
+      "agent_name": "evidence_judge",
+      "verdict": "INVESTIGATE",
+      "confidence": 0.8,
+      "reasoning": "The opportunity is marginal (score: 45.5/100). The evidence is mixed and requires manual validation or additional data collection.",
+      "findings": {
+        "final_verdict": "INVESTIGATE",
+        "score_evaluated": 45.55,
+        "contradiction_status": "caution",
+        "demand_strength": "weak_demand",
+        "competition_status": "low_competition"
+      },
+      "limitations": [
+        "Combines input metrics via basic logical thresholds."
+      ]
+    }
+  }
+}

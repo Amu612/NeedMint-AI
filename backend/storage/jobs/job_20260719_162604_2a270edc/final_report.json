@@ -1,0 +1,843 @@
+{
+  "job_id": "job_20260719_162604_2a270edc",
+  "created_at": "2026-07-19T16:30:03.073262",
+  "total_rows": 500,
+  "cleaned_rows": 431,
+  "signals_extracted": 431,
+  "clusters_found": 14,
+  "opportunities_found": 14,
+  "top_opportunities": [
+    {
+      "opportunity_id": "opp_92b6585c0e7e",
+      "title": "Demand Cluster 7: customer, dashboard, update",
+      "description": "Recurring user problems centered around: customer, dashboard, update, latest, nice. Urgency: 5.3/15, Willingness-to-pay: 1.0/10.",
+      "cluster_id": 7,
+      "score": {
+        "total": 57.11,
+        "frequency": 6.5,
+        "urgency": 5.3,
+        "growth_trend": 15.0,
+        "evidence_diversity": 10.0,
+        "cluster_coherence": 8.6,
+        "willingness_to_pay": 1.0,
+        "solution_gap": 10.0,
+        "geographic_concentration": 0.71,
+        "anomaly_emergence": 0.0,
+        "explanation": "This opportunity scored 57.1/100, driven by growing interest trend, clear solution/tooling gap. Warning: missing indicators for anomaly_emergence.",
+        "confidence": 0.89,
+        "missing_components": [
+          "anomaly_emergence"
+        ]
+      },
+      "keywords": [
+        "customer",
+        "dashboard",
+        "update",
+        "latest",
+        "nice",
+        "work",
+        "cleaner",
+        "feels"
+      ],
+      "signal_count": 28,
+      "supporting_evidence_count": 28,
+      "contradicting_evidence_count": 0,
+      "trend": "growing",
+      "verdict": "INVESTIGATE",
+      "agent_verdicts": {
+        "pain_miner": {
+          "agent_name": "pain_miner",
+          "verdict": "identified",
+          "confidence": 0.8,
+          "reasoning": "The pain_miner evaluated 28 user signals related to customer, dashboard, update, latest. The dominant type of user pain is categorized as 'cost_pain'. Users repeatedly complain about issues matching these keywords.",
+          "findings": {
+            "core_unresolved_problem": "Recurring challenges in area: customer, dashboard, update, latest",
+            "dominant_pain_category": "cost_pain",
+            "pain_distribution": {
+              "cost_pain": 13,
+              "frustration": 11,
+              "time_pain": 2,
+              "quality_issue": 2
+            },
+            "sample_user_problems": [
+              "The latest update feels much faster",
+              "Dashboard is painfully slow when i filter more than one month of data",
+              "Agent: hello, how can i help",
+              "Customer: dashboard is painfully slow when i filter more than one month of data"
+            ]
+          },
+          "limitations": [
+            "Based purely on statistical heuristics of text patterns."
+          ]
+        },
+        "demand": {
+          "agent_name": "demand",
+          "verdict": "weak_demand",
+          "confidence": 0.85,
+          "reasoning": "The demand agent calculated a Demand Score of 3/10. Frequency ratio is 6.5%, average urgency is 0.35, willingness-to-pay signal is 0.10, and the category trend is 'growing'.",
+          "findings": {
+            "demand_score": 3,
+            "frequency_ratio": 0.065,
+            "average_urgency": 0.35,
+            "average_willingness_to_pay": 0.1,
+            "trend_direction": "growing",
+            "evidence_count": 28
+          },
+          "limitations": [
+            "Uses a fixed heuristic mapping of parsed fields."
+          ]
+        },
+        "competition": {
+          "agent_name": "competition",
+          "verdict": "low_competition",
+          "confidence": 0.7,
+          "reasoning": "The competition agent parsed 28 complaints, finding 0 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 0.0%, representing 'low_competition'.",
+          "findings": {
+            "competitor_evidence_ratio": 0.0,
+            "alternatives_count": 0,
+            "sample_alternatives_mentions": []
+          },
+          "limitations": [
+            "Competition analysis is based strictly on internal dataset mentions.",
+            "No external active web crawling/market research was performed."
+          ]
+        },
+        "contradiction": {
+          "agent_name": "contradiction",
+          "verdict": "caution",
+          "confidence": 0.8,
+          "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.35, solution ratio is 0.0%, duplicate content rate is 75.0%, sample size is 28.",
+          "findings": {
+            "risk_factors_identified": [
+              "Low average urgency (0.35) - problem might be a mild inconvenience.",
+              "High duplicate rate (75.0%) - signal count is likely artificially inflated by repetitive complaints."
+            ],
+            "risk_severity": "caution",
+            "average_urgency": 0.35,
+            "solution_saturation_ratio": 0.0,
+            "duplicate_text_ratio": 0.75,
+            "evidence_count": 28
+          },
+          "limitations": [
+            "Evaluates constraints deterministically based on standard dataset benchmarks."
+          ]
+        },
+        "market": {
+          "agent_name": "market",
+          "verdict": "segment_identified",
+          "confidence": 0.6,
+          "reasoning": "Proposing first customer segment based on inference evidence. Dataset contains 0 explicit role descriptors out of 28 entries.",
+          "findings": {
+            "first_customer_segment": "Consumers/professionals dealing with: customer, dashboard, update",
+            "segment_basis": "inference",
+            "explicit_roles_found": [],
+            "target_audience_profile": "Users facing immediate challenges with customer, dashboard, update."
+          },
+          "limitations": [
+            "Market sizing and profile are inferred from feedback text, not verified from external directories."
+          ]
+        },
+        "mvp": {
+          "agent_name": "mvp",
+          "verdict": "mvp_proposed",
+          "confidence": 0.6,
+          "reasoning": "Proposing standard lean startup MVP template tailored to keywords: customer, dashboard, update.",
+          "findings": {
+            "smallest_testable_mvp": "A simple web tool or landing page targeting customer, dashboard, update problems, featuring a manual backend workflow.",
+            "validation_experiment": "Launch landing page ads targeting keywords related to customer, dashboard, update and collect email signups.",
+            "success_metrics": [
+              "Landing page signup conversion rate > 5%",
+              "At least 50 emails collected from qualified prospects in 2 weeks",
+              "Minimum 5 scheduled follow-up user interviews"
+            ]
+          },
+          "limitations": [
+            "Heuristic proposals based on keywords; requires human product manager review."
+          ]
+        },
+        "evidence_judge": {
+          "agent_name": "evidence_judge",
+          "verdict": "INVESTIGATE",
+          "confidence": 0.8,
+          "reasoning": "The opportunity is marginal (score: 57.1/100). The evidence is mixed and requires manual validation or additional data collection.",
+          "findings": {
+            "final_verdict": "INVESTIGATE",
+            "score_evaluated": 57.11,
+            "contradiction_status": "caution",
+            "demand_strength": "weak_demand",
+            "competition_status": "low_competition"
+          },
+          "limitations": [
+            "Combines input metrics via basic logical thresholds."
+          ]
+        }
+      }
+    },
+    {
+      "opportunity_id": "opp_ca572f507eb4",
+      "title": "Demand Cluster 13: notifications, customer, push",
+      "description": "Recurring user problems centered around: notifications, customer, push, promotions, day. Urgency: 4.8/15, Willingness-to-pay: 3.7/10.",
+      "cluster_id": 13,
+      "score": {
+        "total": 54.29,
+        "frequency": 5.57,
+        "urgency": 4.81,
+        "growth_trend": 15.0,
+        "evidence_diversity": 2.5,
+        "cluster_coherence": 8.2,
+        "willingness_to_pay": 3.71,
+        "solution_gap": 10.0,
+        "geographic_concentration": 0.91,
+        "anomaly_emergence": 3.59,
+        "explanation": "This opportunity scored 54.3/100, driven by growing interest trend, clear solution/tooling gap.",
+        "confidence": 1.0,
+        "missing_components": []
+      },
+      "keywords": [
+        "notifications",
+        "customer",
+        "push",
+        "promotions",
+        "day",
+        "offers",
+        "disabled",
+        "way"
+      ],
+      "signal_count": 24,
+      "supporting_evidence_count": 24,
+      "contradicting_evidence_count": 0,
+      "trend": "growing",
+      "verdict": "INVESTIGATE",
+      "agent_verdicts": {
+        "pain_miner": {
+          "agent_name": "pain_miner",
+          "verdict": "identified",
+          "confidence": 0.8,
+          "reasoning": "The pain_miner evaluated 24 user signals related to notifications, customer, push, promotions. The dominant type of user pain is categorized as 'unknown'. Users repeatedly complain about issues matching these keywords.",
+          "findings": {
+            "core_unresolved_problem": "Recurring challenges in area: notifications, customer, push, promotions",
+            "dominant_pain_category": "unknown",
+            "pain_distribution": {
+              "unknown": 21,
+              "time_pain": 3
+            },
+            "sample_user_problems": [
+              "Way too many push notifications",
+              "Customer: important payment alerts arrive late, but marketing notifications come instantly",
+              "Important payment alerts arrive late, but marketing notifications come instantly",
+              "Agent: hello, how can i help"
+            ]
+          },
+          "limitations": [
+            "Based purely on statistical heuristics of text patterns."
+          ]
+        },
+        "demand": {
+          "agent_name": "demand",
+          "verdict": "weak_demand",
+          "confidence": 0.85,
+          "reasoning": "The demand agent calculated a Demand Score of 3/10. Frequency ratio is 5.6%, average urgency is 0.32, willingness-to-pay signal is 0.37, and the category trend is 'growing'.",
+          "findings": {
+            "demand_score": 3,
+            "frequency_ratio": 0.056,
+            "average_urgency": 0.32,
+            "average_willingness_to_pay": 0.37,
+            "trend_direction": "growing",
+            "evidence_count": 24
+          },
+          "limitations": [
+            "Uses a fixed heuristic mapping of parsed fields."
+          ]
+        },
+        "competition": {
+          "agent_name": "competition",
+          "verdict": "low_competition",
+          "confidence": 0.7,
+          "reasoning": "The competition agent parsed 24 complaints, finding 0 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 0.0%, representing 'low_competition'.",
+          "findings": {
+            "competitor_evidence_ratio": 0.0,
+            "alternatives_count": 0,
+            "sample_alternatives_mentions": []
+          },
+          "limitations": [
+            "Competition analysis is based strictly on internal dataset mentions.",
+            "No external active web crawling/market research was performed."
+          ]
+        },
+        "contradiction": {
+          "agent_name": "contradiction",
+          "verdict": "caution",
+          "confidence": 0.8,
+          "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.32, solution ratio is 0.0%, duplicate content rate is 66.7%, sample size is 24.",
+          "findings": {
+            "risk_factors_identified": [
+              "Low average urgency (0.32) - problem might be a mild inconvenience.",
+              "High duplicate rate (66.7%) - signal count is likely artificially inflated by repetitive complaints."
+            ],
+            "risk_severity": "caution",
+            "average_urgency": 0.32,
+            "solution_saturation_ratio": 0.0,
+            "duplicate_text_ratio": 0.667,
+            "evidence_count": 24
+          },
+          "limitations": [
+            "Evaluates constraints deterministically based on standard dataset benchmarks."
+          ]
+        },
+        "market": {
+          "agent_name": "market",
+          "verdict": "segment_identified",
+          "confidence": 0.6,
+          "reasoning": "Proposing first customer segment based on inference evidence. Dataset contains 0 explicit role descriptors out of 24 entries.",
+          "findings": {
+            "first_customer_segment": "Consumers/professionals dealing with: notifications, customer, push",
+            "segment_basis": "inference",
+            "explicit_roles_found": [],
+            "target_audience_profile": "Users facing immediate challenges with notifications, customer, push."
+          },
+          "limitations": [
+            "Market sizing and profile are inferred from feedback text, not verified from external directories."
+          ]
+        },
+        "mvp": {
+          "agent_name": "mvp",
+          "verdict": "mvp_proposed",
+          "confidence": 0.6,
+          "reasoning": "Proposing standard lean startup MVP template tailored to keywords: notifications, customer, push.",
+          "findings": {
+            "smallest_testable_mvp": "A simple web tool or landing page targeting notifications, customer, push problems, featuring a manual backend workflow.",
+            "validation_experiment": "Launch landing page ads targeting keywords related to notifications, customer, push and collect email signups.",
+            "success_metrics": [
+              "Landing page signup conversion rate > 5%",
+              "At least 50 emails collected from qualified prospects in 2 weeks",
+              "Minimum 5 scheduled follow-up user interviews"
+            ]
+          },
+          "limitations": [
+            "Heuristic proposals based on keywords; requires human product manager review."
+          ]
+        },
+        "evidence_judge": {
+          "agent_name": "evidence_judge",
+          "verdict": "INVESTIGATE",
+          "confidence": 0.8,
+          "reasoning": "The opportunity is marginal (score: 54.3/100). The evidence is mixed and requires manual validation or additional data collection.",
+          "findings": {
+            "final_verdict": "INVESTIGATE",
+            "score_evaluated": 54.29,
+            "contradiction_status": "caution",
+            "demand_strength": "weak_demand",
+            "competition_status": "low_competition"
+          },
+          "limitations": [
+            "Combines input metrics via basic logical thresholds."
+          ]
+        }
+      }
+    },
+    {
+      "opportunity_id": "opp_adca1d4e82fe",
+      "title": "Demand Cluster 1: update, customer, sign",
+      "description": "Recurring user problems centered around: update, customer, sign, super, expired. Urgency: 4.8/15, Willingness-to-pay: 1.0/10.",
+      "cluster_id": 1,
+      "score": {
+        "total": 54.15,
+        "frequency": 5.57,
+        "urgency": 4.81,
+        "growth_trend": 15.0,
+        "evidence_diversity": 5.0,
+        "cluster_coherence": 8.2,
+        "willingness_to_pay": 1.0,
+        "solution_gap": 10.0,
+        "geographic_concentration": 0.87,
+        "anomaly_emergence": 3.69,
+        "explanation": "This opportunity scored 54.1/100, driven by growing interest trend, clear solution/tooling gap.",
+        "confidence": 1.0,
+        "missing_components": []
+      },
+      "keywords": [
+        "update",
+        "customer",
+        "sign",
+        "super",
+        "expired",
+        "arrives",
+        "mins",
+        "late"
+      ],
+      "signal_count": 24,
+      "supporting_evidence_count": 24,
+      "contradicting_evidence_count": 0,
+      "trend": "growing",
+      "verdict": "INVESTIGATE",
+      "agent_verdicts": {
+        "pain_miner": {
+          "agent_name": "pain_miner",
+          "verdict": "identified",
+          "confidence": 0.8,
+          "reasoning": "The pain_miner evaluated 24 user signals related to update, customer, sign, super. The dominant type of user pain is categorized as 'unknown'. Users repeatedly complain about issues matching these keywords.",
+          "findings": {
+            "core_unresolved_problem": "Recurring challenges in area: update, customer, sign, super",
+            "dominant_pain_category": "unknown",
+            "pain_distribution": {
+              "workaround": 11,
+              "unknown": 12,
+              "time_pain": 1
+            },
+            "sample_user_problems": [
+              "Sign in since the update",
+              "I keep getting logged out every time i switch apps"
+            ]
+          },
+          "limitations": [
+            "Based purely on statistical heuristics of text patterns."
+          ]
+        },
+        "demand": {
+          "agent_name": "demand",
+          "verdict": "weak_demand",
+          "confidence": 0.85,
+          "reasoning": "The demand agent calculated a Demand Score of 3/10. Frequency ratio is 5.6%, average urgency is 0.32, willingness-to-pay signal is 0.10, and the category trend is 'growing'.",
+          "findings": {
+            "demand_score": 3,
+            "frequency_ratio": 0.056,
+            "average_urgency": 0.32,
+            "average_willingness_to_pay": 0.1,
+            "trend_direction": "growing",
+            "evidence_count": 24
+          },
+          "limitations": [
+            "Uses a fixed heuristic mapping of parsed fields."
+          ]
+        },
+        "competition": {
+          "agent_name": "competition",
+          "verdict": "high_competition",
+          "confidence": 0.7,
+          "reasoning": "The competition agent parsed 24 complaints, finding 11 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 45.8%, representing 'high_competition'.",
+          "findings": {
+            "competitor_evidence_ratio": 0.458,
+            "alternatives_count": 11,
+            "sample_alternatives_mentions": [
+              "I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password ...",
+              "I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password ...",
+              "Customer: I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my...",
+              "I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password ..."
+            ]
+          },
+          "limitations": [
+            "Competition analysis is based strictly on internal dataset mentions.",
+            "No external active web crawling/market research was performed."
+          ]
+        },
+        "contradiction": {
+          "agent_name": "contradiction",
+          "verdict": "caution",
+          "confidence": 0.8,
+          "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.32, solution ratio is 0.0%, duplicate content rate is 75.0%, sample size is 24.",
+          "findings": {
+            "risk_factors_identified": [
+              "Low average urgency (0.32) - problem might be a mild inconvenience.",
+              "High duplicate rate (75.0%) - signal count is likely artificially inflated by repetitive complaints."
+            ],
+            "risk_severity": "caution",
+            "average_urgency": 0.32,
+            "solution_saturation_ratio": 0.0,
+            "duplicate_text_ratio": 0.75,
+            "evidence_count": 24
+          },
+          "limitations": [
+            "Evaluates constraints deterministically based on standard dataset benchmarks."
+          ]
+        },
+        "market": {
+          "agent_name": "market",
+          "verdict": "segment_identified",
+          "confidence": 0.6,
+          "reasoning": "Proposing first customer segment based on inference evidence. Dataset contains 0 explicit role descriptors out of 24 entries.",
+          "findings": {
+            "first_customer_segment": "Consumers/professionals dealing with: update, customer, sign",
+            "segment_basis": "inference",
+            "explicit_roles_found": [],
+            "target_audience_profile": "Users facing immediate challenges with update, customer, sign."
+          },
+          "limitations": [
+            "Market sizing and profile are inferred from feedback text, not verified from external directories."
+          ]
+        },
+        "mvp": {
+          "agent_name": "mvp",
+          "verdict": "mvp_proposed",
+          "confidence": 0.6,
+          "reasoning": "Proposing standard lean startup MVP template tailored to keywords: update, customer, sign.",
+          "findings": {
+            "smallest_testable_mvp": "A simple web tool or landing page targeting update, customer, sign problems, featuring a manual backend workflow.",
+            "validation_experiment": "Launch landing page ads targeting keywords related to update, customer, sign and collect email signups.",
+            "success_metrics": [
+              "Landing page signup conversion rate > 5%",
+              "At least 50 emails collected from qualified prospects in 2 weeks",
+              "Minimum 5 scheduled follow-up user interviews"
+            ]
+          },
+          "limitations": [
+            "Heuristic proposals based on keywords; requires human product manager review."
+          ]
+        },
+        "evidence_judge": {
+          "agent_name": "evidence_judge",
+          "verdict": "INVESTIGATE",
+          "confidence": 0.8,
+          "reasoning": "The opportunity is marginal (score: 54.1/100). The evidence is mixed and requires manual validation or additional data collection.",
+          "findings": {
+            "final_verdict": "INVESTIGATE",
+            "score_evaluated": 54.15,
+            "contradiction_status": "caution",
+            "demand_strength": "weak_demand",
+            "competition_status": "high_competition"
+          },
+          "limitations": [
+            "Combines input metrics via basic logical thresholds."
+          ]
+        }
+      }
+    },
+    {
+      "opportunity_id": "opp_582c0799780e",
+      "title": "Demand Cluster 12: agent, issue, support",
+      "description": "Recurring user problems centered around: agent, issue, support, customer, ticket. Urgency: 5.0/15, Willingness-to-pay: 2.8/10.",
+      "cluster_id": 12,
+      "score": {
+        "total": 52.55,
+        "frequency": 13.69,
+        "urgency": 5.01,
+        "growth_trend": 2.0,
+        "evidence_diversity": 7.5,
+        "cluster_coherence": 7.1,
+        "willingness_to_pay": 2.78,
+        "solution_gap": 10.0,
+        "geographic_concentration": 0.82,
+        "anomaly_emergence": 3.65,
+        "explanation": "This opportunity scored 52.5/100, driven by high frequency/volume, clear solution/tooling gap.",
+        "confidence": 1.0,
+        "missing_components": []
+      },
+      "keywords": [
+        "agent",
+        "issue",
+        "support",
+        "customer",
+        "ticket",
+        "refund",
+        "helpful",
+        "resolved"
+      ],
+      "signal_count": 59,
+      "supporting_evidence_count": 59,
+      "contradicting_evidence_count": 0,
+      "trend": "declining",
+      "verdict": "INVESTIGATE",
+      "agent_verdicts": {
+        "pain_miner": {
+          "agent_name": "pain_miner",
+          "verdict": "identified",
+          "confidence": 0.8,
+          "reasoning": "The pain_miner evaluated 59 user signals related to agent, issue, support, customer. The dominant type of user pain is categorized as 'unknown'. Users repeatedly complain about issues matching these keywords.",
+          "findings": {
+            "core_unresolved_problem": "Recurring challenges in area: agent, issue, support, customer",
+            "dominant_pain_category": "unknown",
+            "pain_distribution": {
+              "unknown": 41,
+              "cost_pain": 9,
+              "time_pain": 6,
+              "quality_issue": 3
+            },
+            "sample_user_problems": [
+              "Customer: payment failed but money was deducted from my bank account",
+              "Agent closed my ticket without fixing the issue",
+              "I cancelled before renewal but still got charged",
+              "Support resolved my refund issue in one chat"
+            ]
+          },
+          "limitations": [
+            "Based purely on statistical heuristics of text patterns."
+          ]
+        },
+        "demand": {
+          "agent_name": "demand",
+          "verdict": "moderate_demand",
+          "confidence": 0.85,
+          "reasoning": "The demand agent calculated a Demand Score of 4/10. Frequency ratio is 13.7%, average urgency is 0.33, willingness-to-pay signal is 0.28, and the category trend is 'declining'.",
+          "findings": {
+            "demand_score": 4,
+            "frequency_ratio": 0.137,
+            "average_urgency": 0.33,
+            "average_willingness_to_pay": 0.28,
+            "trend_direction": "declining",
+            "evidence_count": 59
+          },
+          "limitations": [
+            "Uses a fixed heuristic mapping of parsed fields."
+          ]
+        },
+        "competition": {
+          "agent_name": "competition",
+          "verdict": "moderate_competition",
+          "confidence": 0.7,
+          "reasoning": "The competition agent parsed 59 complaints, finding 10 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 16.9%, representing 'moderate_competition'.",
+          "findings": {
+            "competitor_evidence_ratio": 0.169,
+            "alternatives_count": 10,
+            "sample_alternatives_mentions": [
+              "upi keeps showing pending even though the payment succeeded in my banking app....",
+              "Agent: Hello, how can I help?\nCustomer: UPI keeps showing pending even though the payment succeeded in my banking app. a...",
+              "upi keeps showing pending even though the payment succeeded in my banking app. v2.8.1...",
+              "UPI keeps showing pending even though the payment succeeded in my banking app on wifi and 5g both..."
+            ]
+          },
+          "limitations": [
+            "Competition analysis is based strictly on internal dataset mentions.",
+            "No external active web crawling/market research was performed."
+          ]
+        },
+        "contradiction": {
+          "agent_name": "contradiction",
+          "verdict": "caution",
+          "confidence": 0.8,
+          "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.33, solution ratio is 0.0%, duplicate content rate is 72.9%, sample size is 59.",
+          "findings": {
+            "risk_factors_identified": [
+              "Low average urgency (0.33) - problem might be a mild inconvenience.",
+              "High duplicate rate (72.9%) - signal count is likely artificially inflated by repetitive complaints."
+            ],
+            "risk_severity": "caution",
+            "average_urgency": 0.33,
+            "solution_saturation_ratio": 0.0,
+            "duplicate_text_ratio": 0.729,
+            "evidence_count": 59
+          },
+          "limitations": [
+            "Evaluates constraints deterministically based on standard dataset benchmarks."
+          ]
+        },
+        "market": {
+          "agent_name": "market",
+          "verdict": "segment_identified",
+          "confidence": 0.6,
+          "reasoning": "Proposing first customer segment based on inference evidence. Dataset contains 0 explicit role descriptors out of 59 entries.",
+          "findings": {
+            "first_customer_segment": "Consumers/professionals dealing with: agent, issue, support",
+            "segment_basis": "inference",
+            "explicit_roles_found": [],
+            "target_audience_profile": "Users facing immediate challenges with agent, issue, support."
+          },
+          "limitations": [
+            "Market sizing and profile are inferred from feedback text, not verified from external directories."
+          ]
+        },
+        "mvp": {
+          "agent_name": "mvp",
+          "verdict": "mvp_proposed",
+          "confidence": 0.6,
+          "reasoning": "Proposing standard lean startup MVP template tailored to keywords: agent, issue, support.",
+          "findings": {
+            "smallest_testable_mvp": "A simple web tool or landing page targeting agent, issue, support problems, featuring a manual backend workflow.",
+            "validation_experiment": "Launch landing page ads targeting keywords related to agent, issue, support and collect email signups.",
+            "success_metrics": [
+              "Landing page signup conversion rate > 5%",
+              "At least 50 emails collected from qualified prospects in 2 weeks",
+              "Minimum 5 scheduled follow-up user interviews"
+            ]
+          },
+          "limitations": [
+            "Heuristic proposals based on keywords; requires human product manager review."
+          ]
+        },
+        "evidence_judge": {
+          "agent_name": "evidence_judge",
+          "verdict": "INVESTIGATE",
+          "confidence": 0.8,
+          "reasoning": "The opportunity is marginal (score: 52.5/100). The evidence is mixed and requires manual validation or additional data collection.",
+          "findings": {
+            "final_verdict": "INVESTIGATE",
+            "score_evaluated": 52.55,
+            "contradiction_status": "caution",
+            "demand_strength": "moderate_demand",
+            "competition_status": "moderate_competition"
+          },
+          "limitations": [
+            "Combines input metrics via basic logical thresholds."
+          ]
+        }
+      }
+    },
+    {
+      "opportunity_id": "opp_f926630b166e",
+      "title": "Demand Cluster 9: using, dark, painful",
+      "description": "Recurring user problems centered around: using, dark, painful, mode, night. Urgency: 4.5/15, Willingness-to-pay: 1.0/10.",
+      "cluster_id": 9,
+      "score": {
+        "total": 51.32,
+        "frequency": 3.48,
+        "urgency": 4.5,
+        "growth_trend": 15.0,
+        "evidence_diversity": 2.5,
+        "cluster_coherence": 9.5,
+        "willingness_to_pay": 1.0,
+        "solution_gap": 10.0,
+        "geographic_concentration": 1.33,
+        "anomaly_emergence": 4.0,
+        "explanation": "This opportunity scored 51.3/100, driven by growing interest trend, clear solution/tooling gap.",
+        "confidence": 1.0,
+        "missing_components": []
+      },
+      "keywords": [
+        "using",
+        "dark",
+        "painful",
+        "mode",
+        "night",
+        "add",
+        "app",
+        "customer"
+      ],
+      "signal_count": 15,
+      "supporting_evidence_count": 15,
+      "contradicting_evidence_count": 0,
+      "trend": "growing",
+      "verdict": "INVESTIGATE",
+      "agent_verdicts": {
+        "pain_miner": {
+          "agent_name": "pain_miner",
+          "verdict": "identified",
+          "confidence": 0.8,
+          "reasoning": "The pain_miner evaluated 15 user signals related to using, dark, painful, mode. The dominant type of user pain is categorized as 'frustration'. Users repeatedly complain about issues matching these keywords.",
+          "findings": {
+            "core_unresolved_problem": "Recurring challenges in area: using, dark, painful, mode",
+            "dominant_pain_category": "frustration",
+            "pain_distribution": {
+              "frustration": 15
+            },
+            "sample_user_problems": [
+              "Agent: hello, how can i help",
+              "Customer: please add dark mode"
+            ]
+          },
+          "limitations": [
+            "Based purely on statistical heuristics of text patterns."
+          ]
+        },
+        "demand": {
+          "agent_name": "demand",
+          "verdict": "weak_demand",
+          "confidence": 0.85,
+          "reasoning": "The demand agent calculated a Demand Score of 3/10. Frequency ratio is 3.5%, average urgency is 0.30, willingness-to-pay signal is 0.10, and the category trend is 'growing'.",
+          "findings": {
+            "demand_score": 3,
+            "frequency_ratio": 0.035,
+            "average_urgency": 0.3,
+            "average_willingness_to_pay": 0.1,
+            "trend_direction": "growing",
+            "evidence_count": 15
+          },
+          "limitations": [
+            "Uses a fixed heuristic mapping of parsed fields."
+          ]
+        },
+        "competition": {
+          "agent_name": "competition",
+          "verdict": "high_competition",
+          "confidence": 0.7,
+          "reasoning": "The competition agent parsed 15 complaints, finding 15 potential mentions of existing tools, platforms, or workarounds. The ratio of competitor indicators is 100.0%, representing 'high_competition'.",
+          "findings": {
+            "competitor_evidence_ratio": 1.0,
+            "alternatives_count": 15,
+            "sample_alternatives_mentions": [
+              "Customer: Please add dark mode. Using this app at night is painful. after latest update\nAgent: Thanks for contacting sup...",
+              "Agent: Hello, how can I help?\nCustomer: Please add dark mode. Using this app at night is painful. pls fix\nAgent: Let me ...",
+              "Agent: Hello, how can I help?\nCustomer: Please add dark mode. Using this app at night is painful. on wifi and 5g both\nAg...",
+              "Customer: Please add dark mode. Using this app at night is painful. \ud83d\ude4f\nAgent: Thanks for contacting support. Can you shar..."
+            ]
+          },
+          "limitations": [
+            "Competition analysis is based strictly on internal dataset mentions.",
+            "No external active web crawling/market research was performed."
+          ]
+        },
+        "contradiction": {
+          "agent_name": "contradiction",
+          "verdict": "caution",
+          "confidence": 0.8,
+          "reasoning": "Adversarial analysis found 2 risk factors. Average urgency is 0.30, solution ratio is 0.0%, duplicate content rate is 46.7%, sample size is 15.",
+          "findings": {
+            "risk_factors_identified": [
+              "Low average urgency (0.30) - problem might be a mild inconvenience.",
+              "High duplicate rate (46.7%) - signal count is likely artificially inflated by repetitive complaints."
+            ],
+            "risk_severity": "caution",
+            "average_urgency": 0.3,
+            "solution_saturation_ratio": 0.0,
+            "duplicate_text_ratio": 0.467,
+            "evidence_count": 15
+          },
+          "limitations": [
+            "Evaluates constraints deterministically based on standard dataset benchmarks."
+          ]
+        },
+        "market": {
+          "agent_name": "market",
+          "verdict": "segment_identified",
+          "confidence": 0.6,
+          "reasoning": "Proposing first customer segment based on inference evidence. Dataset contains 0 explicit role descriptors out of 15 entries.",
+          "findings": {
+            "first_customer_segment": "Consumers/professionals dealing with: using, dark, painful",
+            "segment_basis": "inference",
+            "explicit_roles_found": [],
+            "target_audience_profile": "Users facing immediate challenges with using, dark, painful."
+          },
+          "limitations": [
+            "Market sizing and profile are inferred from feedback text, not verified from external directories."
+          ]
+        },
+        "mvp": {
+          "agent_name": "mvp",
+          "verdict": "mvp_proposed",
+          "confidence": 0.6,
+          "reasoning": "Proposing standard lean startup MVP template tailored to keywords: using, dark, painful.",
+          "findings": {
+            "smallest_testable_mvp": "A simple web tool or landing page targeting using, dark, painful problems, featuring a manual backend workflow.",
+            "validation_experiment": "Launch landing page ads targeting keywords related to using, dark, painful and collect email signups.",
+            "success_metrics": [
+              "Landing page signup conversion rate > 5%",
+              "At least 50 emails collected from qualified prospects in 2 weeks",
+              "Minimum 5 scheduled follow-up user interviews"
+            ]
+          },
+          "limitations": [
+            "Heuristic proposals based on keywords; requires human product manager review."
+          ]
+        },
+        "evidence_judge": {
+          "agent_name": "evidence_judge",
+          "verdict": "INVESTIGATE",
+          "confidence": 0.8,
+          "reasoning": "The opportunity is marginal (score: 51.3/100). The evidence is mixed and requires manual validation or additional data collection.",
+          "findings": {
+            "final_verdict": "INVESTIGATE",
+            "score_evaluated": 51.32,
+            "contradiction_status": "caution",
+            "demand_strength": "weak_demand",
+            "competition_status": "high_competition"
+          },
+          "limitations": [
+            "Combines input metrics via basic logical thresholds."
+          ]
+        }
+      }
+    }
+  ],
+  "summary": "NeedMint AI successfully processed the dataset with 500 feedback records, identifying 5 business opportunity candidates. The leading opportunity identified is 'Demand Cluster 7: customer, dashboard, update' scoring 57.1/100. This represents a significant concentration of user pain with sufficient evidence to justify investigation.",
+  "demo_mode": false,
+  "limitations": [
+    "Granite instruction models were used; inferences depend on the input CSV quality."
+  ]
+}

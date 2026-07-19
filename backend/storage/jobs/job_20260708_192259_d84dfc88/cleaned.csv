@@ -1,0 +1,19 @@
+feedback_id,created_at,channel,product_area,rating,customer_region,device_or_platform,raw_feedback,ground_truth_theme,ground_truth_sentiment,row_id,cleaned_text
+FB-00002,2026-04-18T07:31:00,App Review,Notifications,1.0,Surat,OnePlus 12,Agent closed my ticket without fixing the issue. Had to explain everything again to another person. honestly,Customer Support,negative,row_000002,Customer Support
+FB-00004,2026-01-21T18:50:00,Support Transcript,Delivery,,,,"Agent: Hello, how can I help?
+Customer: Screen reader labels are missing on most checkout buttons. this is not okay
+Agent: Let me check that for you.
+Customer: ok but I've been waiting since morning",Accessibility,negative,row_000004,Accessibility
+FB-00007,2026-01-15T07:49:00,App Review,Mobile App,4.0,Hyderabad,Mac Safari,"Support agent was helpful once I reached a human, but getting past the bot took forever. asap",Positive/Mixed,mixed,row_000007,Positive/Mixed
+FB-00009,2026-02-26T04:43:00,App Review,Notifications,2.0,Mumbai,iPhone 15,I cancelled before renewal but still got charged. The cancellation flow is confusing and I never received confirmation. anyone else?,Subscription,negative,row_000009,Subscription
+FB-00014,2026-03-09T18:00:00,Support Transcript,Search,,Bengaluru,iOS,"Customer: Too many steps to change my delivery address. The save button is hidden below the keyboard.!!!
+Agent: Thanks for contacting support. Can you share more details?
+Customer: I already explained this in the previous ticket.",UX/Navigation,negative,row_000014,UX/Navigation
+FB-00017,2026-05-28T16:08:00,Customer Feedback,Subscription,,Kolkata,Mac Safari,"Important payment alerts arrive late, but marketing notifications come instantly.!!!",Notifications,negative,row_000017,Notifications
+FB-00019,2026-03-13T15:47:00,Support Transcript,Subscription,,Mumbai,Android,"Customer: Dashboard is painfully slow when I filter more than one month of data. Browser tab even freezes. honestly
+Agent: Thanks for contacting support. Can you share more details?
+Customer: I already explained this in the previous ticket.",Performance,negative,row_000019,Performance
+FB-00033,2026-02-27T00:48:00,Support Transcript,Subscription,,Chennai,Windows Chrome,"Customer: Please add dark mode. Using this app at night is painful. after latest update
+Agent: Thanks for contacting support. Can you share more details?
+Customer: I already explained this in the previous ticket.",Feature Request,negative,row_000033,Feature Request
+FB-00041,2026-04-27T14:08:00,App Review,Subscription,1.0,Chennai,Android,I keep getting logged out every time I switch apps. Face ID also randomly stops working and I have to reset my password again. this is not okay,Login/Auth,negative,row_000041,Login/Auth

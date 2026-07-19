@@ -1,0 +1,24 @@
+{
+  "texts": [
+    "Customer Support",
+    "Accessibility",
+    "Positive/Mixed",
+    "Subscription",
+    "UX/Navigation",
+    "Notifications",
+    "Performance",
+    "Feature Request",
+    "Login/Auth"
+  ],
+  "signal_ids": [
+    "sig_6f9df0187f8a",
+    "sig_f29cadc82c80",
+    "sig_ce9585e48f2f",
+    "sig_c4341be56eeb",
+    "sig_432b11a78af1",
+    "sig_ffc8c18d4fe9",
+    "sig_10809ab8acf3",
+    "sig_6a2ba70c73ee",
+    "sig_eb55f6051136"
+  ]
+}
