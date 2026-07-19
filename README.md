@@ -8,16 +8,6 @@ Through a multi-stage data processing pipeline and a parallel multi-agent evalua
 
 ---
 
-## 🎨 Visual Philosophy: The AI Research Laboratory
-
-NeedMint AI rejects standard dark-mode gradients in favor of an **editorial, museum-gallery inspired bright aesthetic**. Built on the principles of Apple Human Interface Design, Stripe elegance, and Linear precision:
-
-*   **Warm Palette**: Grounded in **Warm Ivory (`#F8F7F2`)**, **Pearl White (`#FCFCFA`)**, **Deep Forest (`#27403A`)**, and **Champagne Gold (`#D6C29A`)**.
-*   **Typography**: Implements **Cormorant Garamond** for editorial, display-grade serif headings, paired with **Inter** for clean readability, and **JetBrains Mono** for data metadata.
-*   **Tactility**: Uses dynamic glassmorphic panels, layered soft drop-shadows that react on hover, and an organic background featuring fluid floating SVG blobs coupled with a physical paper-noise texture overlay.
-
----
-
 ## 🛠️ Key Capabilities & Features
 
 ### 1. Schema Mapping & Dataset Preview
