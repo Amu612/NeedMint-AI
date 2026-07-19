@@ -141,8 +141,3 @@ npm install
 npm run dev
 ```
 Open your browser and navigate to `http://localhost:5173`.
-
----
-
-## 📝 License
-Distributed under the MIT License. See `LICENSE` for more information.
